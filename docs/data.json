@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-11-30T16:34:07.173406+00:00",
+  "generated_at": "2026-12-01T23:27:00.210525+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1683,
+  "count": 1689,
   "items": [
+    {
+      "id": "1079452c9085",
+      "title": "Query templates in the Databricks Excel Add-in",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-templates-in-the-databricks-excel-add-in",
+      "summary": "The Databricks Excel Add-in now lets you save imports as a reusable template, organize templates into groups, and import a template's imports into any workbook, each with your own Unity Catalog permissions. See Templates in Excel .",
+      "published": "2026-12-01T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b13d27a0dd3c",
+      "title": "Drag and drop files to import them in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#drag-and-drop-files-to-import-them-in-lakeflow-designer",
+      "summary": "Drag a .designer.ipynb file or CSV, JSON, Excel, or PDF files from your local device onto the Visual data prep page to import them in Lakeflow Designer. See Export and import a visual data prep file .",
+      "published": "2026-11-30T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b8e177de5a1e",
+      "title": "Publish metric views to Power BI (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#publish-metric-views-to-power-bi-beta",
+      "summary": "You can now publish Unity Catalog metric views to Power BI as semantic models. The semantic model references the metric view, so Power BI queries the metric view directly, and eligible metric view measures become Data Analysis Expressions (DAX) measures. This feature is in Beta . Workspace admins can turn on Publish Metric Views To Power BI from the Previews page. See Connect metric views to Power BI .",
+      "published": "2026-11-30T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "8571e7baf8e2",
+      "title": "Upcoming behavior changes for Delta table writes",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-behavior-changes-for-delta-table-writes",
+      "summary": "Starting on or after December 10, 2026, the following behavior changes apply to Delta table writes in Databricks Runtime 19 and above and on serverless compute. Review the preparation steps below for affected workloads. Nested-field matching in Delta INSERT : After this change, INSERT ... BY NAME matches nested struct fields by name, while positional inserts match them by position. SQL inserts with an explicit target column list retain positional matching. Writes that depend on inconsistent legacy matching can be rejected during the transition. Rebuild source structs so their field names, orde",
+      "published": "2026-11-30T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "b398c4e96ed2",
       "title": "Dashboard enhancements",
@@ -28,6 +64,15 @@
       "summary": "You can now connect Genie Code to Power BI and Tableau Cloud with Databricks-provided MCP connectors. When you import a report with /importBI , Genie Code checks the result against the live source to improve migration quality. This feature is in Public Preview. See Connect to your BI tool to improve migration quality .",
       "published": "2026-11-26T00:00:00+00:00",
       "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "efa5733c9fc5",
+      "title": "Change the owner of materialized metric views",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#change-the-owner-of-materialized-metric-views",
+      "summary": "You can now transfer ownership of a metric view that has materializations to yourself or to a service principal or group that you can act as. The materialization pipeline's run-as identity changes with the metric view owner, so refreshes run as the new owner. Group ownership lets all members of the group edit a materialized metric view. See Change the owner of a materialized metric view .",
+      "published": "2026-11-25T00:00:00+00:00",
+      "category": "Platform",
       "domain": "docs.databricks.com"
     },
     {
@@ -835,7 +880,7 @@
       "id": "2e27c122b464",
       "title": "Dashboard enhancements and bug fixes",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes",
-      "summary": "Custom calculations with Genie Code : Genie Code can now write custom calculations that reference other custom calculations in the same dataset. See Referencing other calculations . Sort pivot tables : Viewers can now sort pivot tables by row and column. See Table and pivot table visualizations . Pivot table header styles : Authors can now style pivot table headers separately for each row, column, and value field. See Style pivot table headers . Pivot table text wrapping : Pivot table values can now adjust their height to wrap text. Pivot table divider : Authors can now resize the divider betw",
+      "summary": "Custom calculations with Genie Code : Genie Code can now write custom calculations that reference other custom calculations in the same dataset. See Referencing other calculations . Sort pivot tables : Viewers can now sort pivot tables by row and column. See Table and pivot table visualizations in AI/BI dashboards . Pivot table header styles : Authors can now style pivot table headers separately for each row, column, and value field. See Style pivot table headers . Pivot table text wrapping : Pivot table values can now adjust their height to wrap text. Pivot table divider : Authors can now res",
       "published": "2026-11-12T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -1105,7 +1150,7 @@
       "id": "2f4dfebcbf10",
       "title": "Write custom service policies in Python (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#write-custom-service-policies-in-python-beta",
-      "summary": "You can now write a custom service policy as a Python function in Unity Catalog. Use it for rules that SQL can't express, such as regular expressions, Python packages, or calls to an external guardrail through a service credential. It's available in select regions. See Write a custom Python service policy .",
+      "summary": "You can now write a custom service policy as a Python function in Unity Catalog. Use it for rules that SQL can't express, such as regular expressions, Python packages, or calls to an external guardrail through a service credential. It's available in select regions. See Write a custom Python guardrail .",
       "published": "2026-11-11T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -1132,7 +1177,7 @@
       "id": "136547d54ef0",
       "title": "Write custom service policies in Python (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#write-custom-service-policies-in-python-beta",
-      "summary": "You can now write a custom service policy as a Python function in Unity Catalog. Use it for rules that SQL can't express, such as regular expressions, Python packages, or calls to an external guardrail through a service credential. It's available in select regions. See Write a custom Python service policy .",
+      "summary": "You can now write a custom service policy as a Python function in Unity Catalog. Use it for rules that SQL can't express, such as regular expressions, Python packages, or calls to an external guardrail through a service credential. It's available in select regions. See Write a custom Python guardrail .",
       "published": "2026-11-11T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -1396,6 +1441,15 @@
       "summary": "Starting in December 2026, new jobs compute created in the UI will default to Auto access mode in workspaces with the compliance security profile enabled. Auto uses Standard access mode unless a machine learning runtime, a GPU instance type, or a Databricks Runtime version lower than 14.3 is selected. A cluster policy that enforces a different access mode still takes precedence. Existing jobs are not changed. See Use standard access mode .",
       "published": "2026-11-09T00:00:00+00:00",
       "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b45dcad4bbf6",
+      "title": "JAR workloads, shared output, and identity resolution providers are on by default in clean rooms",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#jar-workloads-shared-output-and-identity-resolution-providers-are-on-by-default-in-clean-rooms",
+      "summary": "JAR analyses, JAR UDFs, shared output, and one-step clean room creation with identity resolution providers are now on by default for accounts on the Enterprise pricing tier. An account admin no longer needs to turn them on from the account console Previews page. See Run JAR workloads in Databricks clean rooms , Share output with all collaborators , and Create a clean room with an identity resolution provider .",
+      "published": "2026-11-07T00:00:00+00:00",
+      "category": "Platform",
       "domain": "docs.databricks.com"
     },
     {
@@ -2473,7 +2527,7 @@
       "id": "681bdd647e89",
       "title": "Screen MCP tool calls and results for jailbreaks (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#screen-mcp-tool-calls-and-results-for-jailbreaks-beta",
-      "summary": "You can now screen MCP tool calls and their results in Unity Gateway for jailbreak and prompt injection attempts. Apply the Jailbreak guardrail on input, output, or both. See Attach a built-in policy .",
+      "summary": "You can now screen MCP tool calls and their results in Unity Gateway for jailbreak and prompt injection attempts. Apply the Jailbreak guardrail on input, output, or both. See Attach a built-in guardrail .",
       "published": "2026-10-21T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -2482,7 +2536,7 @@
       "id": "50e55963e3f8",
       "title": "Screen MCP tool calls and results for jailbreaks (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#screen-mcp-tool-calls-and-results-for-jailbreaks-beta",
-      "summary": "You can now screen MCP tool calls and their results in Unity Gateway for jailbreak and prompt injection attempts. Apply the Jailbreak guardrail on input, output, or both. See Attach a built-in policy .",
+      "summary": "You can now screen MCP tool calls and their results in Unity Gateway for jailbreak and prompt injection attempts. Apply the Jailbreak guardrail on input, output, or both. See Attach a built-in guardrail .",
       "published": "2026-10-21T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -3238,7 +3292,7 @@
       "id": "89a9715ca309",
       "title": "Enforce partner guardrails with external service policies (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#enforce-partner-guardrails-with-external-service-policies-beta",
-      "summary": "You can now enforce a third-party guardrail on Unity Gateway traffic. An external service policy sends request and response content to your guardrail vendor and blocks the call when the vendor denies it, with no changes to your applications. See Enforce a partner guardrail with an external service policy .",
+      "summary": "You can now enforce a third-party guardrail on Unity Gateway traffic. An external service policy sends request and response content to your guardrail vendor and blocks the call when the vendor denies it, with no changes to your applications. See Enforce an external guardrail .",
       "published": "2026-10-07T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -3256,7 +3310,7 @@
       "id": "67fc49bb381c",
       "title": "Enforce partner guardrails with external service policies (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#enforce-partner-guardrails-with-external-service-policies-beta",
-      "summary": "You can now enforce a third-party guardrail on Unity Gateway traffic. An external service policy sends request and response content to your guardrail vendor and blocks the call when the vendor denies it, with no changes to your applications. See Enforce a partner guardrail with an external service policy .",
+      "summary": "You can now enforce a third-party guardrail on Unity Gateway traffic. An external service policy sends request and response content to your guardrail vendor and blocks the call when the vendor denies it, with no changes to your applications. See Enforce an external guardrail .",
       "published": "2026-10-07T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -3490,7 +3544,7 @@
       "id": "58eb5178abbc",
       "title": "Genie One enhancements",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-5",
-      "summary": "Streaming responses : Genie One now streams responses in real time as they're generated, so answers appear progressively instead of loading all at the same time. Download a chat : You can now download a Genie One chat. See Manage chats in the sidebar . Personalized sample questions : Personalized sample questions now appear beneath the search bar on the Genie One homepage.",
+      "summary": "Streaming responses : Genie One now streams responses in real time as they're generated, so answers appear progressively instead of loading all at the same time. Personalized sample questions : Personalized sample questions now appear beneath the search bar on the Genie One homepage.",
       "published": "2026-10-01T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
