@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-01T23:27:00.210525+00:00",
+  "generated_at": "2026-12-03T04:35:28.010659+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1689,
+  "count": 1712,
   "items": [
+    {
+      "id": "60d0328c2d0e",
+      "title": "RTX PRO 6000 GPUs are generally available on AI Runtime",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#rtx-pro-6000-gpus-are-generally-available-on-ai-runtime",
+      "summary": "AI Runtime supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory. Select 1xRTX6000 from the Serverless GPU menu in a notebook, set accelerator_type: GPU_1xRTX6000 in a workload YAML file, or set hardware_accelerator: GPU_1xRTX6000 for a bundle task. Notebooks on 1xRTX6000 require environment version 5 and above. See Hardware .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "e2d5d037fbb6",
+      "title": "Unwrap Cribl records in Lakewatch cloud storage datasources",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#unwrap-cribl-records-in-lakewatch-cloud-storage-datasources",
+      "summary": "Lakewatch cloud storage datasources can now unwrap Cribl records, extracting the original event from each record's _raw field before parsers run. The inner event can be JSON, XML, or CSV. See Unwrap Cribl records .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9c5bac672d84",
+      "title": "A refreshed look for the Databricks UI is coming soon",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-refreshed-look-for-the-databricks-ui-is-coming-soon",
+      "summary": "In an upcoming release, a refreshed look for the Databricks UI will become the default for all users. The UI refresh updates colors, fonts, borders, and other visual details. It doesn't change any features, workflows, data, or permissions. Before then, you can try the UI refresh by turning it on in your settings. The setting is rolling out gradually, so you may not see it right away. Your choice doesn't affect other users. After the UI refresh becomes the default, you can temporarily switch back to the previous design in your settings. The previous design will be available for a limited time.",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "c7d7242ea7bf",
+      "title": "Lakewatch investigations (Experimental)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-investigations-experimental",
+      "summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, Create investigation replaces Triage with Genie . Investigations are an experimental feature. See Investigations .",
+      "published": "2026-12-01T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "dae96190be75",
+      "title": "Lakewatch investigations (Experimental)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-investigations-experimental",
+      "summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, Create investigation replaces Triage with Genie . Investigations are an experimental feature. See Investigations .",
+      "published": "2026-12-01T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "1079452c9085",
       "title": "Query templates in the Databricks Excel Add-in",
@@ -10,6 +55,24 @@
       "summary": "The Databricks Excel Add-in now lets you save imports as a reusable template, organize templates into groups, and import a template's imports into any workbook, each with your own Unity Catalog permissions. See Templates in Excel .",
       "published": "2026-12-01T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "73d1dc0230c2",
+      "title": "REPLACE USING flows are now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replace-using-flows-are-now-generally-available",
+      "summary": "REPLACE USING flows are now generally available in Lakeflow pipelines and for standalone streaming tables defined in SQL. REPLACE USING flows require Databricks Runtime 18.2 and above. Use a REPLACE USING flow when your source is a series of partial snapshots keyed by column. On each update, the flow replaces target rows that match the specified key columns and leaves other rows unchanged. A SEQUENCE BY column orders the updates, so the highest sequence for a key wins, even when updates arrive out of order. See Partial snapshot replacement with REPLACE USING flows and Apply partial snapshot re",
+      "published": "2026-12-01T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "bd632fb96bc1",
+      "title": "Large task values will soon be available by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#large-task-values-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "Starting in January 2027, large task values will be available by default for workspaces with the compliance security profile enabled. Large task values let tasks in Lakeflow Jobs set task values of up to 8 MB, up from 48 KiB, on Databricks Runtime 19 and above on classic compute, or environment version 6 and above on serverless compute. See Use task values to pass information between tasks .",
+      "published": "2026-12-01T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -22,12 +85,30 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "fb6ca7c453a4",
+      "title": "Genie Migrate can validate migrated data (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#genie-migrate-can-validate-migrated-data-beta",
+      "summary": "Genie Migrate can compare tables that you migrated from SQL Server or Azure Synapse with the migrated Unity Catalog tables. This feature is in Beta . In a T-SQL migration project, open the Data Validation tab, connect the source foreign catalog and the target catalog, and add the tables to validate. Every run starts with a schema check that confirms both tables exist and that their columns can be compared. A Count run then compares row counts, and a Count + Data diff run also finds rows that exist on only one side and the column values that changed. To use Data Validation, a workspace admin tu",
+      "published": "2026-11-30T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "b8e177de5a1e",
       "title": "Publish metric views to Power BI (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#publish-metric-views-to-power-bi-beta",
       "summary": "You can now publish Unity Catalog metric views to Power BI as semantic models. The semantic model references the metric view, so Power BI queries the metric view directly, and eligible metric view measures become Data Analysis Expressions (DAX) measures. This feature is in Beta . Workspace admins can turn on Publish Metric Views To Power BI from the Previews page. See Connect metric views to Power BI .",
       "published": "2026-11-30T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a57e2fa159bc",
+      "title": "New Databricks-provided MCP connectors will use system.connectors",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#new-databricks-provided-mcp-connectors-will-use-systemconnectors",
+      "summary": "Starting the week of December 7, 2026, new Databricks-provided MCP connectors for external applications will be created in the system.connectors schema. Existing connectors remain in system.ai for now. Databricks will also create a managed ABAC policy that grants account users EXECUTE on Databricks-provided MCPs in the system catalog, including the Genie One MCP. Existing direct grants and customer-defined policies continue to apply. To exclude an MCP service from the default grant, apply a governed tag named block_default_mcp_access to the MCP service, its schema, or the system catalog before",
+      "published": "2026-11-30T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -157,6 +238,24 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "a9919e5d7938",
+      "title": "ai_decide is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#ai_decide-is-now-generally-available",
+      "summary": "ai_decide is now generally available. Evaluate text or structured data to return probabilities, choices, and scores. See AI Decide syntax .",
+      "published": "2026-11-24T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "186d5d0fa2d6",
+      "title": "Choose where uploaded files go in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#choose-where-uploaded-files-go-in-lakeflow-designer",
+      "summary": "When you upload local files to Lakeflow Designer, choose a workspace folder or a Unity Catalog volume as the destination. Designer remembers the workspace folder you select for later uploads. See Drag and drop a file .",
+      "published": "2026-11-24T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "c8d0bf673d74",
       "title": "Directory-based access for OpenSharing SecureConnect (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#directory-based-access-for-opensharing-secureconnect-public-preview",
@@ -211,6 +310,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "010a6a587fb1",
+      "title": "Set the prefix for conflicting Join columns in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#set-the-prefix-for-conflicting-join-columns-in-lakeflow-designer",
+      "summary": "For a two-input join in the Lakeflow Designer Join operator, set Right column prefix under Advanced options to replace the default right_ prefix on conflicting column names from the right input. See Join .",
+      "published": "2026-11-24T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "665f17eda70e",
       "title": "Sharing Unity Catalog agent skills with OpenSharing and Databricks Marketplace is now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#sharing-unity-catalog-agent-skills-with-opensharing-and-databricks-marketplace-is-now-generally-available",
@@ -224,6 +332,15 @@
       "title": "Google Gemini Nano Banana 2.1 is now available on Unity Gateway",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#google-gemini-nano-banana-21-is-now-available-on-unity-gateway",
       "summary": "Google Gemini Nano Banana 2.1 is available on Unity Gateway. Use Foundation Model APIs to generate images from text and image inputs.",
+      "published": "2026-11-24T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "309ed1730338",
+      "title": "Upcoming breaking change: Version 1.0 syntax for ai_decide will no longer be supported",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-breaking-change-version-10-syntax-for-ai_decide-will-no-longer-be-supported",
+      "summary": "The version 1.0 ai_decide syntax introduced during beta supporting strings, objects, and arrays directly in state and objects and arrays in instructions will no longer be supported starting February 1, 2027. To use ai_decide , explicitly select version 2.0 by passing options => map('version', '2.0') , and pass an array of content parts to state and a nonblank string to instructions . See AI Decide syntax .",
       "published": "2026-11-24T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -310,6 +427,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "76a9a1f48770",
+      "title": "Typed tensor lists and DataFrame outputs for protobuf requests to custom models (Public Preview)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#typed-tensor-lists-and-dataframe-outputs-for-protobuf-requests-to-custom-models-public-preview",
+      "summary": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32_contents , instead of raw_input_contents . Models can also return a pandas DataFrame with text and numeric columns. Each column becomes an output tensor. This feature is in Public Preview and is only available on endpoints deployed after November 23, 2026. See Protobuf tensor input .",
+      "published": "2026-11-23T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "296058c1f87a",
       "title": "Databricks Runtime 19: November 23, 2026",
       "link": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-november-23-2026",
@@ -377,6 +503,15 @@
       "title": "OAuth authentication for webhook notification destinations is generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#oauth-authentication-for-webhook-notification-destinations-is-generally-available",
       "summary": "Use OAuth 2.0 client credentials to authenticate webhook notifications with an access token from the configured OAuth token endpoint. See OAuth authentication for webhook destinations .",
+      "published": "2026-11-20T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "127f69fdf761",
+      "title": "Tag Lakeflow Designer files",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#tag-lakeflow-designer-files",
+      "summary": "Add tags to Lakeflow Designer files to organize them by project or team, and filter workspace search results by tag to find them. See Tag a visual data prep file .",
       "published": "2026-11-20T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -580,6 +715,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "4fab93e00b67",
+      "title": "Work inside a group in full screen in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#work-inside-a-group-in-full-screen-in-lakeflow-designer",
+      "summary": "Open a group on the Lakeflow Designer canvas in full screen to work on only its operators. Use Switch group to move between groups, or Back to main flow to return to the canvas. See Group .",
+      "published": "2026-11-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "952431846336",
       "title": "Evaluate streaming responses incrementally with service policies (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#evaluate-streaming-responses-incrementally-with-service-policies-beta",
@@ -703,6 +847,15 @@
       "summary": "On the Lakewatch query page, TIMERANGE_NOW() now returns the end of the selected time range instead of the current time, so you can test a detection rule's predicates against historical data. See Reference the run's window with TIMERANGE_NOW() .",
       "published": "2026-11-16T00:00:00+00:00",
       "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "63e4ae5d2f65",
+      "title": "Choose clustering keys on demand with OPTIMIZE EXTENDED (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#choose-clustering-keys-on-demand-with-optimize-extended-beta",
+      "summary": "Use OPTIMIZE table_name EXTENDED to select clustering keys and cluster a table with automatic liquid clustering for a proof of concept or benchmark. To use this Beta feature, a workspace admin must turn on OPTIMIZE EXTENDED from the Previews page. See Optimize table layout with OPTIMIZE EXTENDED .",
+      "published": "2026-11-16T00:00:00+00:00",
+      "category": "Platform",
       "domain": "docs.databricks.com"
     },
     {
@@ -958,6 +1111,24 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "7b578efad4a7",
+      "title": "Discuss Lakeflow Designer operators on the canvas",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#discuss-lakeflow-designer-operators-on-the-canvas",
+      "summary": "Lakeflow Designer now supports comments pinned to operators, with threaded replies. The table of contents also shows which operator each collaborator has selected. See Discuss work with canvas comments .",
+      "published": "2026-11-12T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "5dbf5db18bd5",
+      "title": "Filter operator output in Lakeflow Designer previews",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#filter-operator-output-in-lakeflow-designer-previews",
+      "summary": "Preview table filters in Lakeflow Designer now include an opt-in Full dataset option that filters the operator's full output beyond preview row limits. The default, Truncated data , filters the loaded preview rows. See Transform data directly in the results table .",
+      "published": "2026-11-12T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "97f935243ad3",
       "title": "Flows are securable objects in Unity Catalog (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#flows-are-securable-objects-in-unity-catalog-beta",
@@ -1120,6 +1291,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "43ca0faba626",
+      "title": "Select sheets and cell ranges in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#select-sheets-and-cell-ranges-in-lakeflow-designer",
+      "summary": "Lakeflow Designer now supports selecting a sheet and cell range when loading Google Sheets or Excel files from Google Drive, SharePoint, or OneDrive. See Google Drive and Microsoft 365 files .",
+      "published": "2026-11-11T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "679785463828",
       "title": "Serverless rate limits are now in Beta",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#serverless-rate-limits-are-now-in-beta",
@@ -1210,6 +1390,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "d031c925702f",
+      "title": "Analyze location data in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#analyze-location-data-in-lakeflow-designer",
+      "summary": "The new Geospatial operator in Lakeflow Designer measures distances, finds nearby records, matches points to polygons, and joins spatial data. See Geospatial .",
+      "published": "2026-11-10T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "ef3aacf98016",
       "title": "Budget alerts can now trigger webhooks (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#budget-alerts-can-now-trigger-webhooks-beta",
@@ -1223,6 +1412,15 @@
       "title": "Google Gemini 4 Carbon is now available on Unity Gateway",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#google-gemini-4-carbon-is-now-available-on-unity-gateway",
       "summary": "Google Gemini 4 Carbon is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-11-10T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "882034a7cc7f",
+      "title": "Keep entered values as text in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#keep-entered-values-as-text-in-lakeflow-designer",
+      "summary": "A new Treat all columns as strings option in the Enter Data operator preserves leading zeros and keeps dates and numbers as text. See Enter Data .",
       "published": "2026-11-10T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -1367,6 +1565,15 @@
       "title": "New jobs compute defaults to Auto access mode",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#new-jobs-compute-defaults-to-auto-access-mode",
       "summary": "When you create new jobs compute in the UI, the access mode now defaults to Auto instead of Dedicated . Auto uses Standard access mode unless a machine learning runtime, a GPU instance type, or a Databricks Runtime version lower than 14.3 is selected. A cluster policy that enforces a different access mode still takes precedence. Existing jobs are not changed. For workspaces with the compliance security profile enabled, this change takes effect in December 2026. See What's coming . See Use standard access mode .",
+      "published": "2026-11-09T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "3b36a08b82cc",
+      "title": "Pair rows with cross joins in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#pair-rows-with-cross-joins-in-lakeflow-designer",
+      "summary": "The Join operator in Lakeflow Designer now supports cross joins, which pair each row of one input with each row of another. See Join .",
       "published": "2026-11-09T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -4822,7 +5029,7 @@
       "id": "64b8eb19664c",
       "title": "Shared Serverless is in Beta",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#shared-serverless-is-in-beta",
-      "summary": "You can now use Shared Serverless to share serverless compute and a pyproject.toml -managed environment across notebooks and files in a Git folder. See Use Shared Serverless for Git folders and bundles .",
+      "summary": "You can now use Shared Serverless to share serverless compute and a pyproject.toml -managed environment across notebooks and files in a Git folder. See Shared Serverless .",
       "published": "2026-09-02T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -13381,7 +13588,7 @@
       "id": "59210a00fb75",
       "title": "Automatic liquid clustering is now available for Spark Declarative Pipelines on Lakeflow",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2025/august#automatic-liquid-clustering-is-now-available-for-spark-declarative-pipelines-on-lakeflow",
-      "summary": "You can now use automatic liquid clustering with Spark Declarative Pipelines on Lakeflow. Use automatic liquid clustering with CLUSTER BY AUTO , and Databricks intelligently chooses clustering keys to optimize query performance. See Automatic liquid clustering , create_streaming_table , table , CREATE MATERIALIZED VIEW (pipelines) , and CREATE STREAMING TABLE (pipelines) .",
+      "summary": "You can now use automatic liquid clustering with Spark Declarative Pipelines on Lakeflow. Use automatic liquid clustering with CLUSTER BY AUTO , and Databricks intelligently chooses clustering keys to optimize query performance. See Use automatic liquid clustering , create_streaming_table , table , CREATE MATERIALIZED VIEW (pipelines) , and CREATE STREAMING TABLE (pipelines) .",
       "published": "2025-08-25T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -14452,7 +14659,7 @@
       "id": "9b92a008be10",
       "title": "Automatic liquid clustering is now GA",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2025/june#automatic-liquid-clustering-is-now-ga",
-      "summary": "Automatic liquid clustering is now generally available. You can enable automatic liquid clustering on Unity Catalog managed tables. Automatic liquid clustering intelligently selects clustering keys to optimize data layout for your queries. See Automatic liquid clustering .",
+      "summary": "Automatic liquid clustering is now generally available. You can enable automatic liquid clustering on Unity Catalog managed tables. Automatic liquid clustering intelligently selects clustering keys to optimize data layout for your queries. See Use automatic liquid clustering .",
       "published": "2025-06-12T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
