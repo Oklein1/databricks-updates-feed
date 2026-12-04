@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-03T04:35:28.010659+00:00",
+  "generated_at": "2026-12-04T05:43:20.787419+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1712,
+  "count": 1722,
   "items": [
+    {
+      "id": "fcb7302f5b40",
+      "title": "Analyze files in volumes with Genie Agents is generally available",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#analyze-files-in-volumes-with-genie-agents-is-generally-available",
+      "summary": "Analyzing files in Unity Catalog volumes with a Genie Agent is now generally available. Agent authors can attach volumes that contain PDFs, Word documents, slide decks, and images, and business users can ask questions across those files and the agent's structured data in Agent mode. Databricks parses and indexes the files automatically and keeps the index in sync as files change. See Analyze files in volumes with a Genie Agent .",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "d6b1473b4dfd",
+      "title": "Configure native Claude Code and Codex settings (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#configure-native-claude-code-and-codex-settings-beta",
+      "summary": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations. See Agent native managed configuration .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "f5c255ec1708",
+      "title": "External knowledge sources are now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-knowledge-sources-are-now-generally-available",
+      "summary": "External knowledge sources are now generally available . Power BI connections now support lineage, and you turn ontology and lineage on or off for each connection instead of from the Previews page. See Connect Power BI as an external knowledge source .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b82ac723c5e1",
+      "title": "Use GitHub Copilot subscriptions and the Copilot app with Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway",
+      "summary": "Bring your own GitHub Copilot subscription to Unity Gateway. Connect the Copilot app to governed models, Model Context Protocol (MCP) tools, and skills. See GitHub Copilot subscription support and Connect GitHub Copilot .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "81bef4a0c33c",
+      "title": "Configure native Claude Code and Codex settings (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#configure-native-claude-code-and-codex-settings-beta",
+      "summary": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations. See Agent native managed configuration .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "889705dca765",
+      "title": "Data Storage in Governance Hub (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#data-storage-in-governance-hub-beta",
+      "summary": "The Data page in Governance Hub now includes Data Storage , which shows how much storage your Unity Catalog tables use across your account. Drill down from metastores to catalogs, schemas, and tables to find your largest tables, see how their storage has grown over the last 30 days, and identify tables with high storage but little usage that are candidates for cleanup. See View data storage .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "096581c0bee9",
+      "title": "Genie Agents can now use other Genie Agents as subagents (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-agents-can-now-use-other-genie-agents-as-subagents-beta",
+      "summary": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains. In Agent mode, the parent agent decides which subagents can help, asks them questions, and includes their answers, tables, and charts in its response. Workspace admins can turn on the Subagents in Genie Agents preview from the Previews page . This feature is in Beta . See Add Genie Agents as subagents .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "7883fb19c30c",
+      "title": "Log in with the Databricks CLI from a machine without a browser (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#log-in-with-the-databricks-cli-from-a-machine-without-a-browser-beta",
+      "summary": "You can now log in with the Databricks CLI on a machine without a browser. Run databricks auth login --use-device-code and approve the login on another device. Requires Databricks CLI 1.29.0 or above and an admin to turn on the preview. See Log in with the Databricks CLI .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "60d0328c2d0e",
       "title": "RTX PRO 6000 GPUs are generally available on AI Runtime",
@@ -26,6 +98,15 @@
       "title": "A refreshed look for the Databricks UI is coming soon",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-refreshed-look-for-the-databricks-ui-is-coming-soon",
       "summary": "In an upcoming release, a refreshed look for the Databricks UI will become the default for all users. The UI refresh updates colors, fonts, borders, and other visual details. It doesn't change any features, workflows, data, or permissions. Before then, you can try the UI refresh by turning it on in your settings. The setting is rolling out gradually, so you may not see it right away. Your choice doesn't affect other users. After the UI refresh becomes the default, you can temporarily switch back to the previous design in your settings. The previous design will be available for a limited time.",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "ae05b31e215c",
+      "title": "OAuth device code authorization will soon be generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#oauth-device-code-authorization-will-soon-be-generally-available",
+      "summary": "OAuth device code authorization will soon be generally available for workspace-level and account-level authorization. Use it to get an OAuth access token on a machine that can't open a browser, such as a remote VM or container, by completing sign-in in a browser on another device. Device code authorization stays off by default. A workspace admin or account admin must turn it on. Device code authorization supports only a limited set of Databricks OAuth applications, such as the Databricks CLI. To use it with another OAuth application, contact Databricks support. See Authorize headless access wi",
       "published": "2026-12-02T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -400,6 +481,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "b9a89e627843",
+      "title": "Claude Sonnet 4.5 will be retired on March 15, 2027",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#claude-sonnet-45-will-be-retired-on-march-15-2027",
+      "summary": "Anthropic Claude Sonnet 4.5 will be retired on March 15, 2027. Anthropic Claude Sonnet 5.5 is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+      "published": "2026-11-23T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "0c088d942e90",
       "title": "Impact analysis in Unity Catalog lineage (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#impact-analysis-in-unity-catalog-lineage-beta",
@@ -430,7 +520,7 @@
       "id": "76a9a1f48770",
       "title": "Typed tensor lists and DataFrame outputs for protobuf requests to custom models (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#typed-tensor-lists-and-dataframe-outputs-for-protobuf-requests-to-custom-models-public-preview",
-      "summary": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32_contents , instead of raw_input_contents . Models can also return a pandas DataFrame with text and numeric columns. Each column becomes an output tensor. This feature is in Public Preview and is only available on endpoints deployed after November 23, 2026. See Protobuf tensor input .",
+      "summary": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32_contents , instead of raw_input_contents . Models can also return a pandas DataFrame with text and numeric columns. Each column becomes an output tensor. This feature is in Public Preview and is only available on endpoints deployed after November 23, 2026. See Send tensor input as protobuf .",
       "published": "2026-11-23T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -1429,7 +1519,7 @@
       "id": "b460471431f5",
       "title": "Text and binary inputs for protobuf requests to custom model serving endpoints (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#text-and-binary-inputs-for-protobuf-requests-to-custom-model-serving-endpoints-public-preview",
-      "summary": "Protobuf requests to custom model serving endpoints can now carry text and binary data, such as titles, images, audio, and documents, as KServe v2 BYTES tensors alongside numeric tensors in the same request. Text and binary model outputs are returned as BYTES tensors. This feature is in Public Preview and is only available on endpoints deployed after November 10, 2026. See Protobuf tensor input .",
+      "summary": "Protobuf requests to custom model serving endpoints can now carry text and binary data, such as titles, images, audio, and documents, as KServe v2 BYTES tensors alongside numeric tensors in the same request. Text and binary model outputs are returned as BYTES tensors. This feature is in Public Preview and is only available on endpoints deployed after November 10, 2026. See Send tensor input as protobuf .",
       "published": "2026-11-10T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -2284,7 +2374,7 @@
       "id": "53b931e0e00f",
       "title": "Genie Agents enhancements and bug fixes",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-and-bug-fixes",
-      "summary": "Guided agent creation : A guided experience now walks you through creating an effective Genie Agent. See Set up an agent with Genie Code . Faster file retrieval (Beta) : Genie Agents now retrieve files faster when answering questions. See How content search works . Content search details hidden from viewers (Beta) : The context panel no longer shows technical content search details, such as the number of files indexed, to users with CAN VIEW or CAN RUN permission on a Genie Agent. See How content search works . Volume file links in embedded agents : Links to volume files in an embedded Genie A",
+      "summary": "Guided agent creation : A guided experience now walks you through creating an effective Genie Agent. See Set up an agent with Genie Code . Faster file retrieval (Beta) : Genie Agents now retrieve files faster when answering questions. See How Databricks prepares your files . Content search details hidden from viewers (Beta) : The context panel no longer shows technical content search details, such as the number of files indexed, to users with CAN VIEW or CAN RUN permission on a Genie Agent. See How Databricks prepares your files . Volume file links in embedded agents : Links to volume files in",
       "published": "2026-10-29T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -3427,7 +3517,7 @@
       "id": "20ecb117747a",
       "title": "Genie Agents enhancements and bug fixes",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-and-bug-fixes-1",
-      "summary": "Connect to external tools (Beta) : A Genie Agent can now search and take actions in external tools like Google Drive and Microsoft 365 through MCP connectors. See Connect a Genie Agent to MCP tools and sources . Automatic content search on attached volumes (Beta) : When you attach a volume to a Genie Agent, Databricks now automatically enables content search for it. See How content search works . Automatic volume sync (Beta) : Content search now stays in sync with attached volumes automatically. When you add, change, or remove files, Databricks updates the index without any manual step. See Ho",
+      "summary": "Connect to external tools (Beta) : A Genie Agent can now search and take actions in external tools like Google Drive and Microsoft 365 through MCP connectors. See Connect a Genie Agent to MCP tools and sources . Automatic content search on attached volumes (Beta) : When you attach a volume to a Genie Agent, Databricks now automatically enables content search for it. See How Databricks prepares your files . Automatic volume sync (Beta) : Content search now stays in sync with attached volumes automatically. When you add, change, or remove files, Databricks updates the index without any manual st",
       "published": "2026-10-08T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -5803,7 +5893,7 @@
       "id": "574564605723",
       "title": "Genie Agents enhancements and bug fixes",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-and-bug-fixes-3",
-      "summary": "Content search for attached volumes (Beta) : For better latency and accuracy when answering questions across larger volumes, you can now optionally enable content search on attached volumes. Content search indexes and prepares your files for the Genie Agent. See How content search works . Analyze files in volumes without Unity Gateway (Beta) : Analyzing files in volumes no longer requires Unity Gateway to be enabled. See Analyze files in volumes with a Genie Agent . Send a prompt with an uploaded file : Uploading a file to a conversation no longer automatically sends a message. You can now sen",
+      "summary": "Content search for attached volumes (Beta) : For better latency and accuracy when answering questions across larger volumes, you can now optionally enable content search on attached volumes. Content search indexes and prepares your files for the Genie Agent. See How Databricks prepares your files . Analyze files in volumes without Unity Gateway (Beta) : Analyzing files in volumes no longer requires Unity Gateway to be enabled. See Analyze files in volumes with a Genie Agent . Send a prompt with an uploaded file : Uploading a file to a conversation no longer automatically sends a message. You c",
       "published": "2026-08-13T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -7315,7 +7405,7 @@
       "id": "2d470e94653b",
       "title": "Protobuf tensor input for custom model serving endpoints (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/july#protobuf-tensor-input-for-custom-model-serving-endpoints-public-preview",
-      "summary": "For custom model serving endpoints with a tensor-based input signature, you can now send the request body as a serialized KServe v2 ModelInferRequest with Content-Type: application/x-protobuf , instead of JSON. This feature is in Public Preview and is only available on endpoints deployed after July 9, 2026. See Protobuf tensor input .",
+      "summary": "For custom model serving endpoints with a tensor-based input signature, you can now send the request body as a serialized KServe v2 ModelInferRequest with Content-Type: application/x-protobuf , instead of JSON. This feature is in Public Preview and is only available on endpoints deployed after July 9, 2026. See Send tensor input as protobuf .",
       "published": "2026-07-09T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -8962,7 +9052,7 @@
       "id": "230006585aaa",
       "title": "Serve custom LLMs with Custom Model Serving (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#serve-custom-llms-with-custom-model-serving-beta",
-      "summary": "You can now serve custom and fine-tuned LLMs on Databricks with a vLLM engine, including multimodal models and PEFT recipes that Foundation Model APIs does not support. Custom LLM Serving is in Beta. See Serve custom LLMs with Custom Model Serving .",
+      "summary": "You can now serve custom and fine-tuned LLMs on Databricks with a vLLM engine, including multimodal models and PEFT recipes that Foundation Model APIs does not support. Custom LLM Serving is in Beta. See Deploy a custom LLM with Model Serving .",
       "published": "2026-05-20T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
