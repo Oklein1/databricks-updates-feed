@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T05:43:20.787419+00:00",
+  "generated_at": "2026-12-05T13:59:42.563647+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1722,
+  "count": 1737,
   "items": [
     {
       "id": "fcb7302f5b40",
@@ -9,6 +9,42 @@
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#analyze-files-in-volumes-with-genie-agents-is-generally-available",
       "summary": "Analyzing files in Unity Catalog volumes with a Genie Agent is now generally available. Agent authors can attach volumes that contain PDFs, Word documents, slide decks, and images, and business users can ask questions across those files and the agent's structured data in Agent mode. Databricks parses and indexes the files automatically and keeps the index in sync as files change. See Analyze files in volumes with a Genie Agent .",
       "published": "2026-12-04T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b6934d91bae0",
+      "title": "Choose models and reasoning effort across Genie",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-models-and-reasoning-effort-across-genie",
+      "summary": "You can now choose a specific model and reasoning effort level in Genie Code , Genie One , and Genie Agents . Auto remains the recommended setting for the best quality and value. An upcoming change affects how requests that use a specific model count toward the free monthly Genie allowance. See What's coming? .",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "84ee21af1776",
+      "title": "Custom tooltips for dashboard charts",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#custom-tooltips-for-dashboard-charts",
+      "summary": "You can now write a custom tooltip for area, bar, line, and scatter charts in AI/BI dashboards. A custom tooltip replaces the default hover content with formatted text that you write, and it can include values from your data and filters. See Custom tooltips .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b398c4e96ed2",
+      "title": "Dashboard enhancements",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements",
+      "summary": "Isolate a series from the legend : Clicking a legend item still cross-filters the dashboard. To show only that series on the chart instead, right-click the legend item. See Apply cross-filtering . Chart selections in embedded dashboards : Applications that embed dashboards for external users can now read the selections viewers make on charts. See Read chart selections and drill-throughs .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "7c4589eca4ac",
+      "title": "Genie One enhancements",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements",
+      "summary": "Download artifacts as PDFs (Beta) : You can now download an artifact as a PDF. See Download an artifact as a PDF . Maps in artifacts (Beta) : Artifacts can now include maps. Share artifacts with individual users (Beta) : You can now share an artifact with individual users, in addition to groups. See Share an artifact .",
+      "published": "2026-12-03T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
@@ -31,6 +67,33 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "e6d647220c60",
+      "title": "Slack and Microsoft Teams Genie app notification destinations are generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#slack-and-microsoft-teams-genie-app-notification-destinations-are-generally-available",
+      "summary": "Slack and Microsoft Teams notification destinations using the Databricks Genie app are now generally available. Workspace admins can connect the app and choose a channel. See Slack and Microsoft Teams Genie app destinations .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "28ba58242c0b",
+      "title": "Store your own Unity Gateway Skills in My Skills (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#store-your-own-unity-gateway-skills-in-my-skills-beta",
+      "summary": "You can now create private Unity Gateway Skills in My Skills, your own location in Unity Catalog. You don't need to set up a catalog, schema, or permissions first. Find My Skills in Catalog Explorer under My Data . To use My Skills, a workspace admin must turn on the Enable Per-user Home Volume preview, and an account admin must turn on the Enhanced Unity AI Gateway preview. See Store skills in My Skills .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "91d92aa2e9a0",
+      "title": "UNDROP CATALOG and UNDROP SCHEMA are generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#undrop-catalog-and-undrop-schema-are-generally-available",
+      "summary": "Recover a dropped Unity Catalog catalog or schema with UNDROP CATALOG or UNDROP SCHEMA in Databricks SQL and Databricks Runtime 19 and above. To find dropped objects, use SHOW CATALOGS DROPPED or SHOW SCHEMAS DROPPED . See UNDROP CATALOG .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "b82ac723c5e1",
       "title": "Use GitHub Copilot subscriptions and the Copilot app with Unity Gateway",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway",
@@ -46,6 +109,33 @@
       "summary": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations. See Agent native managed configuration .",
       "published": "2026-12-03T00:00:00+00:00",
       "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "e121a66349a2",
+      "title": "CREATE OR REPLACE VIEW will soon preserve grants, comments, and tags by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#create-or-replace-view-will-soon-preserve-grants-comments-and-tags-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "Starting January 5, 2027, CREATE OR REPLACE VIEW will update views in-place, instead of dropping and re-creating them, for workspaces with the compliance security profile enabled. Grants, tags, and comments are preserved, with one caveat: you must first remove governed tags on a view column before dropping the column with CREATE OR REPLACE VIEW . Otherwise, the statement fails with a CANNOT_DROP_TAGGED_COLUMN error. To drop grants, tags, and comments explicitly, use CREATE OR REPLACE VIEW <catalog>.<schema>.<view> NOCOPY * … (governed tags are still retained). See CREATE VIEW .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "85a017fa16f0",
+      "title": "Upcoming change for Genie model selection",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-for-genie-model-selection",
+      "summary": "On or after December 15, 2026, only requests that use Auto , Cost optimized , or Flash will be covered by the free monthly Genie allowance. Requests that use a specific model will not be covered. Current Genie promotions continue to apply to all requests through January 31, 2027.",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "122cd031adc9",
+      "title": "Genie Agents can now use other Genie Agents as subagents (Beta)",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-can-now-use-other-genie-agents-as-subagents-beta",
+      "summary": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains. In Agent mode, the parent agent decides which subagents can help, asks them questions, and includes their answers, tables, and charts in its response. Workspace admins can turn on the Subagents in Genie Agents preview from the Previews page . This feature is in Beta . See Add Genie Agents as subagents .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
@@ -94,6 +184,24 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "7a8b86054428",
+      "title": "Databricks Runtime 19: December 2, 2026",
+      "link": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-december-2-2026",
+      "summary": "Behavioral changes CREATE OR REPLACE VIEW now preserves grants, comments, and tags by default : CREATE OR REPLACE VIEW now preserves grants, tags, and comments by updating views in-place, instead of dropping and re-creating the view. One caveat applies: you must first remove governed tags on a view column before dropping the column via CREATE OR REPLACE VIEW . Otherwise, the statement fails with a CANNOT_DROP_TAGGED_COLUMN error to protect the attribute-based access control (ABAC) policies that depend on them ( learn more ). Use CREATE OR REPLACE VIEW <catalog>.<schema>.<view> NOCOPY * … to dr",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "6ca90d946911",
+      "title": "CREATE OR REPLACE VIEW now preserves grants, comments, and tags by default",
+      "link": "https://docs.databricks.com/aws/en/release-notes/serverless#create-or-replace-view-now-preserves-grants-comments-and-tags-by-default",
+      "summary": "CREATE OR REPLACE VIEW now preserves grants, tags, and comments by updating views in-place, instead of dropping and re-creating the view. One caveat applies: you must first remove governed tags on a view column before dropping the column via CREATE OR REPLACE VIEW . Otherwise, the statement fails with a CANNOT_DROP_TAGGED_COLUMN error to protect the attribute-based access control (ABAC) policies that depend on them ( learn more ). Use CREATE OR REPLACE VIEW <catalog>.<schema>.<view> NOCOPY * … to drop grants, tags and comments on the view explicitly (governed tags are still retained). See CREA",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "9c5bac672d84",
       "title": "A refreshed look for the Databricks UI is coming soon",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-refreshed-look-for-the-databricks-ui-is-coming-soon",
@@ -109,6 +217,15 @@
       "summary": "OAuth device code authorization will soon be generally available for workspace-level and account-level authorization. Use it to get an OAuth access token on a machine that can't open a browser, such as a remote VM or container, by completing sign-in in a browser on another device. Device code authorization stays off by default. A workspace admin or account admin must turn it on. Device code authorization supports only a limited set of Databricks OAuth applications, such as the Databricks CLI. To use it with another OAuth application, contact Databricks support. See Authorize headless access wi",
       "published": "2026-12-02T00:00:00+00:00",
       "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "731155b4fb71",
+      "title": "CREATE OR REPLACE VIEW now preserves grants, comments, and tags by default",
+      "link": "https://docs.databricks.com/aws/en/sql/release-notes/2026#create-or-replace-view-now-preserves-grants-comments-and-tags-by-default",
+      "summary": "CREATE OR REPLACE VIEW now preserves grants, tags, and comments by updating views in-place, instead of dropping and re-creating the view. One caveat applies: you must first remove governed tags on a view column before dropping the column via CREATE OR REPLACE VIEW . Otherwise, the statement fails with a CANNOT_DROP_TAGGED_COLUMN error to protect the attribute-based access control (ABAC) policies that depend on them ( learn more ). Use CREATE OR REPLACE VIEW <catalog>.<schema>.<view> NOCOPY * … to drop grants, tags and comments on the view explicitly (governed tags are still retained). See CREA",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "SQL",
       "domain": "docs.databricks.com"
     },
     {
@@ -202,9 +319,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "b398c4e96ed2",
+      "id": "f0e9f5192a72",
       "title": "Dashboard enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-1",
       "summary": "Larger subscription email attachments : Dashboard subscription emails now support up to 24 MB of combined attachments, up from 9 MB. See Dashboard subscription limits . Excel downloads keep column formatting : Excel ( .xlsx ) files downloaded from a table widget now keep the widget's column display names and column widths. See Download results .",
       "published": "2026-11-26T00:00:00+00:00",
       "category": "AI/BI",
@@ -490,6 +607,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "c150f5ca64be",
+      "title": "Gemini 3.7 Flash will be retired on January 14, 2027",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#gemini-37-flash-will-be-retired-on-january-14-2027",
+      "summary": "Google Gemini 3.7 Flash will be retired on January 14, 2027. Google Gemini 4 Hydrogen is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+      "published": "2026-11-23T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "0c088d942e90",
       "title": "Impact analysis in Unity Catalog lineage (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#impact-analysis-in-unity-catalog-lineage-beta",
@@ -634,18 +760,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "f0e9f5192a72",
+      "id": "16e0ee5d2240",
       "title": "Dashboard enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-1",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-2",
       "summary": "Recreate dashboards from screenshots : Genie Code for dashboard authoring now reproduces the visual styling of a screenshot more closely when you recreate a dashboard from it.",
       "published": "2026-11-19T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "7c4589eca4ac",
+      "id": "55c6b193b4ba",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-1",
       "summary": "Push notifications on Android (Public Preview) : The Genie mobile app now sends push notifications on Android for long-running prompts and scheduled tasks. See Push notifications . Voice input in Genie One : Voice input is now generally available in Genie One on the web, in the desktop app, and in the mobile app. You can dictate prompts, and voice input transcribes your speech into text. Voice input is available in US and EU regions. Workspace skills and skills from other folders : Genie One now lists workspace skills and skills from other folders that you register in Genie Code. You can't edi",
       "published": "2026-11-19T00:00:00+00:00",
       "category": "AI/BI",
@@ -1084,6 +1210,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "b0f098f7bc36",
+      "title": "Databricks Runtime 19: November 13, 2026",
+      "link": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-november-13-2026",
+      "summary": "Apache Spark version Databricks Runtime 19 is now based on Apache Spark 4.3.0. It was originally based on Apache Spark 4.2.0 when it became generally available (GA) on July 23, 2026.",
+      "published": "2026-11-13T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "7ef3edc676b3",
       "title": "Files API 3.0 will soon be generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#files-api-30-will-soon-be-generally-available",
@@ -1147,9 +1282,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "55c6b193b4ba",
+      "id": "8be67ef53350",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-1",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-2",
       "summary": "Scheduled task emails to other users : Scheduled tasks in Genie One can now send emails to other users in your organization, not just to you. See Scheduled tasks in Genie One . Mobile app links : Links to Genie One chats and published dashboards now open directly in the Genie mobile app on iOS and Android. See Use Genie on mobile .",
       "published": "2026-11-12T00:00:00+00:00",
       "category": "AI/BI",
@@ -1858,9 +1993,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "8be67ef53350",
+      "id": "9aa1bc61f4c2",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-2",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-3",
       "summary": "Genie traces in the unified trace table (Beta) : Genie Code and Genie One turns can now be exported to the Unity Gateway unified trace table as OpenTelemetry spans. A workspace admin turns on tracing for each product from the Previews page. By default, only the trace table's owner can query the traces. See Monitor Genie Code and Genie One with the unified trace table . Faster responses : Genie One now responds more quickly when you ask a question. Expand visualizations : You can now open a visualization from a Genie One response in the side panel, where you can interact with it at a larger siz",
       "published": "2026-11-05T00:00:00+00:00",
       "category": "AI/BI",
@@ -2758,18 +2893,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "16e0ee5d2240",
+      "id": "12c506fda556",
       "title": "Dashboard enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-2",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-3",
       "summary": "Private bookmarks : Dashboard viewers can now save filter combinations as private bookmarks to return to later. Private bookmarks are visible only to the user who creates them. See Save a private bookmark . PDF download page selection : When you download a published dashboard as a PDF, you can now select specific pages or All pages to include in a single PDF. See Download a published dashboard as a PDF . Bulk import from Power BI and Tableau : Genie Code can now import up to 100 Power BI or Tableau files at a time as AI/BI dashboards and metric views. See Import multiple files in bulk . Field ",
       "published": "2026-10-22T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "9aa1bc61f4c2",
+      "id": "8522400bd780",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-3",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-4",
       "summary": "Conversation outline : Use the conversation outline along the left edge of Genie One conversations to jump between your messages. Hover over a tick in the outline to preview a message and the start of its response. See Navigate a long conversation . Upload skills (Public Preview) : You can now click Upload skills to upload your existing skill files and folders to your skills folder in the workspace. See Upload a skill . Snippets from external tool queries (Public Preview) : Genie Ontology now also extracts snippets from queries that external tools , such as dbt, run on Databricks. These runs a",
       "published": "2026-10-22T00:00:00+00:00",
       "category": "AI/BI",
@@ -3073,9 +3208,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "8522400bd780",
+      "id": "58eb5178abbc",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-4",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-5",
       "summary": "Collaborative document editing : People you share a Genie One document with can now edit it if they have CAN EDIT permission. See Share a document . Group memberships in user info : When Genie One retrieves a user's information, it now also returns the user's group memberships. You can use workspace instructions and table descriptions to tailor how Genie One responds to members of specific groups. Reuse context from past investigations : When you ask a question similar to one you asked before, Genie One can now use the context from the earlier investigation to answer faster. See Recall past co",
       "published": "2026-10-15T00:00:00+00:00",
       "category": "AI/BI",
@@ -3838,9 +3973,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "58eb5178abbc",
+      "id": "248d96cddf33",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-5",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-6",
       "summary": "Streaming responses : Genie One now streams responses in real time as they're generated, so answers appear progressively instead of loading all at the same time. Personalized sample questions : Personalized sample questions now appear beneath the search bar on the Genie One homepage.",
       "published": "2026-10-01T00:00:00+00:00",
       "category": "AI/BI",
@@ -4180,9 +4315,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "248d96cddf33",
+      "id": "980cf429b951",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-6",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-7",
       "summary": "Pin a chat : You can now pin a chat to keep it at the top of the sidebar. See Manage chats in the sidebar . Larger file uploads : You can now upload files larger than 10 MB to a Genie One conversation. See Upload a file . Automatic tool action approval : Genie One can now automatically approve tool actions for the rest of a chat. An AI classifier checks each action against your request and blocks any that fall outside its scope. MCP writes in the mobile app (Beta) : The Genie One mobile app now supports MCP write actions from connected tools. See Connect Genie One to external applications with",
       "published": "2026-09-24T00:00:00+00:00",
       "category": "AI/BI",
@@ -4549,9 +4684,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "980cf429b951",
+      "id": "282816f79a88",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-7",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-8",
       "summary": "Multiple files and folders in skills : A Genie One skill can now include multiple files and sub-folders, up to three folders deep and 50 files or folders per skill. Skills can load text files only. See Skills in Genie One .",
       "published": "2026-09-17T00:00:00+00:00",
       "category": "AI/BI",
@@ -4819,9 +4954,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "12c506fda556",
+      "id": "66bf80945513",
       "title": "Dashboard enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-3",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-4",
       "summary": "More Tableau calculations in /importBI : Importing Tableau reports with the /importBI Genie Code command now supports more cases of parameterized calculations. See Import BI files using Genie Code . Relationship-scoped filters (Public Preview) : On a dashboard with relationships, each widget now responds only to filters whose dataset is related to it, so a filter no longer affects unrelated charts. See Dashboard relationships . Choose the warehouse for materialization : When you export a dashboard dataset as a materialized view in Unity Catalog, you can now choose which SQL warehouse runs the ",
       "published": "2026-09-10T00:00:00+00:00",
       "category": "AI/BI",
@@ -4846,9 +4981,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "282816f79a88",
+      "id": "814b1a90ad74",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-8",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-9",
       "summary": "Genie Code skills in Genie One (Beta) : Genie Code skills now appear and are turned on by default in Genie One. Turn individual skills on or off on the customization page. Backend steering : You can now send steering messages to Genie One while it's answering, so you can guide a response without waiting for it to finish. PowerPoint uploads : You can now upload PowerPoint ( .pptx ) files to a Genie One conversation. See Upload a file . Memory confirmation prompts (Beta) : Genie One can now suggest a memory when it detects a fact worth remembering in your request and asks you to confirm before s",
       "published": "2026-09-10T00:00:00+00:00",
       "category": "AI/BI",
@@ -5062,9 +5197,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "814b1a90ad74",
+      "id": "937a01c24031",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-9",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-10",
       "summary": "Ask Genie button hidden when unsupported : In embedded dashboards, the Ask Genie button is now hidden when it isn't supported. See Ask Genie in embedded dashboards . Push notifications for scheduled tasks (Public Preview) : The Genie mobile app can now send push notifications for scheduled tasks to iOS devices. See Push notifications .",
       "published": "2026-09-03T00:00:00+00:00",
       "category": "AI/BI",
@@ -5350,9 +5485,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "937a01c24031",
+      "id": "47f36f300b5e",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-10",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-11",
       "summary": "Open Unity Catalog tables in Genie : You can now open Unity Catalog tables directly in Genie without navigating to Catalog Explorer. See Open tables . Tables in chat : Opening a table from chat keeps you in the conversation. View overview details, columns, and sample data next to your chat. Tables in Discover : Opening a table from Discover shows a full-page catalog-style view optimized for Genie. Ask Genie : From a table in Discover, click Ask Genie to start a chat about that table. Request access : If you only have browse access, you can request access from the table view. Pin chats : You ca",
       "published": "2026-08-27T00:00:00+00:00",
       "category": "AI/BI",
@@ -5692,9 +5827,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "47f36f300b5e",
+      "id": "baad780c9faf",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-11",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-12",
       "summary": "Scheduled task consistency : Scheduled tasks now look up past runs to keep run-to-run outputs consistent. See Scheduled tasks in Genie One . Export documents to PDF : You can now export Genie One documents to PDF. See Documents in Genie One . Genie mobile (Public Preview) : Enhancements to the Genie mobile app: Switch workspaces without signing out : You can now switch between workspaces from within the app instead of signing out and back in. See Switch workspaces . Sign in behind account-level IP access lists : If you were blocked at mobile sign-in by an account-level IP access list, you can ",
       "published": "2026-08-20T00:00:00+00:00",
       "category": "AI/BI",
@@ -5740,7 +5875,7 @@
       "id": "b9df16d76ba9",
       "title": "Choose an effort level in Genie Code",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/august#choose-an-effort-level-in-genie-code",
-      "summary": "You can now set the effort level for Genie Code to balance response quality and cost. Auto (default) gives you the highest quality responses. For simpler tasks, select Low to use a faster, lower-cost model. See Select a level of effort .",
+      "summary": "You can now set the effort level for Genie Code to balance response quality and cost. Auto (default) gives you the highest quality responses. For simpler tasks, select Low to use a faster, lower-cost model. See Choose a model and effort .",
       "published": "2026-08-19T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -5899,9 +6034,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "baad780c9faf",
+      "id": "4d8a57804896",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-12",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-13",
       "summary": "Ontology snippets now available to all customers (Public Preview) : Ontology snippets in the Genie Ontology are now available to all customers. Customers no longer need to request access. See Genie Ontology . Workspace instructions : Workspace-level instructions for chat in Genie One are now generally available. See Add workspace instructions for Genie One chat . Upload images and Word documents : Genie One now supports uploading images (PNG, JPG, and JPEG) and Word ( .docx ) files to a conversation, in addition to CSV and Excel files. See Upload a file . MCP writes (Beta) : Genie One now supp",
       "published": "2026-08-13T00:00:00+00:00",
       "category": "AI/BI",
@@ -6268,9 +6403,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "4d8a57804896",
+      "id": "06fa39262f49",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-13",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-14",
       "summary": "Upload PDF files to a conversation (Beta) : You can now upload PDF files to a Genie One conversation alongside CSV and Excel files. Genie One parses PDFs asynchronously. See Upload a file . Mention workspace users in document comments : In a document, you can now mention workspace users in a comment. Genie Ontology enabled by default (Public Preview) : The ontology is a unified context layer that gives Genie a business-aware map of your organization. It is now enabled by default. See Genie Ontology .",
       "published": "2026-08-06T00:00:00+00:00",
       "category": "AI/BI",
@@ -6664,9 +6799,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "06fa39262f49",
+      "id": "c4f803eee382",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-14",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-15",
       "summary": "Run a scheduled task on demand : When you author a scheduled task, you can now select Run now to run it immediately. See Scheduled tasks in Genie One . Rename a conversation : You can now rename a conversation by clicking its title in the chat header and editing it inline. Enter a workspace URL when signing in to the Genie mobile app : You can now enter your workspace URL manually when you sign in to the Genie mobile app. This helps you sign in when automatic workspace discovery or the default sign-in flow doesn't work in your environment. See Sign in with a workspace URL .",
       "published": "2026-07-30T00:00:00+00:00",
       "category": "AI/BI",
@@ -6856,7 +6991,7 @@
       "id": "aca05ffd078c",
       "title": "Databricks Runtime 19 and Databricks Runtime 19 for Machine Learning are now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/july#databricks-runtime-19-and-databricks-runtime-19-for-machine-learning-are-now-generally-available",
-      "summary": "Databricks Runtime 19 and Databricks Runtime 19 for Machine Learning are now generally available (GA), powered by Apache Spark 4.3.0. For release notes, see Databricks Runtime 19 and Databricks Runtime 19 for Machine Learning .",
+      "summary": "Databricks Runtime 19 and Databricks Runtime 19 for Machine Learning are now generally available (GA), powered by Apache Spark 4.2.0. For release notes, see Databricks Runtime 19 and Databricks Runtime 19 for Machine Learning .",
       "published": "2026-07-23T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -7375,9 +7510,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "c4f803eee382",
+      "id": "7a07bcf2929f",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-15",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-16",
       "summary": "Document citations : Documents now show citations that link content back to the data and sources Genie One used to generate the document. See View citations . Document version history : Documents now keep a version history so you can review earlier versions. See View version history . Open document links in soft tabs : Documents now support soft tabs, so you can open links without leaving the document. See Open links in soft tabs . GitHub MCP (Beta) : The GitHub MCP connection for Genie One is now in Beta. See Enable GitHub write access and private repository access . Genie One MCP App (Beta) ",
       "published": "2026-07-09T00:00:00+00:00",
       "category": "AI/BI",
@@ -7825,9 +7960,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "7a07bcf2929f",
+      "id": "b5580999461e",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-16",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-17",
       "summary": "Share chats with account users : You can now share Genie One chats with all users in your account as read-only. See Share a chat . New external source connections (Beta) : Chat in Genie One now supports connecting to Gmail and additional Microsoft 365 apps (Teams, Outlook, and Calendar). See Connect Genie One to external applications with MCP . Scheduled task frequency limit : Scheduled tasks can no longer be created with a frequency greater than daily. Hourly and per-minute frequencies are no longer supported. Contact your Databricks account team if you require more frequent scheduling. Sched",
       "published": "2026-06-25T00:00:00+00:00",
       "category": "AI/BI",
@@ -7969,18 +8104,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "66bf80945513",
+      "id": "f6eb4d54a65a",
       "title": "Dashboard enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-4",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-5",
       "summary": "Table header color customization : Authors can now set font color, background color, and text formatting for table column headers. See Table layout settings . Dashboard relationships (Private Preview) : Dashboard relationships, which allow users to create complex multi-fact data models, are now in Private Preview. See Dashboard relationships . Local metric view parameters : Local metric views now support parameters, allowing Databricks to dynamically change query inputs based on user selections in a UI. See Local metric views . Local metric view wildcard expressions : Local metric views now su",
       "published": "2026-06-18T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "b5580999461e",
+      "id": "f6e47db82e56",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-17",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-18",
       "summary": "Scheduled tasks for consumer entitlement users : Consumer entitlement users can now create scheduled tasks without needing the SQL entitlement. See Scheduled tasks in Genie One .",
       "published": "2026-06-18T00:00:00+00:00",
       "category": "AI/BI",
@@ -8104,9 +8239,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "f6e47db82e56",
+      "id": "a7235977445e",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-18",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-19",
       "summary": "Chat in Genie One : Chat in Genie One is now generally available. Chat provides a unified interface for asking data questions in natural language using your Genie Agents (formerly Genie Spaces), dashboards, queries, and metric views. See Chat in Genie One . Documents in Genie One : Creating and sharing documents from Genie One chat conversations is now generally available. Ask Genie One to draft a document, or click Draft a document from the homepage. Genie One generates the document and opens it in a canvas pane alongside the conversation, where you can edit and share it. See Documents in Gen",
       "published": "2026-06-15T00:00:00+00:00",
       "category": "AI/BI",
@@ -8143,7 +8278,7 @@
       "id": "9faee7566c5a",
       "title": "Databricks Runtime 19 and Databricks Runtime 19 for Machine Learning are in Beta",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/june#databricks-runtime-19-and-databricks-runtime-19-for-machine-learning-are-in-beta",
-      "summary": "Databricks Runtime 19 and Databricks Runtime 19 for Machine Learning are now in Beta, powered by Apache Spark 4.3.0. For release notes, see Databricks Runtime 19 (Beta) and Databricks Runtime 19 for Machine Learning (Beta) .",
+      "summary": "Databricks Runtime 19 and Databricks Runtime 19 for Machine Learning are now in Beta, powered by Apache Spark 4.2.0. For release notes, see Databricks Runtime 19 (Beta) and Databricks Runtime 19 for Machine Learning (Beta) .",
       "published": "2026-06-15T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -8197,7 +8332,7 @@
       "id": "3540bfbaebc7",
       "title": "Databricks Runtime 19 (Beta): June 15, 2026",
       "link": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-beta-june-15-2026",
-      "summary": "Databricks Runtime 19 is now available in Beta, powered by Apache Spark 4.3.0. Behavioral changes JDK 17 removed : Databricks Runtime 19 only supports JDK 21. Previously, Databricks Runtime 18 included JDK 17 as a fallback option that could be selected using the JNAME environment variable. That fallback is no longer available in Databricks Runtime 19. Clusters that set JNAME=zulu17-ca-amd64 (or the ARM equivalent) must remove that environment variable before upgrading. Python packages removed : Compared to Databricks Runtime 18, approximately 90 standard runtime packages are removed in Databri",
+      "summary": "Databricks Runtime 19 is now available in Beta, powered by Apache Spark 4.2.0. Behavioral changes JDK 17 removed : Databricks Runtime 19 only supports JDK 21. Previously, Databricks Runtime 18 included JDK 17 as a fallback option that could be selected using the JNAME environment variable. That fallback is no longer available in Databricks Runtime 19. Clusters that set JNAME=zulu17-ca-amd64 (or the ARM equivalent) must remove that environment variable before upgrading. Python packages removed : Compared to Databricks Runtime 18, approximately 90 standard runtime packages are removed in Databri",
       "published": "2026-06-15T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -8590,9 +8725,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "f6eb4d54a65a",
+      "id": "6ef106d212bc",
       "title": "Dashboard enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-5",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-6",
       "summary": "Bookmark filter combinations : Dashboard authors can now save filter combinations as shared bookmarks, which viewers can quickly apply. See Bookmarks . Pivot table column improvements : Pivot table columns can now expand and collapse. See Pivot table configuration . Theme customization enhancements : New theme customization options are now available, including the ability to change axis and grid line colors, adjust widget layout (margin, padding, corner radius, and shadow), and apply a color ramp. See Manage AI/BI dashboard workspace themes . Workspace theme settings : New theme settings are n",
       "published": "2026-06-04T00:00:00+00:00",
       "category": "AI/BI",
@@ -8608,9 +8743,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "a7235977445e",
+      "id": "c3a1a5b0a7f5",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-19",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-20",
       "summary": "Workspace-level Genie One customization : Workspace admins can now customize Genie One at the workspace level. Under workspace settings, admins can configure colors, a logo, a markdown welcome message, and pinned content. See Customize the Genie One homepage . Certified object prioritization : Chat in Genie One now acknowledges and prioritizes certified objects. User skills (Public Preview) : You can now create personal user skills to extend chat in Genie One with custom capabilities. A skill is a repeatable task you teach Genie One one time and run whenever you need it, such as building your ",
       "published": "2026-06-04T00:00:00+00:00",
       "category": "AI/BI",
@@ -8797,9 +8932,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "c3a1a5b0a7f5",
+      "id": "921bc5da1f9e",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-20",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-21",
       "summary": "Managed MCP Server (Beta) : Genie One now has a Managed MCP Server. Any agent can ask natural-language data questions across Genie Agents (formerly Genie Spaces) and Unity Catalog data and receive grounded answers. See Databricks data and tools .",
       "published": "2026-05-28T00:00:00+00:00",
       "category": "AI/BI",
@@ -8950,9 +9085,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "921bc5da1f9e",
+      "id": "e6dc3fb430a6",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-21",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-22",
       "summary": "Direct link to associated dashboard : Genie One now surfaces a direct link to the associated dashboard when hovering over entities in the chat pane. Ask Genie on the workspace homepage : Ask Genie has been added to the workspace homepage. See Homepage .",
       "published": "2026-05-21T00:00:00+00:00",
       "category": "AI/BI",
@@ -9364,9 +9499,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "e6dc3fb430a6",
+      "id": "739ec7588280",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-22",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-23",
       "summary": "Workspace instructions for chat in Genie One : Workspace admins can now create a /Workspace/.genie_workspace_instructions.md file to add custom instructions that apply to all chat conversations in the workspace. See Chat in Genie One . Atlassian and Glean MCP connections (Beta) : You can now connect chat in Genie One to the Atlassian and Glean MCPs from within the chat box. Server-sent events support (Public Preview) : Externally hosted MCP servers that use server-sent events are now supported.",
       "published": "2026-05-07T00:00:00+00:00",
       "category": "AI/BI",
@@ -9742,9 +9877,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "739ec7588280",
+      "id": "2cce02682498",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-23",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-24",
       "summary": "Databricks Apps search : You can now search for Databricks Apps from the Genie One search bar.",
       "published": "2026-04-23T00:00:00+00:00",
       "category": "AI/BI",
@@ -10048,9 +10183,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "6ef106d212bc",
+      "id": "68b66da6fc37",
       "title": "Dashboard enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-6",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-7",
       "summary": "Local metric views (Public Preview) : A new dataset type lets you create metric views directly in a dashboard using a low-code visual interface, without publishing to Unity Catalog first. See Local metric views . Edit hex color values inline : Authors can now click directly on a hex color value to edit it in place. View SQL for visualization widgets : Authors can now view the SQL behind specific visualization widgets while in draft mode. See View the visualization query . External embedding is now generally available : Embedding dashboards for external users is now generally available. See Wha",
       "published": "2026-04-09T00:00:00+00:00",
       "category": "AI/BI",
@@ -10066,9 +10201,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "2cce02682498",
+      "id": "ddcf46624fb4",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-24",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-25",
       "summary": "Account-level Genie One is now generally available : Account-level Genie One now includes Databricks Apps, Domains, and Genie. See Genie One . Updated workspace Genie One navigation : The workspace Genie One left-hand navigation has been updated and now includes Genie Code chat history.",
       "published": "2026-04-09T00:00:00+00:00",
       "category": "AI/BI",
@@ -10183,9 +10318,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "ddcf46624fb4",
+      "id": "fad015002330",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-25",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-26",
       "summary": "Account Genie One is now in Public Preview : Account-level Genie One is now in Public Preview. Genie One provides a single location to view dashboards, apps, and Genie across all workspaces. See Genie One . Navigation between Genie One surfaces : Users can now navigate between Account Genie One and workspace Genie One.",
       "published": "2026-04-02T00:00:00+00:00",
       "category": "AI/BI",
@@ -11263,9 +11398,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "fad015002330",
+      "id": "86cdf9048233",
       "title": "Genie One enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-26",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-27",
       "summary": "App thumbnail uploads : Customers can now upload thumbnails as the preview image for Databricks apps.",
       "published": "2026-02-05T00:00:00+00:00",
       "category": "AI/BI",
