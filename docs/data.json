@@ -1,8 +1,143 @@
 {
-  "generated_at": "2026-12-07T16:39:28.586038+00:00",
+  "generated_at": "2026-12-08T16:12:39.725643+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1737,
+  "count": 1762,
   "items": [
+    {
+      "id": "e26515126360",
+      "title": "Agent Memory History",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history",
+      "summary": "You can trace a change to an agent memory entry back to the agent session, API request, or memory pipeline run that made it, and compare the entry's recorded versions. Use the REST API or the Agent Bricks CLI to list and inspect changes. Memory history records new memories written to managed memory stores created after December 8, 2026. See Memory history .",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "58ea4b889527",
+      "title": "TeamDesk connector is available in Beta",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#teamdesk-connector-is-available-in-beta",
+      "summary": "The managed TeamDesk connector is now available in Beta in Databricks Lakeflow Connect. Workspace admins can enable Lakeflow Connect for TeamDesk on the Previews page . Use the connector to ingest the records of every table in a TeamDesk database, plus table and column metadata, into Databricks. The connector uses TeamDesk REST API authorization tokens and discovers database tables automatically.",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9afadc7f7ffc",
+      "title": "Auto-scoping for personal access tokens is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#auto-scoping-for-personal-access-tokens-is-now-generally-available",
+      "summary": "Auto-scoping for personal access tokens is now generally available. It narrows a token's scopes to the APIs it uses after 30 days of observation. For some workspaces, including those with the compliance security profile enabled, an admin must turn it on. See Auto-scoping for personal access tokens .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "41834d6d2235",
+      "title": "AWS Secrets Manager secrets in Unity Catalog are generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#aws-secrets-manager-secrets-in-unity-catalog-are-generally-available",
+      "summary": "You can now reference secrets from AWS Secrets Manager in connections, notebooks, jobs, and more, governed by Unity Catalog. Unity Catalog stores only secret names and metadata and reads the current value at runtime. See AWS Secrets Manager secrets in Unity Catalog .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "63dd70653387",
+      "title": "CAN VIEW permission for compute is generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#can-view-permission-for-compute-is-generally-available",
+      "summary": "You can now grant CAN VIEW for read-only access to compute configurations, the Spark UI, and metrics. CAN VIEW does not grant permission to run code on compute. See Compute ACLs .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a92398284439",
+      "title": "Choose clustering keys on demand with OPTIMIZE EXTENDED (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-clustering-keys-on-demand-with-optimize-extended-beta",
+      "summary": "Use OPTIMIZE EXTENDED to select clustering columns and cluster tables with automatic liquid clustering for a proof of concept or benchmark, or get recommendations for other tables. See Optimize table layout with OPTIMIZE EXTENDED .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "08af8df0373d",
+      "title": "Inspect service policy decisions in unified traces (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#inspect-service-policy-decisions-in-unified-traces-beta",
+      "summary": "Unified traces now show service policy evaluations and evaluator calls. Use them to find which policy blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions. See Inspect service policy decisions .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b2bab24e5a1d",
+      "title": "Lineage for user-defined functions is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lineage-for-user-defined-functions-is-now-generally-available",
+      "summary": "Unity Catalog lineage now captures SQL, Python, and Scala user-defined functions (UDFs). The Lineage tab for a UDF in Catalog Explorer lists the jobs, pipelines, notebooks, queries, and data assets that use it, so you can assess the impact before you change a shared UDF. The lineage graph also shows the UDFs that transform data between tables and views. See View UDF lineage .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "4b8f7ccef1dc",
+      "title": "Replicate shared data across regions and clouds with OpenSharing Global Distribution (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replicate-shared-data-across-regions-and-clouds-with-opensharing-global-distribution-beta",
+      "summary": "Providers can now use Global Distribution to replicate the data in a share to each recipient's region. Recipients read from a local replica, and providers avoid cross-region and cross-cloud egress on recipient reads. See Replicate shared data with Global Distribution .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "89e1b1f7c8d7",
+      "title": "Run per-micro-batch operations with streaming_batch_id() (GA)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-per-micro-batch-operations-with-streaming_batch_id-ga",
+      "summary": "streaming_batch_id() is generally available. Use it to run aggregation, deduplication, sorting, and window functions statelessly on each micro-batch, without foreachBatch or cross-batch state. See Run per-micro-batch operations with streaming_batch_id() .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "12cc0bd18e7a",
+      "title": "Unity Catalog secrets in Unity Catalog connections are generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#unity-catalog-secrets-in-unity-catalog-connections-are-generally-available",
+      "summary": "You can now use Unity Catalog secrets in Unity Catalog connections for Lakehouse Federation, Lakeflow Connect, and more. Secrets can be Databricks-managed or backed by your cloud secret manager. See Use secrets in connections and AWS Secrets Manager secrets in Unity Catalog .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "8de3fcf8f0ed",
+      "title": "Web search in Genie Code and Genie One is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#web-search-in-genie-code-and-genie-one-is-now-generally-available",
+      "summary": "Web search in Genie Code and Genie One is now generally available and rolling out to eligible workspaces, on by default. Admins control it on the Previews page. With the compliance security profile, web search is off by default and supports only HIPAA. See Search the web with Genie Code .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "daf63741062e",
+      "title": "Databricks Runtime 19: December 7, 2026",
+      "link": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-december-7-2026",
+      "summary": "Library and environment updates Updated Java from Zulu21.52+203-CA to Zulu21.54+201-CA . Updated Java libraries: com.databricks.databricks-sdk-java from 0.53.0 to 0.141.0 com.github.ben-manes.caffeine.caffeine from 2.9.3 to 3.2.4 com.google.errorprone.error_prone_annotations from 2.47.0 to 2.49.0 io.delta.delta-sharing-client_2.13 from 1.4.0 to 1.5.0 io.netty.netty-all from 4.2.13.Final to 4.2.18.Final io.netty.netty-buffer from 4.2.13.Final to 4.2.18.Final io.netty.netty-codec from 4.2.13.Final to 4.2.18.Final io.netty.netty-codec-base from 4.2.13.Final to 4.2.18.Final io.netty.netty-codec-cl",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "7f95276271b9",
+      "title": "Inspect service policy decisions in unified traces (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#inspect-service-policy-decisions-in-unified-traces-beta",
+      "summary": "Unified traces now show service policy evaluations and evaluator calls. Use them to find which policy blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions. See Inspect service policy decisions .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "e275856e27d1",
+      "title": "AWS Secrets Manager support in Unity Catalog will be enabled by default for workspaces with the compliance security profile",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#aws-secrets-manager-support-in-unity-catalog-will-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile",
+      "summary": "Starting January 7, 2027, Unity Catalog support for AWS Secrets Manager will be enabled by default for workspaces with the compliance security profile enabled. Reference secrets from AWS Secrets Manager in connections, notebooks, jobs, and more across workspaces with centralized governance. Unity Catalog stores only secret names and metadata with the current value read at runtime. Workspace admins can enable the feature early from the Previews page . See AWS Secrets Manager secrets in Unity Catalog .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "fcb7302f5b40",
       "title": "Analyze files in volumes with Genie Agents is generally available",
@@ -10,6 +145,33 @@
       "summary": "Analyzing files in Unity Catalog volumes with a Genie Agent is now generally available. Agent authors can attach volumes that contain PDFs, Word documents, slide decks, and images, and business users can ask questions across those files and the agent's structured data in Agent mode. Databricks parses and indexes the files automatically and keeps the index in sync as files change. See Analyze files in volumes with a Genie Agent .",
       "published": "2026-12-04T00:00:00+00:00",
       "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "8f1d92b02fb0",
+      "title": "File upload in Genie One and Genie Agents is now available by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#file-upload-in-genie-one-and-genie-agents-is-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "File upload in Genie One and Genie Agents is now available by default for workspaces that have the compliance security profile enabled. In all workspaces, PDF uploads in Genie Agents and PDF, Word, and PowerPoint uploads in Genie One require ai_parse_document availability for the workspace's region and compliance standard. See Upload a file and Upload a file to a Genie Agent .",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b8186fc912dc",
+      "title": "Amazon Ergo 1.0 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#amazon-ergo-10-is-now-available-on-unity-gateway",
+      "summary": "Amazon Ergo 1.0 is now available on Unity Gateway. Use the model service name system.ai.amazon-ergo-1-0 in your requests. You can access this model using Foundation Model APIs . This launch supports pay-per-token requests. Input and output model tokens are free during the launch. Other Unity Gateway fees can apply. Batch inference and provisioned throughput are not supported. Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "06e42d2bc1cb",
+      "title": "Apply AI guardrails across Unity Catalog catalogs and schemas (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#apply-ai-guardrails-across-unity-catalog-catalogs-and-schemas-beta",
+      "summary": "AI guardrails on Unity Gateway model services, model provider services, and MCP services are Unity Catalog attribute-based access control (ABAC) policies. You can attach one guardrail to a catalog, schema, metastore, or single service to cover every service of its type in that scope, choose the principals it checks, and manage it with the UI or the REST API. Guardrails attached to a single service before this release are read-only legacy guardrails, which Databricks enforces. To use guardrails, a workspace admin turns on the Unity Gateway Service Policies preview. See Before you begin and Crea",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "Platform",
       "domain": "docs.databricks.com"
     },
     {
@@ -22,10 +184,28 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "c6b7795f09f8",
+      "title": "Amazon Ergo 1.0 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#amazon-ergo-10-is-now-available-on-unity-gateway",
+      "summary": "Amazon Ergo 1.0 is now available on Unity Gateway. Use the model service name system.ai.amazon-ergo-1-0 in your requests. You can access this model using Foundation Model APIs . This launch supports pay-per-token requests. Input and output model tokens are free during the launch. Other Unity Gateway fees can apply. Batch inference and provisioned throughput are not supported. Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "74754e910710",
+      "title": "Apply AI guardrails across Unity Catalog catalogs and schemas (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#apply-ai-guardrails-across-unity-catalog-catalogs-and-schemas-beta",
+      "summary": "AI guardrails on Unity Gateway model services, model provider services, and MCP services are Unity Catalog attribute-based access control (ABAC) policies. You can attach one guardrail to a catalog, schema, metastore, or single service to cover every service of its type in that scope, choose the principals it checks, and manage it with the UI or the REST API. Guardrails attached to a single service before this release are read-only legacy guardrails, which Databricks enforces. To use guardrails, a workspace admin turns on the Unity Gateway Service Policies preview. See Before you begin and Crea",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "84ee21af1776",
       "title": "Custom tooltips for dashboard charts",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#custom-tooltips-for-dashboard-charts",
-      "summary": "You can now write a custom tooltip for area, bar, line, and scatter charts in AI/BI dashboards. A custom tooltip replaces the default hover content with formatted text that you write, and it can include values from your data and filters. See Custom tooltips .",
+      "summary": "You can now write a custom tooltip for area, bar, line, and scatter charts in AI/BI dashboards. A custom tooltip replaces the default hover content with formatted text that you write, and it can include values from your data and filters. See Write a custom tooltip .",
       "published": "2026-12-03T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -34,7 +214,7 @@
       "id": "b398c4e96ed2",
       "title": "Dashboard enhancements",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements",
-      "summary": "Isolate a series from the legend : Clicking a legend item still cross-filters the dashboard. To show only that series on the chart instead, right-click the legend item. See Apply cross-filtering . Chart selections in embedded dashboards : Applications that embed dashboards for external users can now read the selections viewers make on charts. See Read chart selections and drill-throughs .",
+      "summary": "Isolate a series from the legend : Clicking a legend item still cross-filters the dashboard. To show only that series on the chart instead, right-click the legend item. See Apply cross-filtering . Chart selections in embedded dashboards : Applications that embed dashboards for external users can now read the selections viewers make on charts. See Read chart selections and drill-throughs . Data labels no longer overlap : Data labels on line charts, area charts, and the line layers of combo charts no longer overlap by default. A label that would overlap another label, a line, or a bar moves to t",
       "published": "2026-12-03T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -62,6 +242,33 @@
       "title": "External knowledge sources are now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-knowledge-sources-are-now-generally-available",
       "summary": "External knowledge sources are now generally available . Power BI connections now support lineage, and you turn ontology and lineage on or off for each connection instead of from the Previews page. See Connect Power BI as an external knowledge source .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "de3bd2135ae4",
+      "title": "Kafka-compatible APIs for Zerobus Ingest are now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#kafka-compatible-apis-for-zerobus-ingest-are-now-generally-available",
+      "summary": "The Kafka-compatible producer APIs for Zerobus Ingest in Lakeflow Connect are now generally available. You can use any Apache Kafka producer client to ingest records into Unity Catalog Delta tables. See Use Kafka-compatible APIs with Zerobus Ingest .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "41f4e881a871",
+      "title": "Monitor snapshot and change data capture (CDC) status in Lakeflow Connect database connector pipelines",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#monitor-snapshot-and-change-data-capture-cdc-status-in-lakeflow-connect-database-connector-pipelines",
+      "summary": "For each CDC table in Lakeflow Connect database connector pipelines, the tables list includes Snapshot and CDC columns. They show the status of loading the source snapshot and of applying source changes in the selected update, including when a table is waiting for a new snapshot during a full refresh. Snapshot and CDC statuses are available for SQL Server, PostgreSQL, MySQL, and Oracle sources. See Monitor snapshot and change data capture (CDC) status .",
+      "published": "2026-12-03T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "69cc5c2fd430",
+      "title": "Set a target freshness in Lakeflow pipelines (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#set-a-target-freshness-in-lakeflow-pipelines-beta",
+      "summary": "You can now set how far behind its sources a table in a continuous Lakeflow pipeline can fall. The pipeline refreshes each flow only as often as needed. A workspace admin turns on SDP Target Freshness from the Previews page. See Set a target freshness in Lakeflow pipelines .",
       "published": "2026-12-03T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -152,6 +359,15 @@
       "title": "Genie Agents can now use other Genie Agents as subagents (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-agents-can-now-use-other-genie-agents-as-subagents-beta",
       "summary": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains. In Agent mode, the parent agent decides which subagents can help, asks them questions, and includes their answers, tables, and charts in its response. Workspace admins can turn on the Subagents in Genie Agents preview from the Previews page . This feature is in Beta . See Add Genie Agents as subagents .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "2781a2ca963f",
+      "title": "Genie Code agentic capabilities are available with Databricks-hosted models",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-agentic-capabilities-are-available-with-databricks-hosted-models",
+      "summary": "When partner-powered AI features are disabled, Genie Code now uses a Databricks-hosted model for its agentic capabilities, replacing the chat-only experience. This change is rolling out gradually. See Requirements .",
       "published": "2026-12-02T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -287,6 +503,15 @@
       "title": "Genie Migrate can validate migrated data (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#genie-migrate-can-validate-migrated-data-beta",
       "summary": "Genie Migrate can compare tables that you migrated from SQL Server or Azure Synapse with the migrated Unity Catalog tables. This feature is in Beta . In a T-SQL migration project, open the Data Validation tab, connect the source foreign catalog and the target catalog, and add the tables to validate. Every run starts with a schema check that confirms both tables exist and that their columns can be compared. A Count run then compares row counts, and a Count + Data diff run also finds rows that exist on only one side and the column values that changed. To use Data Validation, a workspace admin tu",
+      "published": "2026-11-30T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a927ef6197ae",
+      "title": "Managed Iceberg tables are now in Beta",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#managed-iceberg-tables-are-now-in-beta",
+      "summary": "You can now create Unity Catalog managed Iceberg tables as pipeline or standalone datasets by declaring USING ICEBERG in SQL or format=\"iceberg\" in Python. External Iceberg clients can read and write these tables through the Iceberg REST catalog. This feature is in Beta. See Create managed Iceberg datasets .",
       "published": "2026-11-30T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -440,6 +665,15 @@
       "title": "ai_decide is now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#ai_decide-is-now-generally-available",
       "summary": "ai_decide is now generally available. Evaluate text or structured data to return probabilities, choices, and scores. See AI Decide syntax .",
+      "published": "2026-11-24T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "887a03a76565",
+      "title": "ai_embed function available (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#ai_embed-function-available-beta",
+      "summary": "The ai_embed() SQL function creates a vector embedding for each input text using a Model Serving embedding endpoint you choose, such as a Databricks-hosted foundation model or a custom model serving endpoint. Use ai_embed to generate embeddings for semantic search, vector indexing, and retrieval-augmented generation (RAG) pipelines. This feature is in Beta . Workspace admins can enable AI Embed on the Previews page . See ai_embed function .",
       "published": "2026-11-24T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -739,6 +973,15 @@
       "summary": "Warehouse-level statement timeouts are now generally available. Set the timeout with the statement_timeout field in the SQL warehouses API, Databricks SDKs, Terraform, or Declarative Automation Bundles. See Statement timeout .",
       "published": "2026-11-20T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "cb7bbd0caed2",
+      "title": "Credential passthrough isn't supported in Databricks Runtime 20",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#credential-passthrough-isnt-supported-in-databricks-runtime-20",
+      "summary": "Starting with Databricks Runtime 20, you can't create or edit compute that uses the legacy credential passthrough access modes in the UI, the Clusters API, jobs, pipelines, or compute policies. Credential passthrough has been deprecated since Databricks Runtime 15.0. Use Unity Catalog instead. Existing compute that uses credential passthrough keeps running on Databricks Runtime 19 and below. To upgrade it to Databricks Runtime 20, switch it to standard or dedicated access mode. See Upgrade compute to supported access modes . If you create compute with the Clusters API or Terraform and set sing",
+      "published": "2026-11-20T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -1066,15 +1309,6 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "63e4ae5d2f65",
-      "title": "Choose clustering keys on demand with OPTIMIZE EXTENDED (Beta)",
-      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#choose-clustering-keys-on-demand-with-optimize-extended-beta",
-      "summary": "Use OPTIMIZE table_name EXTENDED to select clustering keys and cluster a table with automatic liquid clustering for a proof of concept or benchmark. To use this Beta feature, a workspace admin must turn on OPTIMIZE EXTENDED from the Previews page. See Optimize table layout with OPTIMIZE EXTENDED .",
-      "published": "2026-11-16T00:00:00+00:00",
-      "category": "Platform",
-      "domain": "docs.databricks.com"
-    },
-    {
       "id": "0a020670db91",
       "title": "Governed tag propagation supports classic compute (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#governed-tag-propagation-supports-classic-compute-beta",
@@ -1135,6 +1369,15 @@
       "summary": "Starting on or after January 15, 2027, with ANSI mode enabled in Databricks Runtime 19 and above, array_contains(arr, value) will return NULL, not false, when arr is a constant empty array and value is NULL. map_contains_key(map, key) with a constant empty map will change the same way. As a result, NOT array_contains(arr, value) will no longer match rows where value is NULL. To keep the previous result, use size(arr) > 0 AND array_contains(arr, value) . See array_contains function and map_contains_key function .",
       "published": "2026-11-16T00:00:00+00:00",
       "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "1369b96516e6",
+      "title": "Expanded networking billing for OpenSharing SecureConnect is now available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#expanded-networking-billing-for-opensharing-secureconnect-is-now-available",
+      "summary": "OpenSharing SecureConnect networking billing now covers more charge types and access scenarios, including public connectivity charges billed to recipients who access shared data across regions or clouds. See SecureConnect billing .",
+      "published": "2026-11-15T00:00:00+00:00",
+      "category": "Platform",
       "domain": "docs.databricks.com"
     },
     {
@@ -3181,15 +3424,6 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "6954bad50195",
-      "title": "File upload in Genie One and Genie Agents will soon be available by default for compliance security profile workspaces with supported compliance standards",
-      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#file-upload-in-genie-one-and-genie-agents-will-soon-be-available-by-default-for-compliance-security-profile-workspaces-with-supported-compliance-standards",
-      "summary": "Starting November 15, 2026, file upload in Genie One and Genie Agents will be available by default for workspaces that have the compliance security profile enabled, if the workspace's compliance standard supports file upload. You can upload files to a conversation and analyze them in natural language alongside your other data. Workspaces with a compliance standard that doesn't support file upload yet can't use it. To check whether your standard supports file upload, open its page from the list of supported compliance standards and see the feature availability table. See Upload a file and Uploa",
-      "published": "2026-10-16T00:00:00+00:00",
-      "category": "General",
-      "domain": "docs.databricks.com"
-    },
-    {
       "id": "bd7a0b761dfa",
       "title": "Dashboard enhancements and bug fixes",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-2",
@@ -3571,7 +3805,7 @@
       "id": "bf3d808a0c36",
       "title": "Consumer access to workspace resources (Beta)",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#consumer-access-to-workspace-resources-beta",
-      "summary": "Consumer access now also grants access to Lakeflow Designer. Users with consumer access can read and write the workspace resources they already have permission to. Products such as Genie One and Lakeflow Designer use this access to run richer analyses, such as forecasting, and to create certain asset types, such as slides. Access remains governed by existing access control lists (ACLs), and consumer access doesn't grant any additional permissions. See Workspace resources .",
+      "summary": "Consumer access now also grants access to Lakeflow Designer. Users with consumer access can read and write the workspace resources they already have permission to. Products such as Genie One and Lakeflow Designer use this access to run richer analyses, such as forecasting, and to create certain asset types, such as slides. Access remains governed by existing access control lists (ACLs), and consumer access doesn't grant any additional permissions. See Read and write workspace resources .",
       "published": "2026-10-09T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -6100,7 +6334,7 @@
       "id": "c7e4a85623bc",
       "title": "Share data behind a firewall with SecureConnect is generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/august#share-data-behind-a-firewall-with-secureconnect-is-generally-available",
-      "summary": "OpenSharing SecureConnect is now generally available . Providers can share data from cloud storage behind a firewall or private endpoint without adding each recipient's network to an allowlist, and recipients access the shares using their existing OpenSharing setup. See Share data behind a firewall with SecureConnect and OpenSharing recipient firewall configuration for SecureConnect . SecureConnect is being made available by default for provider accounts on a rolling basis. See OpenSharing SecureConnect will be available by default for all accounts . Databricks is expanding SecureConnect netwo",
+      "summary": "OpenSharing SecureConnect is now generally available . Providers can share data from cloud storage behind a firewall or private endpoint without adding each recipient's network to an allowlist, and recipients access the shares using their existing OpenSharing setup. See Share data behind a firewall with SecureConnect and OpenSharing recipient firewall configuration for SecureConnect . SecureConnect is being made available by default for provider accounts on a rolling basis. See OpenSharing SecureConnect will be available by default for all accounts . Databricks has expanded SecureConnect netwo",
       "published": "2026-08-13T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -6164,15 +6398,6 @@
       "title": "Smart Routing: Cut AI costs by routing each task to the right model",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#smart-routing-cut-ai-costs-by-routing-each-task-to-the-right-model",
       "summary": "Smart Routing (Beta) automatically picks the right model and agent harness for each task, based on complexity, permissions, and budget. It shifts routine work to lower-cost models and reserves frontier models for hard problems, and every routing decision is visible and auditable. Smart Routing works with Claude Code and Codex when you run them through the Unity Gateway CLI or Omnigent, and routes across both proprietary and open models. Only Omnigent can route across coding harnesses, not just models. In internal benchmarks, it matched frontier-level quality while cutting overall task cost by ",
-      "published": "2026-08-13T00:00:00+00:00",
-      "category": "General",
-      "domain": "docs.databricks.com"
-    },
-    {
-      "id": "32c79d93a9ee",
-      "title": "Expanded networking billing for OpenSharing SecureConnect",
-      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#expanded-networking-billing-for-opensharing-secureconnect",
-      "summary": "Databricks will be expanding networking billing for OpenSharing SecureConnect. Today, data providers are billed for data transfer (egress) when recipients access shared data through SecureConnect. Additional charge types and access scenarios, including charges billed to recipients, are planned. The following table summarizes the planned charges, who is billed, and how each applies across access scenarios: Charge type Status Cross-region or cross-cloud Same-region (classic or open recipient) Same-region (serverless recipient) Data transfer Available today Bill to provider Not applicable ¹ Not a",
       "published": "2026-08-13T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -9232,7 +9457,7 @@
       "id": "3f7dfe4bceb9",
       "title": "Databricks Container Services for standard compute is now available (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#databricks-container-services-for-standard-compute-is-now-available-beta",
-      "summary": "Databricks Container Services for standard compute is now in Beta . You can now specify a Docker image when creating standard compute on Databricks Runtime 18.3 or later, allowing you to use custom containers in shared compute environments. See Databricks Container Services for standard compute .",
+      "summary": "Databricks Container Services for standard compute is now in Beta . You can now specify a Docker image when creating standard compute on Databricks Runtime 18 LTS or above, allowing you to use custom containers in shared compute environments. See Databricks Container Services for standard compute . Databricks Runtime 18 is newer than Databricks Runtime 18.0, 18.1, and 18.2. Features that would previously have shipped as a later numbered version now ship as dated updates to Databricks Runtime 18 instead. For details, see About unified release notes .",
       "published": "2026-05-19T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
