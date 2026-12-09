@@ -1,13 +1,85 @@
 {
-  "generated_at": "2026-12-08T16:12:39.725643+00:00",
+  "generated_at": "2026-12-09T18:41:16.540065+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1762,
+  "count": 1781,
   "items": [
+    {
+      "id": "9d769d105262",
+      "title": "Account-level URLs for your Databricks account (Public Preview)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-urls-for-your-databricks-account-public-preview",
+      "summary": "Databricks is provisioning a system-generated account-level URL for each account, with the same functionality as a custom URL. Databricks isn't provisioning new custom URLs, and enabled custom URLs continue to work. See Give your Databricks account a custom URL .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "5555bce39fe8",
+      "title": "Data Classification processes Japan workspace data within Japan",
+      "link": "https://docs.databricks.com/aws/en/release-notes/data-classification#data-classification-processes-japan-workspace-data-within-japan",
+      "summary": "Data Classification now processes data from workspaces in Japan within Japan, so you can use it with cross-Geo processing disabled. See Databricks Designated Services .",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "e46b42b8c234",
+      "title": "Lakewatch MITRE ATT&CK coverage",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-mitre-attck-coverage",
+      "summary": "Lakewatch now has a MITRE ATT&CK page that maps your enabled detection rules to the MITRE ATT&CK Enterprise matrix. Use it to find techniques with few or no enabled rules, import content library rules that cover them, and compare alert volume by technique over a lookback window. See Assess MITRE ATT&CK detection coverage .",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "c5966a29ba1e",
+      "title": "ABAC on views is generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#abac-on-views-is-generally-available",
+      "summary": "Attribute-based access control (ABAC) row filters and column masks on views are now generally available . Use ABAC policies to control access to sensitive data exposed through views, in addition to tables. This feature requires Databricks Runtime 19 or above. ABAC on views is on by default for most workspaces. If it isn't enabled for your workspace, a workspace admin can enable the ABAC on Views preview from the Previews page, and the CREATE OR REPLACE VIEW preserves grants, tags and comments preview so that CREATE OR REPLACE VIEW keeps the governed tags and policies on your views. See Manage ",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "e26515126360",
       "title": "Agent Memory History",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history",
       "summary": "You can trace a change to an agent memory entry back to the agent session, API request, or memory pipeline run that made it, and compare the entry's recorded versions. Use the REST API or the Agent Bricks CLI to list and inspect changes. Memory history records new memories written to managed memory stores created after December 8, 2026. See Memory history .",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "ce768f26c31a",
+      "title": "Attributed cost system table is in Beta",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#attributed-cost-system-table-is-in-beta",
+      "summary": "The attributed cost system table ( system.billing.attributed_cost ) is in Beta . When many workloads share one billed resource, the bill alone can't tell you what each workload cost. This table estimates each workload's share, so you can identify cost drivers and charge back or show back shared costs. During Beta, the table includes only SQL warehouse queries. Each query gets its estimated share of the warehouse's usage, in DBUs and in dollars at list price, along with who ran it and the dashboard, job, notebook, alert, or Genie space it ran from. See Attributed cost system table reference .",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "daceb2210df1",
+      "title": "Data Classification processes Japan workspace data within Japan",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#data-classification-processes-japan-workspace-data-within-japan",
+      "summary": "Data Classification now processes data from workspaces in Japan within Japan, so you can use it with cross-Geo processing disabled. See Databricks Designated Services .",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "34ec6744bd8f",
+      "title": "Lakewatch MITRE ATT&CK coverage",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-mitre-attck-coverage",
+      "summary": "Lakewatch now has a MITRE ATT&CK page that maps your enabled detection rules to the MITRE ATT&CK Enterprise matrix. Use it to find techniques with few or no enabled rules, import content library rules that cover them, and compare alert volume by technique over a lookback window. See Assess MITRE ATT&CK detection coverage .",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "ad915369fc9e",
+      "title": "Publishing metric views to Power BI is generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#publishing-metric-views-to-power-bi-is-generally-available",
+      "summary": "You can now publish Unity Catalog metric views to Power BI as semantic models that query the metric view directly, with eligible measures converted to Data Analysis Expressions (DAX). See Connect metric views to Power BI .",
       "published": "2026-12-08T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -19,6 +91,15 @@
       "summary": "The managed TeamDesk connector is now available in Beta in Databricks Lakeflow Connect. Workspace admins can enable Lakeflow Connect for TeamDesk on the Previews page . Use the connector to ingest the records of every table in a TeamDesk database, plus table and column metadata, into Databricks. The connector uses TeamDesk REST API authorization tokens and discovers database tables automatically.",
       "published": "2026-12-08T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "59005ca49bd3",
+      "title": "ABAC on views will soon be enabled by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#abac-on-views-will-soon-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "Starting January 8, 2027, attribute-based access control (ABAC) row filters and column masks on views will be enabled by default for workspaces with the compliance security profile enabled. Use ABAC policies to control access to sensitive data exposed through views, in addition to tables. This feature requires Databricks Runtime 19 or above. Until then, a workspace admin can enable the ABAC on Views preview from the Previews page in the workspace settings. See Manage workspace-level previews . Databricks recommends also enabling the CREATE OR REPLACE VIEW preserves grants, tags and comments pr",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -58,10 +139,19 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "67f4a63ede52",
+      "title": "Create and edit Lakeflow Designer files with consumer access (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#create-and-edit-lakeflow-designer-files-with-consumer-access-beta",
+      "summary": "Users with consumer access can create and edit Lakeflow Designer files when a workspace admin turns on the Expanded Consumer Entitlement Policy For Workspace preview. This feature is in Beta . Existing file, compute, and data permissions still apply. See Use Lakeflow Designer with consumer access .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "08af8df0373d",
       "title": "Inspect service policy decisions in unified traces (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#inspect-service-policy-decisions-in-unified-traces-beta",
-      "summary": "Unified traces now show service policy evaluations and evaluator calls. Use them to find which policy blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions. See Inspect service policy decisions .",
+      "summary": "Unified traces now show guardrail evaluations and evaluator calls. Use them to find which guardrail blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions. See Inspect guardrail decisions .",
       "published": "2026-12-07T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -71,6 +161,33 @@
       "title": "Lineage for user-defined functions is now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lineage-for-user-defined-functions-is-now-generally-available",
       "summary": "Unity Catalog lineage now captures SQL, Python, and Scala user-defined functions (UDFs). The Lineage tab for a UDF in Catalog Explorer lists the jobs, pipelines, notebooks, queries, and data assets that use it, so you can assess the impact before you change a shared UDF. The lineage graph also shows the UDFs that transform data between tables and views. See View UDF lineage .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "bae370134f73",
+      "title": "Nest groups on the Lakeflow Designer canvas",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#nest-groups-on-the-lakeflow-designer-canvas",
+      "summary": "Create a group inside another group on the Lakeflow Designer canvas, or drag a group into another group. Disabling a group also disables the operators in its nested groups. See Group .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "2961f7f89334",
+      "title": "Open Lakeflow Designer schedule jobs in Genie One tabs",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#open-lakeflow-designer-schedule-jobs-in-genie-one-tabs",
+      "summary": "When a Lakeflow Designer file is open in Genie One, job and run links from Schedule open in tabs beside the file. See Schedule as a job .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "f6758241b42a",
+      "title": "Profile the full dataset in the background in Lakeflow Designer",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#profile-the-full-dataset-in-the-background-in-lakeflow-designer",
+      "summary": "Full-dataset column profiles in Lakeflow Designer keep running when you close the preview, and you can cancel or rerun them from the preview toolbar. Drag a column's profile chart onto the canvas to create a Visualization operator. See Profile the full dataset .",
       "published": "2026-12-07T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -89,6 +206,15 @@
       "title": "Run per-micro-batch operations with streaming_batch_id() (GA)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-per-micro-batch-operations-with-streaming_batch_id-ga",
       "summary": "streaming_batch_id() is generally available. Use it to run aggregation, deduplication, sorting, and window functions statelessly on each micro-batch, without foreachBatch or cross-batch state. See Run per-micro-batch operations with streaming_batch_id() .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "2dd8b4f5721a",
+      "title": "Scoped OAuth secrets for service principals are generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#scoped-oauth-secrets-for-service-principals-are-generally-available",
+      "summary": "Restricting a service principal's OAuth secret to specific API scopes, such as sql or jobs , is now generally available. A scoped secret can't access APIs outside its scopes, and a token minted from it can't exceed those scopes, which limits the impact of a leaked secret. See Scoped OAuth secrets .",
       "published": "2026-12-07T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -124,7 +250,7 @@
       "id": "7f95276271b9",
       "title": "Inspect service policy decisions in unified traces (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#inspect-service-policy-decisions-in-unified-traces-beta",
-      "summary": "Unified traces now show service policy evaluations and evaluator calls. Use them to find which policy blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions. See Inspect service policy decisions .",
+      "summary": "Unified traces now show guardrail evaluations and evaluator calls. Use them to find which guardrail blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions. See Inspect guardrail decisions .",
       "published": "2026-12-07T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -157,6 +283,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "d2ddfe9d8b7d",
+      "title": "Lakewatch enrichments",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-enrichments",
+      "summary": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to. Create an enrichment from an existing Unity Catalog table, then call system.lakewatch.lookup in a Lakewatch query or scheduled detection rule to return the matching row by exact value or by classless inter-domain routing (CIDR) range. See Add context with Lakewatch enrichments .",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "b8186fc912dc",
       "title": "Amazon Ergo 1.0 is now available on Unity Gateway",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#amazon-ergo-10-is-now-available-on-unity-gateway",
@@ -179,6 +314,24 @@
       "title": "Choose models and reasoning effort across Genie",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-models-and-reasoning-effort-across-genie",
       "summary": "You can now choose a specific model and reasoning effort level in Genie Code , Genie One , and Genie Agents . Auto remains the recommended setting for the best quality and value. An upcoming change affects how requests that use a specific model count toward the free monthly Genie allowance. See What's coming? .",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "2be121dd16c3",
+      "title": "Lakewatch enrichments",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-enrichments",
+      "summary": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to. Create an enrichment from an existing Unity Catalog table, then call system.lakewatch.lookup in a Lakewatch query or scheduled detection rule to return the matching row by exact value or by classless inter-domain routing (CIDR) range. See Add context with Lakewatch enrichments .",
+      "published": "2026-12-04T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "ff9208951b34",
+      "title": "Query the cost of your usage with the cost system table (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-the-cost-of-your-usage-with-the-cost-system-table-beta",
+      "summary": "You can now query the cost system table ( system.billing.cost ), which shows the pre-computed cost of your account's usage in US dollars, including add-on charges. See Cost system table reference . The table also shows the discounts that apply to your usage and the effective cost after discounts.",
       "published": "2026-12-04T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -382,6 +535,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "4c680af5d0a8",
+      "title": "OAuth M2M authentication for JDBC Unity Catalog connections is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#oauth-m2m-authentication-for-jdbc-unity-catalog-connections-is-now-generally-available",
+      "summary": "OAuth machine-to-machine (M2M) authentication for JDBC Unity Catalog connections is now generally available. Unity Catalog exchanges the connection's client credentials for a short-lived access token and passes only the token to the JDBC driver. See Authentication methods .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "60d0328c2d0e",
       "title": "RTX PRO 6000 GPUs are generally available on AI Runtime",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#rtx-pro-6000-gpus-are-generally-available-on-ai-runtime",
@@ -400,6 +562,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "9a7bed6e151d",
+      "title": "Zhipu AI GLM 5.4 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zhipu-ai-glm-54-is-now-available-on-unity-gateway",
+      "summary": "Zhipu AI GLM 5.4 is now available on Unity Gateway as a Databricks-hosted model in supported US and Americas regions. This natively multimodal mixture of experts (MoE) model accepts text and image input and supports a context window of up to 1,048,576 tokens, up to 262,144 output tokens, function calling, structured output, coding, agentic tool use, and always-on reasoning. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "7a8b86054428",
       "title": "Databricks Runtime 19: December 2, 2026",
       "link": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-december-2-2026",
@@ -413,6 +584,15 @@
       "title": "CREATE OR REPLACE VIEW now preserves grants, comments, and tags by default",
       "link": "https://docs.databricks.com/aws/en/release-notes/serverless#create-or-replace-view-now-preserves-grants-comments-and-tags-by-default",
       "summary": "CREATE OR REPLACE VIEW now preserves grants, tags, and comments by updating views in-place, instead of dropping and re-creating the view. One caveat applies: you must first remove governed tags on a view column before dropping the column via CREATE OR REPLACE VIEW . Otherwise, the statement fails with a CANNOT_DROP_TAGGED_COLUMN error to protect the attribute-based access control (ABAC) policies that depend on them ( learn more ). Use CREATE OR REPLACE VIEW <catalog>.<schema>.<view> NOCOPY * … to drop grants, tags and comments on the view explicitly (governed tags are still retained). See CREA",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a201840bc667",
+      "title": "Zhipu AI GLM 5.4 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#zhipu-ai-glm-54-is-now-available-on-unity-gateway",
+      "summary": "Zhipu AI GLM 5.4 is now available on Unity Gateway as a Databricks-hosted model in supported US and Americas regions. This natively multimodal mixture of experts (MoE) model accepts text and image input and supports a context window of up to 1,048,576 tokens, up to 262,144 output tokens, function calling, structured output, coding, agentic tool use, and always-on reasoning. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
       "published": "2026-12-02T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -2311,7 +2491,7 @@
       "id": "5bf6d1a2f0c5",
       "title": "Smart Routing is faster and lower cost, and now routes subagents only (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#smart-routing-is-faster-and-lower-cost-and-now-routes-subagents-only-beta",
-      "summary": "Smart Routing now routes only subagents, not the first prompt. It costs up to 70% less in internal benchmarks and cuts p90 routing latency from 9 seconds to 2 seconds. Smart Routing for Codex is paused. See Select models or use Smart Routing .",
+      "summary": "Smart Routing now routes only subagents, not the first prompt. It costs up to 70% less in internal benchmarks and cuts p90 routing latency from 9 seconds to 2 seconds. Smart Routing for Codex is paused. See Use Smart Router for coding agents .",
       "published": "2026-11-05T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -2329,7 +2509,7 @@
       "id": "b9220d52e602",
       "title": "Smart Routing is faster and lower cost, and now routes subagents only (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#smart-routing-is-faster-and-lower-cost-and-now-routes-subagents-only-beta",
-      "summary": "Smart Routing now routes only subagents, not the first prompt. It costs up to 70% less in internal benchmarks and cuts p90 routing latency from 9 seconds to 2 seconds. Smart Routing for Codex is paused. See Select models or use Smart Routing .",
+      "summary": "Smart Routing now routes only subagents, not the first prompt. It costs up to 70% less in internal benchmarks and cuts p90 routing latency from 9 seconds to 2 seconds. Smart Routing for Codex is paused. See Use Smart Router for coding agents .",
       "published": "2026-11-05T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -8882,15 +9062,6 @@
       "title": "Databricks Runtime 18: June 8, 2026",
       "link": "https://docs.databricks.com/aws/en/release-notes/runtime/18#databricks-runtime-18-june-8-2026",
       "summary": "Apache Spark fixes and improvements This release includes the following bug fixes and improvements made to Spark: NEAREST BY is now a supported SQL join type for top-K nearest-neighbor queries. DESCRIBE TABLE ... PARTITION is now supported for v2 catalog tables. Previously, this syntax was only available for v1 tables. UPDATE queries on DSv2 tables now include operation metrics in query output. DSv2 partition predicates now support nested partition columns. Fixed a bug where aggregate queries using PartialMerge or Final aggregate execution could fail due to missing required input attributes. L",
-      "published": "2026-06-08T00:00:00+00:00",
-      "category": "General",
-      "domain": "docs.databricks.com"
-    },
-    {
-      "id": "da46fe40be9a",
-      "title": "Upcoming behavior change: Choose entitlements when adding principals to workspaces",
-      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-behavior-change-choose-entitlements-when-adding-principals-to-workspaces",
-      "summary": "Databricks is changing how principals get workspace entitlements. After this change, you grant entitlements explicitly when adding a principal to a workspace instead of relying on inheritance from the users system group. Workspace administrators can opt in starting June 15, 2026 , and the new behavior is enforced for all workspaces on September 14, 2026 . This change enables you to add principals at any access level, including consumer-only users, without them automatically inheriting authoring privileges. What's changing Every workspace has two system groups: users , which includes all princi",
       "published": "2026-06-08T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
