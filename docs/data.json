@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-09T18:41:16.540065+00:00",
+  "generated_at": "2026-12-10T20:34:09.216245+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1781,
+  "count": 1793,
   "items": [
+    {
+      "id": "d5fd0bb686e9",
+      "title": "Lakewatch alert exports use serverless outbound IP addresses",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-alert-exports-use-serverless-outbound-ip-addresses",
+      "summary": "Lakewatch now sends alert and system error exports to Jira, ServiceNow, Tines, and webhook destinations through the serverless compute plane of your workspace. The traffic comes from the Databricks serverless outbound IP addresses for your workspace's region. If a firewall or an IP allowlist protects a destination, allow these IP addresses so that exports keep reaching it. See Network requirements .",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "527adf656f85",
+      "title": "Genie for Industries is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-for-industries-is-now-generally-available",
+      "summary": "Genie for Industries is now generally available . It brings context engines to Genie One. A context engine gives an industry-specific Genie Agent what it needs to work with your data. It includes packaged ontology as Databricks-provided skills with an industry's definitions and metrics, plus partner connectors and data. Genie for Financial Services offers context engines for banking, insurance, and capital markets. A data team member builds the Genie Agent in Genie Code, and business users ask industry questions in Genie One. See Genie for Industries .",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "dfbe4c25bc01",
+      "title": "Lakewatch alert exports use serverless outbound IP addresses",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-alert-exports-use-serverless-outbound-ip-addresses",
+      "summary": "Lakewatch now sends alert and system error exports to Jira, ServiceNow, Tines, and webhook destinations through the serverless compute plane of your workspace. The traffic comes from the Databricks serverless outbound IP addresses for your workspace's region. If a firewall or an IP allowlist protects a destination, allow these IP addresses so that exports keep reaching it. See Network requirements .",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "f792b6c8024a",
+      "title": "Read messages from Amazon SQS",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#read-messages-from-amazon-sqs",
+      "summary": "Starting with the August 24 update to Databricks Runtime 19, you can stream messages from an Amazon Simple Queue Service (SQS) queue with spark.readStream.format(\"sqs\") or the read_sqs SQL function . See Read messages from Amazon SQS .",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "fb58492413a9",
+      "title": "Run Lakewatch cloud storage ingestion when files arrive",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#run-lakewatch-cloud-storage-ingestion-when-files-arrive",
+      "summary": "Lakewatch cloud storage datasources can now run ingestion when new files arrive at the source, instead of on a fixed interval. The schedule is available for Unity Catalog volume and external location sources with file events turned on, and it's the default for new datasources on those sources. See Run ingestion when files arrive .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "9d769d105262",
       "title": "Account-level URLs for your Databricks account (Public Preview)",
@@ -10,6 +55,51 @@
       "summary": "Databricks is provisioning a system-generated account-level URL for each account, with the same functionality as a custom URL. Databricks isn't provisioning new custom URLs, and enabled custom URLs continue to work. See Give your Databricks account a custom URL .",
       "published": "2026-12-09T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "44df7314e761",
+      "title": "Base environments on classic compute are now in Public Preview",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#base-environments-on-classic-compute-are-now-in-public-preview",
+      "summary": "You can now manage Python dependencies with base environments in notebooks and jobs on classic compute using standard access mode and Databricks Runtime 19 or above. See Manage dependencies using environments .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "c2d065ae5885",
+      "title": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway",
+      "summary": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway. It serves the same model as DeepSeek V4.1 Flash (1017) on a separate endpoint, with text and image inputs and reasoning for coding and agentic tool use. It's available on pay-per-token endpoints in us-east-1 . To query the model and see supported regions, see Use foundation models .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "550c0da1b489",
+      "title": "Run Lakewatch cloud storage ingestion when files arrive",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-lakewatch-cloud-storage-ingestion-when-files-arrive",
+      "summary": "Lakewatch cloud storage datasources can now run ingestion when new files arrive at the source, instead of on a fixed interval. The schedule is available for Unity Catalog volume and external location sources with file events turned on, and it's the default for new datasources on those sources. See Run ingestion when files arrive .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "0a9fa2e3abad",
+      "title": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway",
+      "summary": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway. It serves the same model as DeepSeek V4.1 Flash (1017) on a separate endpoint, with text and image inputs and reasoning for coding and agentic tool use. It's available on pay-per-token endpoints in us-east-1 . To query the model and see supported regions, see Use foundation models .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b298e3799c5c",
+      "title": "General availability and billing for CustomerLake Campaign Agents",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#general-availability-and-billing-for-customerlake-campaign-agents",
+      "summary": "CustomerLake Campaign Agents will be generally available on January 11, 2027. With CustomerLake Campaign Agents, data and marketing teams build customer audiences from data governed by Unity Catalog and deliver those audiences to the advertising and marketing platforms where campaigns run. See CustomerLake overview . Billing for CustomerLake Campaign Agents usage begins on January 11, 2027. For rates, see CustomerLake pricing .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -233,6 +323,15 @@
       "title": "Web search in Genie Code and Genie One is now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#web-search-in-genie-code-and-genie-one-is-now-generally-available",
       "summary": "Web search in Genie Code and Genie One is now generally available and rolling out to eligible workspaces, on by default. Admins control it on the Previews page. With the compliance security profile, web search is off by default and supports only HIPAA. See Search the web with Genie Code .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "2a39f6eb3066",
+      "title": "Zerobus Ingest MQTT endpoint is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-mqtt-endpoint-is-now-generally-available",
+      "summary": "The MQTT endpoint for Zerobus Ingest is now generally available. See Use MQTT with Zerobus Ingest .",
       "published": "2026-12-07T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -625,19 +724,19 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "c7d7242ea7bf",
-      "title": "Lakewatch investigations (Experimental)",
-      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-investigations-experimental",
-      "summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, Create investigation replaces Triage with Genie . Investigations are an experimental feature. See Investigations .",
+      "id": "e895b115d71f",
+      "title": "Lakewatch investigations",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-investigations",
+      "summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, Create investigation replaces Triage with Genie . See Investigations .",
       "published": "2026-12-01T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "dae96190be75",
-      "title": "Lakewatch investigations (Experimental)",
-      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-investigations-experimental",
-      "summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, Create investigation replaces Triage with Genie . Investigations are an experimental feature. See Investigations .",
+      "id": "7146a68d0939",
+      "title": "Lakewatch investigations",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-investigations",
+      "summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, Create investigation replaces Triage with Genie . See Investigations .",
       "published": "2026-12-01T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -656,6 +755,15 @@
       "title": "REPLACE USING flows are now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replace-using-flows-are-now-generally-available",
       "summary": "REPLACE USING flows are now generally available in Lakeflow pipelines and for standalone streaming tables defined in SQL. REPLACE USING flows require Databricks Runtime 18.2 and above. Use a REPLACE USING flow when your source is a series of partial snapshots keyed by column. On each update, the flow replaces target rows that match the specified key columns and leaves other rows unchanged. A SEQUENCE BY column orders the updates, so the highest sequence for a key wins, even when updates arrive out of order. See Partial snapshot replacement with REPLACE USING flows and Apply partial snapshot re",
+      "published": "2026-12-01T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9b3f9d4fa60b",
+      "title": "Zerobus Ingest rescue column for Protobuf (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-rescue-column-for-protobuf-beta",
+      "summary": "The Zerobus Ingest rescue column, which captures fields that don't fit the table schema, supports Protobuf streams in Beta. Workspace admins can turn on Zerobus Ingest Rescue Column Proto from the Previews page. See Rescue column for Protobuf .",
       "published": "2026-12-01T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -832,10 +940,10 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "1185e108a833",
-      "title": "Lakewatch streaming detection rules (Experimental)",
-      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-streaming-detection-rules-experimental",
-      "summary": "Lakewatch now supports streaming detection rules, which evaluate each new row of a source table as it arrives and create a signal for every row that matches a SQL predicate. Use them for low-latency signature, indicator of compromise (IOC), and atomic-signal detections. Lakewatch manages the compute, so you don't select a SQL warehouse or a schedule. Streaming rules are an experimental feature. See Streaming detection rules .",
+      "id": "ae8d5e96bfea",
+      "title": "Lakewatch streaming detection rules",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-streaming-detection-rules",
+      "summary": "Lakewatch now supports streaming detection rules, which evaluate each new row of a source table as it arrives and create a signal for every row that matches a SQL predicate. Use them for low-latency signature, indicator of compromise (IOC), and atomic-signal detections. Lakewatch manages the compute, so you don't select a SQL warehouse or a schedule. See Streaming detection rules .",
       "published": "2026-11-24T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -886,10 +994,10 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "ba30f69841b4",
-      "title": "Lakewatch streaming detection rules (Experimental)",
-      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#lakewatch-streaming-detection-rules-experimental",
-      "summary": "Lakewatch now supports streaming detection rules, which evaluate each new row of a source table as it arrives and create a signal for every row that matches a SQL predicate. Use them for low-latency signature, indicator of compromise (IOC), and atomic-signal detections. Lakewatch manages the compute, so you don't select a SQL warehouse or a schedule. Streaming rules are an experimental feature. See Streaming detection rules .",
+      "id": "d0510205ba6b",
+      "title": "Lakewatch streaming detection rules",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#lakewatch-streaming-detection-rules",
+      "summary": "Lakewatch now supports streaming detection rules, which evaluate each new row of a source table as it arrives and create a signal for every row that matches a SQL predicate. Use them for low-latency signature, indicator of compromise (IOC), and atomic-signal detections. Lakewatch manages the compute, so you don't select a SQL warehouse or a schedule. See Streaming detection rules .",
       "published": "2026-11-24T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -10582,7 +10690,7 @@
       "id": "68b66da6fc37",
       "title": "Dashboard enhancements",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-7",
-      "summary": "Local metric views (Public Preview) : A new dataset type lets you create metric views directly in a dashboard using a low-code visual interface, without publishing to Unity Catalog first. See Local metric views . Edit hex color values inline : Authors can now click directly on a hex color value to edit it in place. View SQL for visualization widgets : Authors can now view the SQL behind specific visualization widgets while in draft mode. See View the visualization query . External embedding is now generally available : Embedding dashboards for external users is now generally available. See Wha",
+      "summary": "Local metric views (Public Preview) : A new dataset type lets you create metric views directly in a dashboard using a low-code visual interface, without publishing to Unity Catalog first. See Local metric views . Edit hex color values inline : Authors can now click directly on a hex color value to edit it in place. View SQL for visualization widgets : Authors can now view the SQL behind specific visualization widgets while in draft mode. See View widget queries . External embedding is now generally available : Embedding dashboards for external users is now generally available. See What is embe",
       "published": "2026-04-09T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -13642,7 +13750,7 @@
       "id": "b7483c4da5f8",
       "title": "Genie Agent (formerly Genie Space) enhancements and thinking trace features",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2025#genie-agent-formerly-genie-space-enhancements-and-thinking-trace-features",
-      "summary": "Add tables and metric views to spaces : Users can now add tables and metric views to a space and analyze them together. Benchmarks scoring improvement : Benchmarks now treat extra rows or columns in Genie's output as incorrect. See Chat mode ratings . Thinking steps in responses : Each Genie response now includes thinking steps that show how the prompt was interpreted, along with the tables and example SQL statements that were used. See Review a response .",
+      "summary": "Add tables and metric views to spaces : Users can now add tables and metric views to a space and analyze them together. Benchmarks scoring improvement : Benchmarks now treat extra rows or columns in Genie's output as incorrect. See How benchmark responses are rated . Thinking steps in responses : Each Genie response now includes thinking steps that show how the prompt was interpreted, along with the tables and example SQL statements that were used. See Review a response .",
       "published": "2025-10-02T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
