@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-10T20:34:09.216245+00:00",
+  "generated_at": "2026-12-11T21:42:17.587280+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1793,
+  "count": 1798,
   "items": [
+    {
+      "id": "b63b91e84877",
+      "title": "Serverless Private Git is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#serverless-private-git-is-now-generally-available",
+      "summary": "Serverless Private Git is now generally available. It connects Git folders to a private Git server using serverless compute and private connectivity, so you don't need to run a Git proxy cluster. Serverless Private Git is off by default. A workspace admin must turn it on, and workspaces that turned it on during the preview keep that choice. See Configure Databricks Serverless Private Git .",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "d5fd0bb686e9",
       "title": "Lakewatch alert exports use serverless outbound IP addresses",
@@ -76,6 +85,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "21ef8bcc1c1c",
+      "title": "Limit Genie Search to specific users and groups",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#limit-genie-search-to-specific-users-and-groups",
+      "summary": "By default, all account users can use Genie Search. Account admins can now limit access to specific users and groups , for example, to pilot Genie Search with one team. Users still see only documents and tickets they can already open in the source.",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "550c0da1b489",
       "title": "Run Lakewatch cloud storage ingestion when files arrive",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-lakewatch-cloud-storage-ingestion-when-files-arrive",
@@ -94,10 +112,28 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "004ffc5d0e2f",
+      "title": "Delivered Spark event logs will soon record fewer job and stage properties",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#delivered-spark-event-logs-will-soon-record-fewer-job-and-stage-properties",
+      "summary": "Starting on or after March 15, 2027, Spark event logs that compute log delivery delivers from classic compute on Databricks Runtime 14.3 LTS and above will contain less configuration data. This change also applies to Lakeflow pipelines that run on classic compute with compute log delivery. After this change, the Properties field of SparkListenerJobStart and SparkListenerStageSubmitted events keeps only a fixed set of job, SQL execution, scheduling, and streaming metadata. It no longer records other properties, such as SQL configuration properties and custom local properties that your code sets",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "b298e3799c5c",
       "title": "General availability and billing for CustomerLake Campaign Agents",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#general-availability-and-billing-for-customerlake-campaign-agents",
       "summary": "CustomerLake Campaign Agents will be generally available on January 11, 2027. With CustomerLake Campaign Agents, data and marketing teams build customer audiences from data governed by Unity Catalog and deliver those audiences to the advertising and marketing platforms where campaigns run. See CustomerLake overview . Billing for CustomerLake Campaign Agents usage begins on January 11, 2027. For rates, see CustomerLake pricing .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "915358364913",
+      "title": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#shared-serverless-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled that meet the serverless compute requirements . With Shared Serverless, your notebooks and files in the same Git folder or bundle share serverless compute and a Python environment in the editor. An optional pyproject.toml file at the folder root defines the shared environment. Until then, a workspace admin can turn on the Project-Scoped Shared Compute preview from the Previews page in the workspace settings. See Manage workspace-level previews . See Shared Serverless .",
       "published": "2026-12-09T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -278,6 +314,15 @@
       "title": "Profile the full dataset in the background in Lakeflow Designer",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#profile-the-full-dataset-in-the-background-in-lakeflow-designer",
       "summary": "Full-dataset column profiles in Lakeflow Designer keep running when you close the preview, and you can cancel or rerun them from the preview toolbar. Drag a column's profile chart onto the canvas to create a Visualization operator. See Profile the full dataset .",
+      "published": "2026-12-07T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a7fa17a0fae7",
+      "title": "Repair finished tasks in running job runs",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#repair-finished-tasks-in-running-job-runs",
+      "summary": "You can now repair finished tasks in a Lakeflow Jobs run while other tasks continue running, without waiting for the entire run to finish. See Re-run failed and skipped tasks .",
       "published": "2026-12-07T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
