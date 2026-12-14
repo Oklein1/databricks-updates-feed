@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-13T19:42:53.909751+00:00",
+  "generated_at": "2026-12-14T21:58:11.726052+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1810,
+  "count": 1815,
   "items": [
+    {
+      "id": "c4146bfb5f59",
+      "title": "Pipeline events system table is generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pipeline-events-system-table-is-generally-available",
+      "summary": "The pipeline_events system table is now generally available as system.lakeflow.pipeline_events . It records Lakeflow pipelines event log entries for every pipeline and update across all workspaces in a region, including lifecycle transitions, flow progress, data quality results, and errors, and keeps them after a pipeline is deleted. The earlier system.lakeflow_pipeline_events_preview.pipeline_events path also returns the same data. Update your queries to use system.lakeflow.pipeline_events . See Pipeline events system table reference .",
+      "published": "2026-12-14T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "4b8f7ccef1dc",
       "title": "Replicate shared data across regions and clouds with OpenSharing Global Distribution (Beta)",
@@ -40,6 +49,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "bfd1bec3c631",
+      "title": "Lakewatch Explorations",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-explorations",
+      "summary": "Lakewatch now includes Explorations, a new way to query your security data. An exploration saves your SQL with its results and a revision for each run, so you can refine and extend the results later. You can share a reusable definition with your team, create a permalink to saved results, and generate SQL from a question. Explorations are replacing the query page, which is retired on January 1, 2027. Until then, you see the query page only if you've created queries. Migrate any queries you want to keep before that date. See Explore security data with Lakewatch explorations .",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "5120cee7b564",
       "title": "Send Lakewatch alerts to Slack",
       "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-to-slack",
@@ -62,6 +80,15 @@
       "title": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-tasks-in-lakeflow-jobs-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
       "summary": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled. See Genie Code task for jobs .",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "aa066441beae",
+      "title": "Lakewatch Explorations",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-explorations",
+      "summary": "Lakewatch now includes Explorations, a new way to query your security data. An exploration saves your SQL with its results and a revision for each run, so you can refine and extend the results later. You can share a reusable definition with your team, create a permalink to saved results, and generate SQL from a question. Explorations are replacing the query page, which is retired on January 1, 2027. Until then, you see the query page only if you've created queries. Migrate any queries you want to keep before that date. See Explore security data with Lakewatch explorations .",
       "published": "2026-12-11T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -224,6 +251,15 @@
       "title": "Run Lakewatch cloud storage ingestion when files arrive",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-lakewatch-cloud-storage-ingestion-when-files-arrive",
       "summary": "Lakewatch cloud storage datasources can now run ingestion when new files arrive at the source, instead of on a fixed interval. The schedule is available for Unity Catalog volume and external location sources with file events turned on, and it's the default for new datasources on those sources. See Run ingestion when files arrive .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b849daaaba81",
+      "title": "SentinelOne Activity Logs connector is in Private Preview",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#sentinelone-activity-logs-connector-is-in-private-preview",
+      "summary": "The managed SentinelOne Activity Logs connector in Lakeflow Connect is in Private Preview . Ingest activity logs from SentinelOne into Unity Catalog tables. To try the connector, reach out to your Databricks contact. See SentinelOne Activity Logs connector .",
       "published": "2026-12-09T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -1466,6 +1502,15 @@
       "title": "Genie One enhancements",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-2",
       "summary": "Push notifications on Android (Public Preview) : The Genie mobile app now sends push notifications on Android for long-running prompts and scheduled tasks. See Push notifications . Voice input in Genie One : Voice input is now generally available in Genie One on the web, in the desktop app, and in the mobile app. You can dictate prompts, and voice input transcribes your speech into text. Voice input is available in US and EU regions. Workspace skills and skills from other folders : Genie One now lists workspace skills and skills from other folders that you register in Genie Code. You can't edi",
+      "published": "2026-11-19T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "bd442e20dea6",
+      "title": "Genie One interface updates",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-interface-updates",
+      "summary": "The Genie One interface has a refreshed visual design and streamlined navigation. The More menu now groups Agents , Discover , Schedules , Skills , Connectors , and Memory . The refreshed Inbox makes it easier to find and organize chats and scheduled tasks with search, pinned items, status and date filters, and options to group items by time, status, or scheduled activity.",
       "published": "2026-11-19T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
