@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T00:55:15.387888+00:00",
+  "generated_at": "2026-12-16T15:47:26.648746+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1853,
+  "count": 1859,
   "items": [
     {
       "id": "7c107db13118",
@@ -26,6 +26,15 @@
       "title": "Appfigures connector (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#appfigures-connector-beta",
       "summary": "The managed Appfigures connector is in Beta in Databricks Lakeflow Connect. Workspace admins can enable Lakeflow Connect for Appfigures on the Previews page . Use the connector to ingest app sales, revenue, subscription, ad, rating, payment, and usage reports, plus product, user, and reference data, from Appfigures into Databricks. The connector authenticates with OAuth and syncs most report data incrementally.",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "da95dd0b9bfa",
+      "title": "Lakehouse//RT captures table lineage (Public Preview)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehousert-captures-table-lineage-public-preview",
+      "summary": "Unity Catalog captures table-level lineage for read queries on Lakehouse//RT warehouses, including reads through views and common table expressions (CTEs). The reads appear in Catalog Explorer and the lineage system tables. See Data lineage .",
       "published": "2026-12-17T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -85,6 +94,24 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "1671e938606b",
+      "title": "Genie Ontology is now Unity Ontology",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-ontology-is-now-unity-ontology",
+      "summary": "Genie Ontology is now Unity Ontology, the context layer that gives AI agents, including Genie One, Genie Code, and agents built on other platforms, a business-aware map of your organization. The Unity Ontology docs have moved to their own section. See Unity Ontology . Genie Search is now Unity Search. See Set up Unity Search .",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "548b2b3a1402",
+      "title": "GPT, Gemini, GLM, Kimi, and DeepSeek models support the Anthropic Messages API",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-gemini-glm-kimi-and-deepseek-models-support-the-anthropic-messages-api",
+      "summary": "Unity Gateway translates Anthropic Messages API requests for supported GPT, Gemini, GLM, Kimi, and DeepSeek models. Coding agents and other clients that use the Messages API can use these models in addition to Claude models. To check which models each coding agent supports, see Supported models .",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "3f2b993098ba",
       "title": "Parse plain-text logs with regular expressions in Lakewatch",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#parse-plain-text-logs-with-regular-expressions-in-lakewatch",
@@ -112,6 +139,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "4bdbb32e491c",
+      "title": "Use Unity Ontology from any agent with MCP tools",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-unity-ontology-from-any-agent-with-mcp-tools",
+      "summary": "Agents on any platform, such as ChatGPT, Claude, or agents you build, can retrieve business context from Unity Ontology and save new knowledge as draft Pages through Model Context Protocol (MCP) tools. Your agent does the reasoning with its own model and tools, and every call runs with the caller's permissions. See Unity Ontology MCP tools .",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "fa2b83a522e3",
       "title": "AI Functions usage tracking",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#ai-functions-usage-tracking",
@@ -130,6 +166,24 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "936379b5b863",
+      "title": "GPT, Gemini, GLM, Kimi, and DeepSeek models support the Anthropic Messages API",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#gpt-gemini-glm-kimi-and-deepseek-models-support-the-anthropic-messages-api",
+      "summary": "Unity Gateway translates Anthropic Messages API requests for supported GPT, Gemini, GLM, Kimi, and DeepSeek models. Coding agents and other clients that use the Messages API can use these models in addition to Claude models. To check which models each coding agent supports, see Supported models .",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "709e00297af1",
+      "title": "Git CLI support for Git folders will soon be available by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#git-cli-support-for-git-folders-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "Starting on or after February 5, 2027, Git CLI support for Git folders will be available by default for workspaces with the compliance security profile enabled. When enabled, newly created eligible Git folders automatically support running standard Git commands from a notebook, the web terminal, or Genie Code. Before default enablement, workspace admins can manage access to this feature from the Previews page. See Manage Databricks previews .",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "00fa07a4ca7f",
       "title": "View and delete Genie One memories on the Memory page",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#view-and-delete-genie-one-memories-on-the-memory-page",
@@ -143,6 +197,15 @@
       "title": "Account-level context-based ingress policies are now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-context-based-ingress-policies-are-now-generally-available",
       "summary": "Account-level context-based ingress policies are now generally available. Control public and private access to the account console and account APIs. See Manage account context-based ingress policies .",
+      "published": "2026-12-14T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "6902a0115421",
+      "title": "Lakeflow Designer updates",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakeflow-designer-updates",
+      "summary": "The following updates are now available in Lakeflow Designer: New Prepare actions and options : The Prepare operator has new Parse XML , Build JSON , Base64 encode , Convert binary , and Split text actions. Additionally, Fill nulls can now fill with the column's average, median, or most common value, and Rename columns can remove a prefix or suffix. See Prepare . Read workspace folders and filter folder files : A Source operator can read every file in a workspace folder, in addition to Unity Catalog volumes and volume folders. See Ingest a folder or volume . Recalculate stale row counts : Desi",
       "published": "2026-12-14T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -1672,7 +1735,7 @@
       "id": "76a9a1f48770",
       "title": "Typed tensor lists and DataFrame outputs for protobuf requests to custom models (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#typed-tensor-lists-and-dataframe-outputs-for-protobuf-requests-to-custom-models-public-preview",
-      "summary": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32_contents , instead of raw_input_contents . Models can also return a pandas DataFrame with text and numeric columns. Each column becomes an output tensor. This feature is in Public Preview and is only available on endpoints deployed after November 23, 2026. See Send tensor input as protobuf .",
+      "summary": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32_contents , instead of raw_input_contents . Models can also return a pandas DataFrame with text and numeric columns. Each column becomes an output tensor. This feature is in Public Preview and is only available on endpoints deployed after November 23, 2026. See Send tensors, text, or files as binary data .",
       "published": "2026-11-23T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -2168,15 +2231,6 @@
       "title": "Databricks Runtime 19: November 16, 2026",
       "link": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-november-16-2026",
       "summary": "Behavioral changes Starting with this release, new streaming queries in real-time mode use real-time watermark propagation by default. Stateful operators advance the event-time watermark within a batch, so late events are filtered against the live watermark and state is evicted sooner than before. Queries restarted from an existing checkpoint keep their original behavior. To keep the previous behavior for a new query, set spark.databricks.streaming.realTimeMode.realTimeWatermark.enabled to false before starting it. Bug fixes Operating system security updates and miscellaneous fixes.",
-      "published": "2026-11-16T00:00:00+00:00",
-      "category": "General",
-      "domain": "docs.databricks.com"
-    },
-    {
-      "id": "bc04517a1488",
-      "title": "Genie Ontology snippets will soon be generally available and enabled by default",
-      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#genie-ontology-snippets-will-soon-be-generally-available-and-enabled-by-default",
-      "summary": "In early November 2026, Genie Ontology snippets will be generally available and enabled by default. Genie Ontology automatically extracts and maintains business context from your existing assets and usage, including metric views, dashboards, SQL queries, and Genie Agents. Genie One and Genie Code search the most relevant snippets from assets you have permission to access, improving response accuracy and speed. See Genie Ontology .",
       "published": "2026-11-16T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -2734,7 +2788,7 @@
       "id": "b460471431f5",
       "title": "Text and binary inputs for protobuf requests to custom model serving endpoints (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#text-and-binary-inputs-for-protobuf-requests-to-custom-model-serving-endpoints-public-preview",
-      "summary": "Protobuf requests to custom model serving endpoints can now carry text and binary data, such as titles, images, audio, and documents, as KServe v2 BYTES tensors alongside numeric tensors in the same request. Text and binary model outputs are returned as BYTES tensors. This feature is in Public Preview and is only available on endpoints deployed after November 10, 2026. See Send tensor input as protobuf .",
+      "summary": "Protobuf requests to custom model serving endpoints can now carry text and binary data, such as titles, images, audio, and documents, as KServe v2 BYTES tensors alongside numeric tensors in the same request. Text and binary model outputs are returned as BYTES tensors. This feature is in Public Preview and is only available on endpoints deployed after November 10, 2026. See Send tensors, text, or files as binary data .",
       "published": "2026-11-10T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -7099,7 +7153,7 @@
       "id": "06fa39262f49",
       "title": "Genie One enhancements",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-14",
-      "summary": "Ontology snippets now available to all customers (Public Preview) : Ontology snippets in the Genie Ontology are now available to all customers. Customers no longer need to request access. See Genie Ontology . Workspace instructions : Workspace-level instructions for chat in Genie One are now generally available. See Add workspace instructions for Genie One chat . Upload images and Word documents : Genie One now supports uploading images (PNG, JPG, and JPEG) and Word ( .docx ) files to a conversation, in addition to CSV and Excel files. See Upload a file . MCP writes (Beta) : Genie One now supp",
+      "summary": "Ontology snippets now available to all customers (Public Preview) : Ontology snippets in the Genie Ontology are now available to all customers. Customers no longer need to request access. See Unity Ontology . Workspace instructions : Workspace-level instructions for chat in Genie One are now generally available. See Add workspace instructions for Genie One chat . Upload images and Word documents : Genie One now supports uploading images (PNG, JPG, and JPEG) and Word ( .docx ) files to a conversation, in addition to CSV and Excel files. See Upload a file . MCP writes (Beta) : Genie One now supp",
       "published": "2026-08-13T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -7459,7 +7513,7 @@
       "id": "c4f803eee382",
       "title": "Genie One enhancements",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-15",
-      "summary": "Upload PDF files to a conversation (Beta) : You can now upload PDF files to a Genie One conversation alongside CSV and Excel files. Genie One parses PDFs asynchronously. See Upload a file . Mention workspace users in document comments : In a document, you can now mention workspace users in a comment. Genie Ontology enabled by default (Public Preview) : The ontology is a unified context layer that gives Genie a business-aware map of your organization. It is now enabled by default. See Genie Ontology .",
+      "summary": "Upload PDF files to a conversation (Beta) : You can now upload PDF files to a Genie One conversation alongside CSV and Excel files. Genie One parses PDFs asynchronously. See Upload a file . Mention workspace users in document comments : In a document, you can now mention workspace users in a comment. Genie Ontology enabled by default (Public Preview) : The ontology is a unified context layer that gives Genie a business-aware map of your organization. It is now enabled by default. See Unity Ontology .",
       "published": "2026-08-06T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
@@ -8593,7 +8647,7 @@
       "id": "2d470e94653b",
       "title": "Protobuf tensor input for custom model serving endpoints (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/july#protobuf-tensor-input-for-custom-model-serving-endpoints-public-preview",
-      "summary": "For custom model serving endpoints with a tensor-based input signature, you can now send the request body as a serialized KServe v2 ModelInferRequest with Content-Type: application/x-protobuf , instead of JSON. This feature is in Public Preview and is only available on endpoints deployed after July 9, 2026. See Send tensor input as protobuf .",
+      "summary": "For custom model serving endpoints with a tensor-based input signature, you can now send the request body as a serialized KServe v2 ModelInferRequest with Content-Type: application/x-protobuf , instead of JSON. This feature is in Public Preview and is only available on endpoints deployed after July 9, 2026. See Send tensors, text, or files as binary data .",
       "published": "2026-07-09T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -8791,7 +8845,7 @@
       "id": "ee8e91df91b4",
       "title": "Genie One enhancements and bug fixes",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-and-bug-fixes-1",
-      "summary": "Ontology snippets (Public Preview) : Genie One now supports ontology snippets. This feature is in Public Preview. Contact your Databricks account team to sign up. See Genie Ontology . Document edit timestamps : Documents now show the date and time they were last edited. See Documents in Genie One . Links in documents : Documents now support links. See Documents in Genie One . Scheduled tasks : Fixed a bug that prevented scheduled tasks from running. See Scheduled tasks in Genie One .",
+      "summary": "Ontology snippets (Public Preview) : Genie One now supports ontology snippets. This feature is in Public Preview. Contact your Databricks account team to sign up. See Unity Ontology . Document edit timestamps : Documents now show the date and time they were last edited. See Documents in Genie One . Links in documents : Documents now support links. See Documents in Genie One . Scheduled tasks : Fixed a bug that prevented scheduled tasks from running. See Scheduled tasks in Genie One .",
       "published": "2026-07-02T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
