@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T15:47:26.648746+00:00",
+  "generated_at": "2026-12-17T11:26:35.736063+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1859,
+  "count": 1884,
   "items": [
     {
       "id": "7c107db13118",
@@ -19,6 +19,15 @@
       "summary": "Genie One artifacts can now show live data. An artifact's local metric views run each time someone opens it, with that viewer's access. Genie picks live or snapshot data based on your prompt. See Live data .",
       "published": "2026-12-18T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "d028b04d038a",
+      "title": "Personalized starter questions in Genie One will soon be enabled by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#personalized-starter-questions-in-genie-one-will-soon-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "Starting on or after January 18, 2027, personalized starter questions in Genie One will be enabled by default for eligible workspaces with the compliance security profile enabled. Genie One suggests questions based on your recent activity, including assets you frequently use, recently viewed, or marked as favorites. If you have little recent activity, it suggests questions based on assets that are popular across your workspace. Suggestions reference only assets you have permission to access. See Personalized starter questions .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -40,10 +49,127 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "132b70cfbbef",
+      "title": "Request-level cost tracking (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#request-level-cost-tracking-beta",
+      "summary": "Use system.ai_gateway.cost to analyze request-level spend through Unity Gateway, including charges for Databricks-hosted models and estimated external model spend. Join costs with usage records and traces to investigate spend by model, user, or coding agent session. See Unity Gateway cost system table .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "860a803aa6c1",
+      "title": "Search optimization is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#search-optimization-is-now-generally-available",
+      "summary": "Search optimization speeds up search_substring , search_word , contains , LIKE , and ILIKE on Unity Catalog managed tables on Databricks Runtime 19 and above. CREATE SEARCH INDEX and the search and isearch functions are deprecated. See Search optimization for Unity Catalog managed tables .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "3a7f16c08edd",
+      "title": "The deprecated all-apis scope is no longer offered in the UI",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#the-deprecated-all-apis-scope-is-no-longer-offered-in-the-ui",
+      "summary": "The UI no longer offers the all-apis scope for personal access tokens, OAuth secrets, or app connections. Select specific scopes, or auto-scope tokens. Existing all-apis credentials keep working, and the APIs still accept it. See Auto-scoping for personal access tokens .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a7f3f1ebebe6",
+      "title": "Request-level cost tracking (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#request-level-cost-tracking-beta",
+      "summary": "Use system.ai_gateway.cost to analyze request-level spend through Unity Gateway, including charges for Databricks-hosted models and estimated external model spend. Join costs with usage records and traces to investigate spend by model, user, or coding agent session. See Unity Gateway cost system table .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "42669cb9899f",
+      "title": "Upcoming change to the personal access token auto-scoping observation period",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-to-the-personal-access-token-auto-scoping-observation-period",
+      "summary": "Starting January 15, 2027, auto-scoping for personal access tokens will observe a token's API usage for 14 days instead of 30 before it applies the inferred scopes, and the reminder email will arrive 3 days before enforcement instead of 7. Databricks will roll out this change gradually, based on each user's rollout cohort, so your tokens might keep the 30-day observation period for some time after January 15. See Auto-scoping for personal access tokens .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9c003d55347c",
+      "title": "Lakewatch scheduled detection rule time limits follow the schedule",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-scheduled-detection-rule-time-limits-follow-the-schedule",
+      "summary": "The time limit for each SQL statement in a Lakewatch scheduled detection rule now follows the rule's schedule interval, with a minimum of 10 minutes. For example, a rule that runs every hour can run its query for up to 1 hour. Previously, the limit was 10 minutes for every rule. See Execution time limits .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "44c1916b54d6",
+      "title": "Asana notification destinations are generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#asana-notification-destinations-are-generally-available",
+      "summary": "Send notifications, such as job run failures and SQL alerts, to Asana. Each notification creates a task in an Asana project or triggers an Asana rule. See Asana destination .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b7eb6cb428b7",
+      "title": "Immutable deployments for Declarative Automation Bundles are now in Public Preview",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#immutable-deployments-for-declarative-automation-bundles-are-now-in-public-preview",
+      "summary": "Set workspace.sync_mode to immutable to deploy bundle files to a read-only snapshot. A deployment can't change the files of a job run that is in progress. See Immutable deployments .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a06e1479bbdd",
+      "title": "Ingest Anthropic audit activities, chats, and messages into Lakewatch (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-anthropic-audit-activities-chats-and-messages-into-lakewatch-beta",
+      "summary": "You can now use the Anthropic connector to ingest audit activities, chats, and messages from the Anthropic Compliance API into Lakewatch. See Anthropic .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "e93f443e6c9f",
       "title": "Lakehouse Real-Time (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehouse-real-time-public-preview",
       "summary": "Lakehouse Real-Time (Lakehouse//RT) is now in Public Preview . Lakehouse//RT is a serverless SQL warehouse type built for low-latency, high-concurrency workloads, delivering sub-second SQL read queries against Unity Catalog tables. Use it to serve analytical data to applications, run operational analytics, and power dashboards for hundreds to thousands of concurrent users. Workspace admins can control access with the Lakehouse RT toggle on the Previews page. See Lakehouse Real-Time .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "45a358e90236",
+      "title": "Lakewatch scheduled detection rule time limits follow the schedule",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-scheduled-detection-rule-time-limits-follow-the-schedule",
+      "summary": "The time limit for each SQL statement in a Lakewatch scheduled detection rule now follows the rule's schedule interval, with a minimum of 10 minutes. For example, a rule that runs every hour can run its query for up to 1 hour. Previously, the limit was 10 minutes for every rule. See Execution time limits .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "df21336ef713",
+      "title": "Ontology Manager is generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ontology-manager-is-generally-available",
+      "summary": "Ontology Manager is generally available . Use the Ontology tab on the Discover page to explore your organization's Unity Ontology by domain, build domains and Pages directly or with Genie Code, track how Genie conversations use each domain, and review suggested improvements.",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "6f1f981e75a0",
+      "title": "Pages are now available by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pages-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "Pages are now available by default for workspaces with the compliance security profile enabled. This applies to workspaces with no compliance standard selected or with the HIPAA, PCI-DSS, C5, TISAX, or HITRUST compliance standard selected. Workspaces with any other compliance standard can't use Pages. Pages are governed definitions of business concepts, such as critical terms, entities, and acronyms, organized by domain on the Discover page. Genie One prioritizes Page definitions over context it infers automatically and cites the Page in its answers. See Pages .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "7e9522f4d55c",
+      "title": "ServiceNow notification destinations are generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#servicenow-notification-destinations-are-generally-available",
+      "summary": "Send notifications, such as job run failures and SQL alerts, to a ServiceNow table. Databricks authenticates with OAuth 2.0 client credentials. See ServiceNow destination .",
       "published": "2026-12-16T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -58,10 +184,55 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "ce0d56b62b7b",
+      "title": "TypeSafe AI Jev 1.16.0 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#typesafe-ai-jev-1160-is-now-available-on-unity-gateway",
+      "summary": "TypeSafe AI Jev 1.16.0 is now available on Unity Gateway. TypeSafe AI hosts it, and an account admin must enable the TypeSafe AI Models preview. TypeSafe's terms govern its use.",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "77fcc3715d08",
+      "title": "TypeSafe AI Jev 1.16.0 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#typesafe-ai-jev-1160-is-now-available-on-unity-gateway",
+      "summary": "TypeSafe AI Jev 1.16.0 is now available on Unity Gateway. TypeSafe AI hosts it, and an account admin must enable the TypeSafe AI Models preview. TypeSafe's terms govern its use.",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "0e775bad3c09",
+      "title": "Lakebase Insights inference attribution and budget changes",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#lakebase-insights-inference-attribution-and-budget-changes",
+      "summary": "Starting on or after December 17, 2026, Lakebase Insights inference usage will be attributed to Lakebase rather than Genie. Model and token rates remain unchanged. Existing Genie budgets, including Block usage actions, will no longer stop Insights inference. Analyses may continue after those budgets are exhausted, increasing total spend. Before the change: Update cost reports and alerts that group Insights inference under Genie to track it under Lakebase, while retaining historical usage. Review project schedules. To stop scheduled analyses, set Analysis frequency to No schedule, trigger manua",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "1ab5c315db43",
+      "title": "Web search in Genie Code and Genie One will soon be on by default for HIPAA-only workspaces",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#web-search-in-genie-code-and-genie-one-will-soon-be-on-by-default-for-hipaa-only-workspaces",
+      "summary": "Starting on or after January 15, 2027, web search in Genie Code and Genie One will be on by default for workspaces that have the compliance security profile enabled with HIPAA as their only compliance standard. Today, web search is off by default for these workspaces, and a workspace admin can turn it on. With web search, Genie Code and Genie One can search the public web for current information, such as release notes, third-party documentation, or news, and cite the sources they use. Workspaces with any other compliance standard still can't use web search. Workspace admins can turn web search",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "ada433807199",
       "title": "Parse plain-text logs with regular expressions in Lakewatch",
       "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#parse-plain-text-logs-with-regular-expressions-in-lakewatch",
       "summary": "Lakewatch cloud storage datasources can now read plain-text logs with the Text file format. In a custom parser, regular expression patterns with named capture groups extract fields and event time from each line. See Extract fields from text logs .",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "8dcc47b24a0c",
+      "title": "Send Lakewatch alerts by email",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-by-email",
+      "summary": "Lakewatch can now email alerts and system errors to the addresses in a workspace notification destination. In Lakewatch Settings > Alerts , set Alert destination to Databricks notification destination , and then choose an email notification destination. Lakewatch sends at most one email to each address for each new alert. See Email .",
       "published": "2026-12-15T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -133,7 +304,7 @@
       "id": "8b6962399da5",
       "title": "Send Lakewatch alerts by email",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-lakewatch-alerts-by-email",
-      "summary": "Lakewatch can now send alerts by email through a workspace email notification destination. See Email .",
+      "summary": "Lakewatch can now email alerts and system errors to the addresses in a workspace notification destination. In Lakewatch Settings > Alerts , set Alert destination to Databricks notification destination , and then choose an email notification destination. Lakewatch sends at most one email to each address for each new alert. See Email .",
       "published": "2026-12-15T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -184,6 +355,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "92e31394ebb1",
+      "title": "JAR cluster libraries will appear only in LIST JARS in Databricks Runtime 20",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#jar-cluster-libraries-will-appear-only-in-list-jars-in-databricks-runtime-20",
+      "summary": "In Databricks Runtime 20, JAR cluster libraries on classic compute will be registered with SparkContext.addJar only and will no longer be registered with SparkContext.addFile . This will eliminate duplicate JAR downloads on executors. As a result, JAR cluster libraries will appear only in LIST JAR ( LIST JARS ) and Scala sc.listJars() , and will no longer appear in LIST FILE ( LIST FILES ) or Scala sc.listFiles() . You will need to update workloads that inspect attached JARs with LIST FILES or sc.listFiles() to use LIST JARS instead. In Python, use spark.sql(\"LIST JARS\").collect() . In Scala, ",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "00fa07a4ca7f",
       "title": "View and delete Genie One memories on the Memory page",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#view-and-delete-genie-one-memories-on-the-memory-page",
@@ -197,6 +377,15 @@
       "title": "Account-level context-based ingress policies are now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-context-based-ingress-policies-are-now-generally-available",
       "summary": "Account-level context-based ingress policies are now generally available. Control public and private access to the account console and account APIs. See Manage account context-based ingress policies .",
+      "published": "2026-12-14T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "5aab1f30c87d",
+      "title": "Inbound Private Link for account-level resources is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#inbound-private-link-for-account-level-resources-is-now-generally-available",
+      "summary": "Inbound Private Link for account-level resources is now generally available. Users in your private networks can reach the account console and account APIs without using the public internet. See Configure inbound Private Link for account-level resources .",
       "published": "2026-12-14T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -359,6 +548,33 @@
       "title": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-tasks-in-lakeflow-jobs-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
       "summary": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled. See Genie Code task for jobs .",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "1477c3188a38",
+      "title": "GPT-5 is retired",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-5-is-retired",
+      "summary": "OpenAI GPT-5 is retired and no longer available. API calls to GPT-5 are not redirected. OpenAI GPT-6.1 Sol is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "069bc0788951",
+      "title": "GPT-5 mini is retired",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-5-mini-is-retired",
+      "summary": "OpenAI GPT-5 mini is retired and no longer available. API calls to GPT-5 mini are not redirected. OpenAI GPT-6.1 Terra is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "f9410ed2a552",
+      "title": "GPT-5 nano is retired",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-5-nano-is-retired",
+      "summary": "OpenAI GPT-5 nano is retired and no longer available. API calls to GPT-5 nano are not redirected. OpenAI GPT-6 Luna is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
       "published": "2026-12-11T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -557,6 +773,15 @@
       "title": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway",
       "summary": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway. It serves the same model as DeepSeek V4.1 Flash (1017) on a separate endpoint, with text and image inputs and reasoning for coding and agentic tool use. It's available on pay-per-token endpoints in us-east-1 . To query the model and see supported regions, see Use foundation models .",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "92e72818fb4c",
+      "title": "Git sidebar (Preview) is available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#git-sidebar-preview-is-available",
+      "summary": "The Git sidebar (Preview) brings Git operations into the editor, alongside the notebooks and files you’re working on. Open a notebook or file in a Git folder and select Git in the editor sidebar to review changed files and diffs, choose files for a commit, create or switch branches, pull, and commit and push. The full Git dialog remains available. As the Preview rolls out to your workspace, enable Git sidebar (Preview) under Settings > Developer > Experimental features , or select it from the sidebar introduction. You can turn it off in Settings. See Create and manage Git folders .",
       "published": "2026-12-09T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -1417,6 +1642,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "3cb2cb41ea43",
+      "title": "Lakebase connection pooling now supports OAuth roles",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-connection-pooling-now-supports-oauth-roles",
+      "summary": "Databricks users and service principals can now connect through the connection pooler with an OAuth token. Previously, only native Postgres password roles could use the pooler. To get a pooled connection string, turn on Connection pooling in the Connect dialog. Computes that were already running need a restart before they accept pooled OAuth connections. See OAuth roles .",
+      "published": "2026-11-25T00:00:00+00:00",
+      "category": "Lakebase",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "efa5733c9fc5",
       "title": "Change the owner of materialized metric views",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#change-the-owner-of-materialized-metric-views",
@@ -1925,6 +2159,15 @@
       "title": "Databricks-to-Databricks Delta Sharing across regulatory domains is now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#databricks-to-databricks-delta-sharing-across-regulatory-domains-is-now-generally-available",
       "summary": "Databricks-to-Databricks Delta Sharing across regulatory domains is now generally available. Commercial workspaces can share with AWS GovCloud, AWS GovCloud DoD, and Azure China. Sharing between Azure China and either AWS GovCloud or AWS GovCloud DoD is not supported. See Databricks-to-Databricks OpenSharing support matrix for cloud environments .",
+      "published": "2026-11-19T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "97dc37d8c263",
+      "title": "DeepSeek V4.1 Flash is retired",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#deepseek-v41-flash-is-retired",
+      "summary": "DeepSeek V4.1 Flash is retired and no longer available. DeepSeek V4.1 Flash (1017) is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
       "published": "2026-11-19T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -2717,15 +2960,6 @@
       "title": "Write custom service policies in Python (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#write-custom-service-policies-in-python-beta",
       "summary": "You can now write a custom service policy as a Python function in Unity Catalog. Use it for rules that SQL can't express, such as regular expressions, Python packages, or calls to an external guardrail through a service credential. It's available in select regions. See Write a custom Python guardrail .",
-      "published": "2026-11-11T00:00:00+00:00",
-      "category": "General",
-      "domain": "docs.databricks.com"
-    },
-    {
-      "id": "0f44ff708dfd",
-      "title": "Pages will soon be available by default for workspaces with the compliance security profile enabled",
-      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#pages-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
-      "summary": "Starting in December 2026, Pages will be available by default for workspaces with the compliance security profile enabled. This applies to workspaces with no compliance standard selected or with the HIPAA, PCI-DSS, C5, TISAX, or HITRUST compliance standard selected. Workspaces with any other compliance standard can't use Pages. See Limitations . Pages are governed definitions of business concepts, such as critical terms, entities, and acronyms, organized by domain on the Discover page. Genie One prioritizes Page definitions over context it infers automatically and cites the Page in its answers",
       "published": "2026-11-11T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -7393,15 +7627,6 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "547045cb5275",
-      "title": "Lakebase now supports PCI-DSS and HITRUST",
-      "link": "https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-now-supports-pci-dss-and-hitrust",
-      "summary": "Lakebase is now PCI-DSS and HITRUST compliant for workspaces with the compliance security profile enabled. On AWS, this support is limited to the us-east-1 region. On Azure, all regions where Lakebase is available are supported. See Data protection .",
-      "published": "2026-08-10T00:00:00+00:00",
-      "category": "Lakebase",
-      "domain": "docs.databricks.com"
-    },
-    {
       "id": "5d8fb8c77616",
       "title": "Alert system tables are in Public Preview",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/august#alert-system-tables-are-in-public-preview",
@@ -9484,7 +9709,7 @@
       "id": "963c3bec511f",
       "title": "Faster inference tables for custom model serving endpoints",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/june#faster-inference-tables-for-custom-model-serving-endpoints",
-      "summary": "Inference tables for custom model serving endpoints now ingest through endpoint telemetry. Request and response payloads are delivered to a Unity Catalog inference table view within seconds, with configurable sampling. Existing inference tables are not affected. Enable inference tables and telemetry together in the AI Gateway section of the endpoint UI. See Persist custom model serving data to Unity Catalog .",
+      "summary": "Inference tables for custom model serving endpoints now ingest through endpoint telemetry. Request and response payloads are delivered to a Unity Catalog inference table view within seconds, with configurable sampling. Existing inference tables are not affected. Enable inference tables and telemetry together in the AI Gateway section of the endpoint UI. See Save endpoint logs, traces, and metrics to Unity Catalog .",
       "published": "2026-06-12T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -9574,7 +9799,7 @@
       "id": "46d78a3019eb",
       "title": "Endpoint telemetry for custom model serving endpoints is generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/june#endpoint-telemetry-for-custom-model-serving-endpoints-is-generally-available",
-      "summary": "Endpoint telemetry for custom model serving endpoints is now generally available . Configure endpoint telemetry to persist OpenTelemetry logs, traces, and metrics from your endpoints to Unity Catalog tables. See Persist custom model serving data to Unity Catalog .",
+      "summary": "Endpoint telemetry for custom model serving endpoints is now generally available . Configure endpoint telemetry to persist OpenTelemetry logs, traces, and metrics from your endpoints to Unity Catalog tables. See Save endpoint logs, traces, and metrics to Unity Catalog .",
       "published": "2026-06-11T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -11986,7 +12211,7 @@
       "id": "0e7a48271da3",
       "title": "Endpoint telemetry for custom model serving endpoints (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/march#endpoint-telemetry-for-custom-model-serving-endpoints-beta",
-      "summary": "You can now configure endpoint telemetry to persist logs, traces, and metrics from custom model serving endpoints into Unity Catalog Delta tables using OpenTelemetry. This enables root cause analysis, application health monitoring, and compliance retention using standard SQL queries. See Persist custom model serving data to Unity Catalog .",
+      "summary": "You can now configure endpoint telemetry to persist logs, traces, and metrics from custom model serving endpoints into Unity Catalog Delta tables using OpenTelemetry. This enables root cause analysis, application health monitoring, and compliance retention using standard SQL queries. See Save endpoint logs, traces, and metrics to Unity Catalog .",
       "published": "2026-03-06T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -13939,7 +14164,7 @@
       "id": "550bf190900d",
       "title": "OpenAI GPT 5 models are now generally available in Mosaic AI Model Serving",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2025/october#-openai-gpt-5-models-are-now-generally-available-in-mosaic-ai-model-serving",
-      "summary": "The OpenAI GPT-5 , GPT-5 mini and GPT-5 nano models are now generally available in Mosaic AI Model Serving.",
+      "summary": "The OpenAI GPT-5, GPT-5 mini and GPT-5 nano models are now generally available in Mosaic AI Model Serving.",
       "published": "2025-10-28T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -14254,7 +14479,7 @@
       "id": "0064f0907937",
       "title": "Mosaic AI Model Serving now supports OpenAI GPT 5 models (preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2025/october#-mosaic-ai-model-serving-now-supports-openai-gpt-5-models-preview",
-      "summary": "Model Serving now supports the OpenAI GPT-5 , GPT-5 mini and GPT-5 nano models in Public Preview . Reach out to your account teams to access these models during the preview. These models are optimized for AI Functions, which means you can perform batch inference using these models and AI Functions like ai_query() . For real-time inference workloads, see the following pages: Query a chat model Query reasoning models Query vision models Function calling",
+      "summary": "Model Serving now supports the OpenAI GPT-5, GPT-5 mini and GPT-5 nano models in Public Preview . Reach out to your account teams to access these models during the preview. These models are optimized for AI Functions, which means you can perform batch inference using these models and AI Functions like ai_query() . For real-time inference workloads, see the following pages: Query a chat model Query reasoning models Query vision models Function calling",
       "published": "2025-10-06T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
