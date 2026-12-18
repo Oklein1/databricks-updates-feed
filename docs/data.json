@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T11:26:35.736063+00:00",
+  "generated_at": "2026-12-18T10:56:07.122086+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1884,
+  "count": 1890,
   "items": [
     {
       "id": "7c107db13118",
@@ -40,10 +40,55 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "e53a041ea386",
+      "title": "Code execution in Genie One (GA)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#code-execution-in-genie-one-ga",
+      "summary": "Genie One can now run Python in a secure, isolated sandbox to take on work that goes beyond SQL, such as more advanced analyses. Code runs on your behalf using your existing permissions, so Unity Catalog governance and data access controls continue to apply. See Code execution in Genie One .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "1671e938606b",
+      "title": "Genie Ontology is now Unity Ontology",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-ontology-is-now-unity-ontology",
+      "summary": "Genie Ontology is now Unity Ontology, the context layer that gives AI agents, including Genie One, Genie Code, and agents built on other platforms, a business-aware map of your organization. The Unity Ontology docs have moved to their own section. See Unity Ontology . Genie Search is now Unity Search. See Set up Unity Search .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "40826da72116",
+      "title": "Improved Lakeflow Performance Observability is now on by default for workspaces with the compliance security profile enabled",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#improved-lakeflow-performance-observability-is-now-on-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+      "summary": "Improved Lakeflow Performance Observability is now on by default for eligible workspaces with the compliance security profile enabled. See View query performance metrics for serverless jobs .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a8544b1865b6",
+      "title": "Ingest SentinelOne activity logs with Lakewatch (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-sentinelone-activity-logs-with-lakewatch-beta",
+      "summary": "You can now ingest SentinelOne management console activities into Lakewatch with an API connector. See SentinelOne activity logs .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "da95dd0b9bfa",
       "title": "Lakehouse//RT captures table lineage (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehousert-captures-table-lineage-public-preview",
       "summary": "Unity Catalog captures table-level lineage for read queries on Lakehouse//RT warehouses, including reads through views and common table expressions (CTEs). The reads appear in Catalog Explorer and the lineage system tables. See Data lineage .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "1753db6a92c0",
+      "title": "Manage MCP connector access through Okta",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#manage-mcp-connector-access-through-okta",
+      "summary": "You can now manage access to supported Model Context Protocol (MCP) connectors through Okta with enterprise-managed authorization. Users sign in with their work account in Genie One and Genie Code. See Admin-managed authentication .",
       "published": "2026-12-17T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -71,6 +116,15 @@
       "title": "The deprecated all-apis scope is no longer offered in the UI",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#the-deprecated-all-apis-scope-is-no-longer-offered-in-the-ui",
       "summary": "The UI no longer offers the all-apis scope for personal access tokens, OAuth secrets, or app connections. Select specific scopes, or auto-scope tokens. Existing all-apis credentials keep working, and the APIs still accept it. See Auto-scoping for personal access tokens .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "4bdbb32e491c",
+      "title": "Use Unity Ontology from any agent with MCP tools",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-unity-ontology-from-any-agent-with-mcp-tools",
+      "summary": "Agents on any platform, such as ChatGPT, Claude, or agents you build, can retrieve business context from Unity Ontology and save new knowledge as draft Pages through Model Context Protocol (MCP) tools. Your agent does the reasoning with its own model and tools, and every call runs with the caller's permissions. See Unity Ontology MCP tools .",
       "published": "2026-12-17T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -107,6 +161,15 @@
       "title": "Asana notification destinations are generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#asana-notification-destinations-are-generally-available",
       "summary": "Send notifications, such as job run failures and SQL alerts, to Asana. Each notification creates a task in an Asana project or triggers an Asana rule. See Asana destination .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "051e419c4ee9",
+      "title": "External access to views through the Iceberg REST catalog is generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-access-to-views-through-the-iceberg-rest-catalog-is-generally-available",
+      "summary": "You can use Apache Spark and other compatible engines to query Unity Catalog views over Iceberg-compatible tables in commercial regions. See External access to views .",
       "published": "2026-12-16T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -265,15 +328,6 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "1671e938606b",
-      "title": "Genie Ontology is now Unity Ontology",
-      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-ontology-is-now-unity-ontology",
-      "summary": "Genie Ontology is now Unity Ontology, the context layer that gives AI agents, including Genie One, Genie Code, and agents built on other platforms, a business-aware map of your organization. The Unity Ontology docs have moved to their own section. See Unity Ontology . Genie Search is now Unity Search. See Set up Unity Search .",
-      "published": "2026-12-15T00:00:00+00:00",
-      "category": "Platform",
-      "domain": "docs.databricks.com"
-    },
-    {
       "id": "548b2b3a1402",
       "title": "GPT, Gemini, GLM, Kimi, and DeepSeek models support the Anthropic Messages API",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-gemini-glm-kimi-and-deepseek-models-support-the-anthropic-messages-api",
@@ -292,6 +346,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "ad86de6e458e",
+      "title": "Power BI task for jobs is generally available with incremental refresh",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#power-bi-task-for-jobs-is-generally-available-with-incremental-refresh",
+      "summary": "The Power BI task in Databricks Jobs is generally available. The task type now supports incremental refresh for Import models. See Power BI task for jobs .",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "77aba77d5347",
       "title": "Repair change data capture (CDC) target tables without a full refresh (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#repair-change-data-capture-cdc-target-tables-without-a-full-refresh-beta",
@@ -305,15 +368,6 @@
       "title": "Send Lakewatch alerts by email",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-lakewatch-alerts-by-email",
       "summary": "Lakewatch can now email alerts and system errors to the addresses in a workspace notification destination. In Lakewatch Settings > Alerts , set Alert destination to Databricks notification destination , and then choose an email notification destination. Lakewatch sends at most one email to each address for each new alert. See Email .",
-      "published": "2026-12-15T00:00:00+00:00",
-      "category": "Platform",
-      "domain": "docs.databricks.com"
-    },
-    {
-      "id": "4bdbb32e491c",
-      "title": "Use Unity Ontology from any agent with MCP tools",
-      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-unity-ontology-from-any-agent-with-mcp-tools",
-      "summary": "Agents on any platform, such as ChatGPT, Claude, or agents you build, can retrieve business context from Unity Ontology and save new knowledge as draft Pages through Model Context Protocol (MCP) tools. Your agent does the reasoning with its own model and tools, and every call runs with the caller's permissions. See Unity Ontology MCP tools .",
       "published": "2026-12-15T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
