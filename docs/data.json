@@ -1,13 +1,85 @@
 {
-  "generated_at": "2026-12-18T10:56:07.122086+00:00",
+  "generated_at": "2026-12-19T10:27:36.513192+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1890,
+  "count": 1912,
   "items": [
+    {
+      "id": "1c3930f083ba",
+      "title": "Compromised credential protection for PATs and OAuth secrets",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#compromised-credential-protection-for-pats-and-oauth-secrets",
+      "summary": "Databricks detects compromised personal access tokens and OAuth secrets, notifies you, and can revoke them or remove high-risk scopes. This protection is on by default. To learn how it works and how to respond to a notice, see Compromised credential protection .",
+      "published": "2026-12-19T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b6596273417c",
+      "title": "Agent Overview for Genie Agents",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#agent-overview-for-genie-agents",
+      "summary": "Agent Overview shows Genie Agent authors what's left to do before an agent is ready to share, and recommends next steps, such as running benchmarks. See Check readiness with Agent Overview .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "2e27c122b464",
+      "title": "Dashboard enhancements and bug fixes",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes",
+      "summary": "Drill down by date in charts : Viewers can now drill into a chart's date axis, for example, from years to months. Legend cross-filtering for combo charts : Selecting an item in the legend of a layered combo chart now cross-filters the dashboard, the same way it does on other charts. See Apply cross-filtering . Sort tables by fields that no column shows : You can now sort a table by any dataset field, even one that no column displays. See Sort rows . Share pivot table views : Sorts and row header widths that viewers set on a pivot table are now saved in the dashboard URL, so a shared link opens",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "77297f809588",
+      "title": "Dashboards in Genie One (Beta)",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboards-in-genie-one-beta",
+      "summary": "Genie One can now build dashboards as artifacts, with KPIs, charts, filters, and pages. Filter live data, refresh it, and use Ask Genie to explore the numbers. See Dashboards in Genie One .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "8a50bdbfea72",
+      "title": "Genie Agents enhancements",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements",
+      "summary": "Genie Agents API is generally available : The Genie Agents API, which lets you create, get, update, and delete Genie Agents, is now generally available. You can also manage Genie Agents with the databricks_genie_agent Terraform resource. See Manage Genie Agents using the API . Databricks-provided MCP connectors : Genie Agents can now use Databricks-provided MCP connectors, such as Tableau, Moody's, and FactSet. These are the same connectors that Genie One offers. See Add connectors to a Genie Agent . Shared MCP tool approval preferences : Genie Agents now follow the MCP tool approval preferenc",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "61502ae60321",
+      "title": "Live data in Genie One artifacts (Beta)",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#live-data-in-genie-one-artifacts-beta",
+      "summary": "Genie One artifacts can now show live data. An artifact's local metric views run each time someone opens it, with that viewer's access. Genie picks live or snapshot data based on your prompt. See Live data .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "27daa7be5779",
+      "title": "Lakewatch auto-pauses scheduled detection rules that keep failing",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
+      "summary": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute. The rule shows Auto-paused , and Lakewatch opens a system error for it. After you fix the cause, resume the rule from its details page or the rule list, or save a change to how it runs. See Auto-paused rules .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "7c107db13118",
       "title": "Dashboards in Genie One (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#dashboards-in-genie-one-beta",
       "summary": "Genie One can now build dashboards as artifacts, with KPIs, charts, filters, and pages. Filter live data, refresh it, and use Ask Genie to explore the numbers. See Dashboards in Genie One .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "102459e041be",
+      "title": "Lakewatch auto-pauses scheduled detection rules that keep failing",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
+      "summary": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute. The rule shows Auto-paused , and Lakewatch opens a system error for it. After you fix the cause, resume the rule from its details page or the rule list, or save a change to how it runs. See Auto-paused rules .",
       "published": "2026-12-18T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -22,11 +94,74 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "a5ac5fd1e227",
+      "title": "Manage MCPs with account-level APIs",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#manage-mcps-with-account-level-apis",
+      "summary": "Services that authenticate with an account-level identity can now list and get the MCPs in a Unity Catalog metastore, and suspend or resume them, through account-level REST APIs. No workspace is needed. See Account-level APIs .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "ae41fa6b5c0a",
+      "title": "MCP Apps in Genie One",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#mcp-apps-in-genie-one",
+      "summary": "Genie One can now display interactive MCP Apps from custom MCP services in chat. When a tool returns an App, Genie One shows it in the conversation, below the tool call. See MCP Apps .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "fa4287ca4ce6",
+      "title": "Suspend and resume Unity Gateway services",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#suspend-and-resume-unity-gateway-services",
+      "summary": "You can now suspend an MCP, model, or model provider service to block new requests during an incident, without changing its permissions or configuration, and resume it. Requires metastore admin, ownership, or MANAGE on the service. See Suspend and resume a service .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "e1c1577d3b56",
+      "title": "Zero-downtime deployments are now the default for new Databricks apps",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zero-downtime-deployments-are-now-the-default-for-new-databricks-apps",
+      "summary": "New Databricks apps now use zero-downtime deployments, so your app keeps serving traffic until a new deployment starts successfully. New apps don't include pre-installed Python libraries, so declare all dependencies. You can also turn on zero-downtime deployments for existing apps. See Zero-downtime deployments for Databricks apps .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "d028b04d038a",
       "title": "Personalized starter questions in Genie One will soon be enabled by default for workspaces with the compliance security profile enabled",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#personalized-starter-questions-in-genie-one-will-soon-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
       "summary": "Starting on or after January 18, 2027, personalized starter questions in Genie One will be enabled by default for eligible workspaces with the compliance security profile enabled. Genie One suggests questions based on your recent activity, including assets you frequently use, recently viewed, or marked as favorites. If you have little recent activity, it suggests questions based on assets that are popular across your workspace. Suggestions reference only assets you have permission to access. See Personalized starter questions .",
       "published": "2026-12-18T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "0858aa7b4d73",
+      "title": "Upcoming change: MFA bypass exceptions last 48 hours",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-mfa-bypass-exceptions-last-48-hours",
+      "summary": "Starting March 15, 2027, a temporary multifactor authentication (MFA) bypass exception that an account admin grants to a user lasts 48 hours instead of 14 days. This change shortens the time that someone can use an account without a second factor. Exceptions granted before March 15, 2027, keep their original 14-day expiration. The 2-week snooze for MFA registration under the Recommended MFA setting doesn't change. After you grant an exception, ask the user to log in and register a new MFA method within 48 hours. If the exception expires before the user registers a new method, grant a new excep",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9f1ef125b649",
+      "title": "Separate billing attribution for Lakebase Insights inference",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakebase#separate-billing-attribution-for-lakebase-insights-inference",
+      "summary": "Lakebase Insights inference usage is now attributed to Lakebase rather than Genie, with unchanged model and token rates. Update cost reports and alerts that group this usage under Genie, while retaining historical usage. Genie budgets, including Block usage actions, no longer stop Insights inference. Previously budget-blocked analyses may continue and increase total spend. See Detect issues with Insights .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Lakebase",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "12f1c79df37b",
+      "title": "Ingest SentinelOne activity logs with Lakewatch (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#ingest-sentinelone-activity-logs-with-lakewatch-beta",
+      "summary": "You can now ingest SentinelOne management console activities into Lakewatch with an API connector. See SentinelOne activity logs .",
+      "published": "2026-12-17T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
     },
@@ -44,6 +179,24 @@
       "title": "Code execution in Genie One (GA)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#code-execution-in-genie-one-ga",
       "summary": "Genie One can now run Python in a secure, isolated sandbox to take on work that goes beyond SQL, such as more advanced analyses. Code runs on your behalf using your existing permissions, so Unity Catalog governance and data access controls continue to apply. See Code execution in Genie One .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "030a71b19cd8",
+      "title": "Custom Model Serving is now available in eu-west-3",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#custom-model-serving-is-now-available-in-eu-west-3",
+      "summary": "You can now create Custom Model Serving endpoints with CPU serving in the eu-west-3 (Paris) region. See Model serving features availability .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "bb925fda2c2b",
+      "title": "DeepSeek V4.1 Flash 1214 Fast on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1214-fast-on-unity-gateway",
+      "summary": "You can now query DeepSeek V4.1 Flash 1214 Fast on Unity Gateway in us-east-1 . This separate pay-per-token endpoint serves the same 1214 model and supports text and image inputs, adjustable reasoning effort, and tool calls. See how to query foundation models and the applicable terms .",
       "published": "2026-12-17T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -94,6 +247,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "fed31650bba6",
+      "title": "Near real-time Unity Gateway usage tracking",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#near-real-time-unity-gateway-usage-tracking",
+      "summary": "The system.ai_gateway.usage system table now records usage in near real time. Records are typically available within a few minutes of each request, instead of within one hour. See Track model usage .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "132b70cfbbef",
       "title": "Request-level cost tracking (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#request-level-cost-tracking-beta",
@@ -130,6 +292,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "fad980325fa6",
+      "title": "DeepSeek V4.1 Flash 1214 Fast on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#deepseek-v41-flash-1214-fast-on-unity-gateway",
+      "summary": "You can now query DeepSeek V4.1 Flash 1214 Fast on Unity Gateway in us-east-1 . This separate pay-per-token endpoint serves the same 1214 model and supports text and image inputs, adjustable reasoning effort, and tool calls. See how to query foundation models and the applicable terms .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "a7f3f1ebebe6",
       "title": "Request-level cost tracking (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#request-level-cost-tracking-beta",
@@ -144,6 +315,15 @@
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-to-the-personal-access-token-auto-scoping-observation-period",
       "summary": "Starting January 15, 2027, auto-scoping for personal access tokens will observe a token's API usage for 14 days instead of 30 before it applies the inferred scopes, and the reminder email will arrive 3 days before enforcement instead of 7. Databricks will roll out this change gradually, based on each user's rollout cohort, so your tokens might keep the 30-day observation period for some time after January 15. See Auto-scoping for personal access tokens .",
       "published": "2026-12-17T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "69bcb6575eb1",
+      "title": "Ingest Anthropic audit activities, chats, and messages into Lakewatch (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#ingest-anthropic-audit-activities-chats-and-messages-into-lakewatch-beta",
+      "summary": "You can now use the Anthropic connector to ingest audit activities, chats, and messages from the Anthropic Compliance API into Lakewatch. See Anthropic .",
+      "published": "2026-12-16T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
     },
@@ -260,15 +440,6 @@
       "title": "TypeSafe AI Jev 1.16.0 is now available on Unity Gateway",
       "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#typesafe-ai-jev-1160-is-now-available-on-unity-gateway",
       "summary": "TypeSafe AI Jev 1.16.0 is now available on Unity Gateway. TypeSafe AI hosts it, and an account admin must enable the TypeSafe AI Models preview. TypeSafe's terms govern its use.",
-      "published": "2026-12-16T00:00:00+00:00",
-      "category": "General",
-      "domain": "docs.databricks.com"
-    },
-    {
-      "id": "0e775bad3c09",
-      "title": "Lakebase Insights inference attribution and budget changes",
-      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#lakebase-insights-inference-attribution-and-budget-changes",
-      "summary": "Starting on or after December 17, 2026, Lakebase Insights inference usage will be attributed to Lakebase rather than Genie. Model and token rates remain unchanged. Existing Genie budgets, including Block usage actions, will no longer stop Insights inference. Analyses may continue after those budgets are exhausted, increasing total spend. Before the change: Update cost reports and alerts that group Insights inference under Genie to track it under Lakebase, while retaining historical usage. Review project schedules. To stop scheduled analyses, set Analysis frequency to No schedule, trigger manua",
       "published": "2026-12-16T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -499,6 +670,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "e89a886b1691",
+      "title": "TLS 1.0, TLS 1.1, and TLS_RSA_* cipher suites will be disabled in Databricks Runtime 20 and above",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#tls-10-tls-11-and-tls_rsa_-cipher-suites-will-be-disabled-in-databricks-runtime-20-and-above",
+      "summary": "Starting with Databricks Runtime 20, TLS 1.0, TLS 1.1, and the TLS_RSA_* cipher suites will be disabled, following the defaults of JDK 21, which Databricks Runtime 20 uses. TLS 1.0 and 1.1 are deprecated, and the TLS_RSA_* suites lack forward secrecy. The change applies to TLS connections from the JVM, such as connections from Spark, Scala, Java, and JDBC drivers. Connections that don't go through the JVM, such as those from Python libraries like requests , aren't affected. On Databricks Runtime 20 and above, JVM connections to servers that support only TLS 1.0 or 1.1, or only TLS_RSA_* suites",
+      "published": "2026-12-14T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "d2dc3034ba7f",
       "title": "Upcoming change: 14-day default lifetime for personal access tokens and OAuth secrets",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-14-day-default-lifetime-for-personal-access-tokens-and-oauth-secrets",
@@ -535,6 +715,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "99cb8536b04b",
+      "title": "Usage tracking adds identity, budget, trace, and session fields (Public Preview)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#usage-tracking-adds-identity-budget-trace-and-session-fields-public-preview",
+      "summary": "The system.ai_gateway.usage system table now includes request identities ( run_by and run_as ), budget decisions, trace and span IDs, MCP service policy results, and coding-agent interaction mode and default model. See Track model usage .",
+      "published": "2026-12-12T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "bcf53aa812dd",
       "title": "Flash in Genie Agents is generally available",
       "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#flash-in-genie-agents-is-generally-available",
@@ -544,9 +733,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "8a50bdbfea72",
+      "id": "aab6d3b8f1fe",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-1",
       "summary": "Select a model : You can now select a specific model for a Genie Agent conversation. See Choose a model and effort . Benchmark ratings from an LLM judge : An LLM judge now rates each benchmark response as a whole. See How benchmark responses are rated .",
       "published": "2026-12-11T00:00:00+00:00",
       "category": "AI/BI",
@@ -1441,6 +1630,15 @@
       "summary": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains. In Agent mode, the parent agent decides which subagents can help, asks them questions, and includes their answers, tables, and charts in its response. Workspace admins can turn on the Subagents in Genie Agents preview from the Previews page . This feature is in Beta . See Add Genie Agents as subagents .",
       "published": "2026-12-02T00:00:00+00:00",
       "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "cbd0ddc53cc2",
+      "title": "Unwrap Cribl records in Lakewatch cloud storage datasources",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#unwrap-cribl-records-in-lakewatch-cloud-storage-datasources",
+      "summary": "Lakewatch cloud storage datasources can now unwrap Cribl records, extracting the original event from each record's _raw field before parsers run. The inner event can be JSON, XML, or CSV. See Unwrap Cribl records .",
+      "published": "2026-12-02T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -2677,18 +2875,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "2e27c122b464",
+      "id": "b29b4563a1d3",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-1",
       "summary": "Custom calculations with Genie Code : Genie Code can now write custom calculations that reference other custom calculations in the same dataset. See Referencing other calculations . Sort pivot tables : Viewers can now sort pivot tables by row and column. See Table and pivot table visualizations in AI/BI dashboards . Pivot table header styles : Authors can now style pivot table headers separately for each row, column, and value field. See Style pivot table headers . Pivot table text wrapping : Pivot table values can now adjust their height to wrap text. Pivot table divider : Authors can now res",
       "published": "2026-11-12T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "aab6d3b8f1fe",
+      "id": "93675b9dcdcb",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-1",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-2",
       "summary": "Connectors section in agent settings (Beta) : The Configure settings for a Genie Agent now have a dedicated section for adding connectors. See Add connectors to a Genie Agent .",
       "published": "2026-11-12T00:00:00+00:00",
       "category": "AI/BI",
@@ -3397,18 +3595,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "b29b4563a1d3",
+      "id": "bd7a0b761dfa",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-1",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-2",
       "summary": "Reorder dashboard variables : Authors can now reorder dashboard variables directly in the dashboard editor. See Use dashboard variables . Display names for field variable options : Authors can now set a display name for each option in a field variable, such as Total revenue instead of Sum of sales . You can also ask Genie Code to set, rename, or clear these display names, and it keeps the names you set when it edits the variable. See Set display names for field options . Import relationships from Unity Catalog with Genie Code (Beta) : Genie Code for dashboard authoring can now import the relat",
       "published": "2026-11-05T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "93675b9dcdcb",
+      "id": "7fe4d016df2c",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-2",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-3",
       "summary": "Answers from accessible sources : Users who can access only some of the volumes or MCP connections attached to a Genie Agent are no longer blocked from using it. The agent answers using only the sources that the user can access. See Manage data objects . Custom claims in the Monitor tab : For Genie Agents that an app queries with an OAuth custom identity claim , the Monitor tab can now show each message's claim, so you can tell which of the app's end users asked it. Turn on the Custom claim column from the column picker. See Monitor the agent . Faster benchmark runs : Benchmark questions now r",
       "published": "2026-11-05T00:00:00+00:00",
       "category": "AI/BI",
@@ -4594,18 +4792,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "bd7a0b761dfa",
+      "id": "b58b036b0b19",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-2",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-3",
       "summary": "Lakehouse Real-Time warehouse support (Beta) : AI/BI dashboards now work with Lakehouse Real-Time SQL warehouses. See Build AI/BI dashboards on Lakehouse Real-Time . Dashboard Insights (Beta) : Viewers can now have Genie analyze the charts on a published dashboard page and summarize notable findings, such as trends and outliers, as insight cards. See Dashboard Insights . Import Power BI .tmdl files : Authors can now upload Power BI .tmdl files to create metric views with the /importBI Genie Code skill. See Import one file at a time . Pivot table drill-down : Viewers can now drill down through ",
       "published": "2026-10-15T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "7fe4d016df2c",
+      "id": "73d9e1d5fce5",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-3",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-4",
       "summary": "Flash (Beta) : Agent mode now offers Flash, an option that prioritizes response speed over depth. Flash is most efficient on simpler, everyday tasks. See Flash . Agent mode model upgrade : Agent mode now uses upgraded models that better handle long context and respond faster. See Agent mode .",
       "published": "2026-10-15T00:00:00+00:00",
       "category": "AI/BI",
@@ -5044,9 +5242,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "b58b036b0b19",
+      "id": "60c4c90a3982",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-3",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-4",
       "summary": "Faceted counters : You can now facet a counter visualization to show one counter tile per dimension value. See Faceting . Legend cross-filtering : Selecting an item in a visualization's legend now applies cross-filtering. See Apply cross-filtering . Dashboard task page selection and tabular attachments : Dashboard tasks in jobs can now optionally include dashboard page selection and tabular attachments. See Configure a dashboard task . Date filter month picker fix : Fixed a bug where the month drop-down menu on date filters did not respect your dark or light mode preference.",
       "published": "2026-10-08T00:00:00+00:00",
       "category": "AI/BI",
@@ -5368,9 +5566,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "60c4c90a3982",
+      "id": "c6747190d2cc",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-4",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-5",
       "summary": "Materialize SQL datasets (Beta) : Dashboard materialization now covers SQL datasets in addition to local metric views, so you can materialize a dashboard's SQL datasets. See Dataset materialization in AI/BI dashboards . Select multiple tables when adding a data source : You can now select multiple tables at the same time in the Add data source picker when building a dashboard data model. Numeric window measures : Numeric window measures are now generally available in the low-code metric view UI. See Local metric views . Global filter display in embedded dashboards : Embedded dashboards can now",
       "published": "2026-10-01T00:00:00+00:00",
       "category": "AI/BI",
@@ -5701,18 +5899,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "c6747190d2cc",
+      "id": "f0142efe99de",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-5",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-6",
       "summary": "Data-exploration controls in dataset results and metric view preview : The dataset results table and the metric view preview grid now include column pinning and formatting, search, a column explorer, natural-language filtering, and a selection details panel. See View the results table . Include-style level of detail (LOD) expressions in the metric view editor : The metric view editor now supports include-style LOD expressions. See Finer level of detail . Ignore filters on a widget : You can now configure a dashboard widget to ignore selected dashboard filters, so those filters don't affect the",
       "published": "2026-09-24T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "73d9e1d5fce5",
+      "id": "7fb5678c6ad9",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-4",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-5",
       "summary": "Monitoring table column picker : You can now choose which columns appear in the agent monitoring table on the Monitor tab. See Monitor the agent . Page-level citations for volume files (Beta) : When a Genie Agent answers using content retrieved from an attached volume, its citations can now point to the specific page of the source file. See How a Genie Agent analyzes files .",
       "published": "2026-09-24T00:00:00+00:00",
       "category": "AI/BI",
@@ -6070,9 +6268,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "f0142efe99de",
+      "id": "1e4b3c091d4c",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-6",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-7",
       "summary": "Convert a SQL dataset to a local metric view : You can now convert a SQL dataset into a local metric view from the dataset's context menu, and Genie Code handles the conversion. See Local metric views and Use Genie Code for dashboard authoring . SQL dataset parameters in Genie Code : Genie Code for dashboard authoring now understands SQL dataset parameters when building and editing dashboards. See Use Genie Code for dashboard authoring . Reference aggregated field values in widget titles and descriptions : Type @ in a visualization widget's title or description to insert a field reference. The",
       "published": "2026-09-17T00:00:00+00:00",
       "category": "AI/BI",
@@ -6376,9 +6574,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "7fb5678c6ad9",
+      "id": "d7b5a4b42dfb",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-5",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-6",
       "summary": "Increased data source limit : Each Genie Agent supports up to 50 tables, views, or metric views as data sources, up from 30. See Technical requirements and limits . Increased conversation limit : Each Genie Agent can store up to 200,000 conversations, up from 10,000. See Technical requirements and limits .",
       "published": "2026-09-10T00:00:00+00:00",
       "category": "AI/BI",
@@ -6583,18 +6781,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "1e4b3c091d4c",
+      "id": "8bd4140059da",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-7",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-8",
       "summary": "Embedded dashboard filter APIs : In embedded dashboards, you can now set and retrieve filter values through APIs. See Control dashboard filters programmatically . Ranked table calculations in /importBI : Importing reports from Power BI and Tableau with the /importBI Genie Code command now includes ranked table calculations. Color mappings : In a dashboard's theme settings, you can assign a specific color to a value by name. Any visualization that colors by that value uses the assigned color across the dashboard, for both color by field and color by series. See Consistent colors across widgets ",
       "published": "2026-09-03T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "d7b5a4b42dfb",
+      "id": "1ebad120a85a",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-6",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-7",
       "summary": "SQL function descriptions : When a SQL function is attached as a tool, you can now view the function's description. See How does Genie use SQL functions? . Upgraded chat-mode models : Genie Agents chat mode now uses upgraded large language models.",
       "published": "2026-09-03T00:00:00+00:00",
       "category": "AI/BI",
@@ -6871,18 +7069,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "8bd4140059da",
+      "id": "3e0e5154c040",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-8",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-9",
       "summary": "Hide pages in published dashboards : Dashboard authors can now hide a page so that it doesn't appear when the dashboard is published, while keeping it in the dashboard for authors. See Hide a page in published dashboards . Path maps : You can now use the path map visualization to show routes and connections between locations on a map. See Map visualizations . Table column header alignment : You can now set left, center, or right alignment for table column headers, independent of the cell alignment. See Field-level settings .",
       "published": "2026-08-27T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "a69021be0ae2",
+      "id": "a5a30ac28de2",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-8",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-9",
       "summary": "Agent mode APIs : The Agent mode APIs for Genie Agents are now generally available. Run Agent mode programmatically to integrate it into your own applications, such as chatbots, scheduled reports, and internal tools. See the Agent mode API reference . Unity Catalog functions as agent tools : Agent authors can now attach both scalar and table-valued Unity Catalog functions as tools for a Genie Agent. See How does Genie use SQL functions? .",
       "published": "2026-08-27T00:00:00+00:00",
       "category": "AI/BI",
@@ -6952,9 +7150,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "1ebad120a85a",
+      "id": "a69021be0ae2",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-7",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-8",
       "summary": "Chat mode in Genie One : You can now submit prompts to a Genie Agent in Chat mode from Genie One. Cancel Agent mode responses through the API : You can now cancel in-progress Agent mode responses through the API. See the Cancel Genie agent response API . Download visualizations API : Retrieving visualization results through the Genie Conversation API is now generally available. See the Conversation API reference .",
       "published": "2026-08-26T00:00:00+00:00",
       "category": "AI/BI",
@@ -7222,9 +7420,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "3e0e5154c040",
+      "id": "7687c7cdbb6a",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-9",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-10",
       "summary": "Import from Power BI and Tableau : Importing reports and data models from Power BI and Tableau with Genie Code ( /importBI ) is now generally available. See Import BI files using Genie Code . Larger Excel downloads : You can now download up to 1 million rows from a dashboard widget to Excel ( .xlsx ), up from 100,000. See Download results . Multi-select and move widgets : Dashboard authors can now select multiple widgets and move them together on the canvas by holding Cmd or Ctrl while clicking. See Keyboard shortcuts . Full-width tables in text widgets : Markdown tables in text widgets now us",
       "published": "2026-08-20T00:00:00+00:00",
       "category": "AI/BI",
@@ -7420,9 +7618,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "7687c7cdbb6a",
+      "id": "f1c686058adb",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-10",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-11",
       "summary": "Remove duplicate subscribers : Dashboard authors can now remove duplicate subscribers from a dashboard schedule. See Manage scheduled dashboard updates and subscriptions . Duplicate schedule emails fix : Fixed a bug where dashboard schedules could send duplicate emails to the same subscriber. Import BI filters fix : Fixed a bug where some filters were not created when importing Power BI and Tableau reports with Genie Code ( /importBI ). See Import BI files using Genie Code . Reversed y-axis tooltip order fix : Fixed a bug where tooltips for line and area charts with a reversed y-axis listed th",
       "published": "2026-08-13T00:00:00+00:00",
       "category": "AI/BI",
@@ -7771,9 +7969,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "f1c686058adb",
+      "id": "87b9fbd5479e",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-11",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-12",
       "summary": "Rich text in widget titles and descriptions : Visualization widget titles and descriptions now support rich text formatting. Click a widget's title or description to open a formatting toolbar, where you can apply text styling, links, and tables, or enter Markdown text directly. See Format widget titles and descriptions . Hide pivot table column headers : Dashboard authors can now hide the column header in a pivot table. See Value-level settings . Schedule run history : Dashboard authors can now see the run history for a schedule, including the run ID, start and end times, and status for each o",
       "published": "2026-08-06T00:00:00+00:00",
       "category": "AI/BI",
@@ -8167,9 +8365,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "87b9fbd5479e",
+      "id": "9e8788191e5b",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-12",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-13",
       "summary": "Dashboard relationships from imported BI files : When you import a Power BI or Tableau file with Genie Code, migration tooling now creates dashboard relationships where it detects them in the source file. See Import BI files using Genie Code . Customize date picker quick-select options with Genie Code : You can now ask Genie Code for dashboard authoring to customize the quick-select options in a date range picker filter, such as keeping only day-based ranges. For an example prompt, see Optional: Customize the date picker quick-select options with Genie Code . Full undo and redo in Genie Code :",
       "published": "2026-07-30T00:00:00+00:00",
       "category": "AI/BI",
@@ -8338,18 +8536,18 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "9e8788191e5b",
+      "id": "4502261a9320",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-13",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-14",
       "summary": "Import BI files (Public Preview) : Importing Power BI and Tableau reports as AI/BI dashboards with Genie Code is in Public Preview. See Import BI files using Genie Code . Image widget : You can now add a dedicated image widget to a dashboard. See Image widgets . Multi-select filter improvements : Multi-select filter improvements: Multi-select filter stays open : Multi-select filter drop-downs now stay open between selections and keep your place in the list instead of closing. Select all matching values in a multi-select filter : In a multi-select filter, you can now type to narrow the list and",
       "published": "2026-07-23T00:00:00+00:00",
       "category": "AI/BI",
       "domain": "docs.databricks.com"
     },
     {
-      "id": "a5a30ac28de2",
+      "id": "1b23c268861c",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-9",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-10",
       "summary": "Higher character limit for uploaded PDFs : The maximum number of characters per uploaded PDF has been raised from 4,000 to 15,000. See PDF files . Agent mode APIs (Beta) : Agent mode APIs for Genie Agents are now available in Beta. See the Agent mode API reference . Analyze files in Unity Catalog volumes (Beta) : A Genie Agent can now analyze files stored in Unity Catalog volumes, such as PDFs, slide decks, and images. See Attach volumes to a Genie Agent .",
       "published": "2026-07-23T00:00:00+00:00",
       "category": "AI/BI",
@@ -8617,9 +8815,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "4502261a9320",
+      "id": "c74f42ea80eb",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-14",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-15",
       "summary": "Git folders : Git folders for dashboards are now generally available. See Version control dashboards with Git . Run a schedule on demand : You can now select Run now on a dashboard schedule to run it immediately. See Manage schedules . Improved Ask Genie starter questions : Ask Genie suggests better starter questions for dashboards and caches them to reduce latency. Genie Code error handling : When you author a dashboard with Genie Code, it now returns an error instead of retrying SQL queries that are not valid. This behavior reduces the cost of query errors. Bookmark icon visibility : When vi",
       "published": "2026-07-16T00:00:00+00:00",
       "category": "AI/BI",
@@ -8869,9 +9067,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "c74f42ea80eb",
+      "id": "b01ead5dc7f3",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-15",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-16",
       "summary": "Import BI files is in Public Preview : Importing Power BI and Tableau reports as AI/BI dashboards with Genie Code is in Public Preview. You can also start an import directly from the dashboard list page. See Import BI files using Genie Code . Dashboard Ask Genie is generally available : The Ask Genie button on published dashboards is now generally available. See Genie Agents with dashboards . Ask Genie handles partially supported datasets : When only some datasets in a dashboard use unsupported SQL expressions, Ask Genie now answers from the supported datasets instead of failing. See Incompati",
       "published": "2026-07-09T00:00:00+00:00",
       "category": "AI/BI",
@@ -8887,9 +9085,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "1b23c268861c",
+      "id": "4f4a3d393e18",
       "title": "Genie Agents enhancements",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-10",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-11",
       "summary": "Genie Agents (formerly Genie Spaces) renamed to Genie Agents : Genie Agents (formerly Genie Spaces) are now called Genie Agents. SQL expressions grouped with example SQL : In the authoring experience, SQL expressions are now grouped with example SQL queries so you can define and manage both in one place. See Define SQL expressions . Consistent Genie Agent experience in Genie One : In Genie One, a Genie Agent now opens as a chat if you have viewing rights only, or in the Analytics and AI workspace UI if you have authoring privileges. See Genie One .",
       "published": "2026-07-09T00:00:00+00:00",
       "category": "AI/BI",
@@ -9103,9 +9301,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "b01ead5dc7f3",
+      "id": "c3029fa9cffa",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-16",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-17",
       "summary": "Import reports from Power BI and Tableau : Authors can now import Power BI and Tableau reports as a new AI/BI dashboard directly from the dashboard list page. See Import BI files using Genie Code . Improved metric view reuse when importing : When importing Tableau and Power BI reports as AI/BI dashboards, Genie Code is now more likely to reference existing Unity Catalog metric views instead of creating new ones. See Import BI files using Genie Code . STRING_AGG function : You can now use STRING_AGG to concatenate non-null string values within a group, with an optional custom delimiter. See str",
       "published": "2026-07-02T00:00:00+00:00",
       "category": "AI/BI",
@@ -9328,9 +9526,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "c3029fa9cffa",
+      "id": "4b464f8ae93f",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-17",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-18",
       "summary": "Dynamic annotation lines : Annotation lines can now be driven by data or a calculation instead of a fixed value, letting you show running averages, variable thresholds, or anomaly markers that update with your data. See Annotations . Six new preset themes : Six new built-in color and style themes are now available for AI/BI dashboards, giving authors more ready-made options without creating a custom theme. See Choose a preset theme . Local metric view and dashboard relationship fix : Fixed a bug where local metric views and dashboard relationships sometimes failed when referencing assets from ",
       "published": "2026-06-25T00:00:00+00:00",
       "category": "AI/BI",
@@ -9787,9 +9985,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "4b464f8ae93f",
+      "id": "c33287af714d",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-18",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-19",
       "summary": "Gantt charts now available : Gantt charts display tasks as horizontal bars on a continuous axis to visualize project schedules, manufacturing workflows, and other time-ranged events. Each bar requires matching start and end field types (date, datetime, or numeric). See Gantt chart . Custom visualizations (Public Preview) : Build custom charts with the Vega-Lite library for customization beyond the built-in visualization types. See Custom visualizations in AI/BI dashboards . Per-category font customization : You can now customize fonts per category across all visualization types. See Customize ",
       "published": "2026-06-11T00:00:00+00:00",
       "category": "AI/BI",
@@ -10291,9 +10489,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "c33287af714d",
+      "id": "facbc7ba1169",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-19",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-20",
       "summary": "Banded rows in tables : Tables can now display banded rows. Custom geographies in maps : Custom geographies are now available in choropleth and point maps. See Custom geographic data . Genie Code for dashboard authoring : Genie Code for dashboard authoring is now generally available. See Use Genie Code for dashboard authoring . Median and percentile expressions in metric views : Low-code metric view building now supports two new expression types: median and percentile. See Create a metric view . AGGREGATE OVER enhancements : The AGGREGATE OVER operator now supports an optional INCLUSIVE or EXC",
       "published": "2026-05-28T00:00:00+00:00",
       "category": "AI/BI",
@@ -10444,9 +10642,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "facbc7ba1169",
+      "id": "a567cfeaa798",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-20",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-21",
       "summary": "Import BI workbooks (Beta) : Add a Tableau or Power BI file to Genie Code and it builds an AI/BI dashboard that replicates your visualizations. See Import BI files using Genie Code . Open-source fonts : Over 20 new open-source fonts are now available as defaults. See Customize colors and fonts . Parameter values in text widgets : Dashboard authors can now reference parameter values in text widgets. See Use parameters in text widgets . Genie Code non-table outputs : Genie Code can now render non-table outputs, including charts, text blocks, and other content. Answer now for Genie on published d",
       "published": "2026-05-21T00:00:00+00:00",
       "category": "AI/BI",
@@ -10705,9 +10903,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "a567cfeaa798",
+      "id": "b1f0422a055d",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-21",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-22",
       "summary": "Error bars on line charts : Line charts now support displaying error bars as bands. Custom SQL measure bug fix (Public Preview) : Fixed a bug where a measure defined using the custom SQL option would fail if a dataset-scoped measure didn't specify the full name path. For example, sum(orders.field) was previously required rather than sum(field) . Genie Code dashboard visualization authoring : Genie Code can now author the full set of dashboard visualization configuration options.",
       "published": "2026-05-14T00:00:00+00:00",
       "category": "AI/BI",
@@ -10858,9 +11056,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "b1f0422a055d",
+      "id": "9cad24a187df",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-22",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-23",
       "summary": "Improved error messages : Dashboard error messages can now be more easily viewed and copied. Reset draft API : An API is now available for dashboard authors to reset the draft to the last published version. Undo-redo on the data page : Dashboards in draft mode now support undo and redo on the data page. Y-axis fix : Fixed a bug where the Y-axis of faceted bar and area charts started at -0.5 instead of 0. Multi-select filter fix : Fixed a usability issue where multi-select filters always scrolled to the top of the list after a selection. Local metric view Hive Metastore fix (Public Preview) : F",
       "published": "2026-05-07T00:00:00+00:00",
       "category": "AI/BI",
@@ -11029,9 +11227,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "9cad24a187df",
+      "id": "43dbe5c460fd",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-23",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-24",
       "summary": "Publish with service principal credentials : Authors can now publish dashboards using the data credentials of a service principal. See Publish a dashboard . Service principal draft view fix : Fixed a bug where a dashboard published via a service principal loses the ability to view draft. Text widget menu fix : Removed Show visualization query from the kebab menu on text widgets. Service principal ownership : Workspace admins can now transfer dashboard ownership to a service principal in the UI. See Transfer ownership of a dashboard . Choropleth map admin levels : Choropleth maps now support US",
       "published": "2026-04-30T00:00:00+00:00",
       "category": "AI/BI",
@@ -11236,9 +11434,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "43dbe5c460fd",
+      "id": "a40c487c82e1",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-24",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-25",
       "summary": "Table cross-filtering and drill-through : Tables now support cross-filtering and drill-through. Counter prefix and suffix : Numbers in counters now support custom prefixes and suffixes. See Format template . Schema browser default dataset type (Public Preview) : Adding a table to a dashboard from the schema browser now creates a local metric view by default instead of a SQL dataset. Service principal dashboard fix : Fixed a bug where dashboards published as a service principal continued to run temporarily even after the service principal was disabled.",
       "published": "2026-04-23T00:00:00+00:00",
       "category": "AI/BI",
@@ -11398,9 +11596,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "a40c487c82e1",
+      "id": "492cfa5ebe63",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-25",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-26",
       "summary": "Warehouse overload message : Dashboards now show a message explaining when rendering is delayed due to the warehouse being overloaded. Tabular attachments in email subscriptions : Dashboard email subscriptions now include tabular attachments. Fullscreen scroll position : Exiting fullscreen mode on a published dashboard now returns you to your previous scroll position instead of jumping to the top of the page. Widget query batch fix : Fixed a bug where a widget query failing for one widget caused all other widgets in the same query batch to fail. Dashed and dotted line styles : You can now styl",
       "published": "2026-04-16T00:00:00+00:00",
       "category": "AI/BI",
@@ -11677,9 +11875,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "492cfa5ebe63",
+      "id": "d437fd75c26c",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-26",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-27",
       "summary": "Clear applied filters individually : Dashboard viewers can now individually clear applied filters from the active selection bar. Text box vertical alignment : Text box widgets now support vertical alignment (top, center, and bottom). Choropleth map boundaries : Choropleth maps now support additional boundary types, including ZIP code and NUTS regions. Waterfall chart total bar visibility : The waterfall chart editor now hides the total bar toggle when the x-axis configuration doesn't support it, reducing authoring confusion. Genie Code faceted charts : Genie Code can now create faceted charts ",
       "published": "2026-04-02T00:00:00+00:00",
       "category": "AI/BI",
@@ -11803,9 +12001,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "d437fd75c26c",
+      "id": "bd9f15fb0b06",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-27",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-28",
       "summary": "Legacy dashboard color palette setting removed : The workspace setting for the legacy dashboard color palette has been removed, as legacy dashboards are no longer supported. AI/BI workspace-level color palettes remain available and unchanged. Genie Agent (formerly Genie Space) descriptions on dashboards : Authors can now add descriptions to Genie Agents (formerly Genie Spaces) embedded in dashboards. See Edit your dashboard's Genie Agent (formerly Genie Space) description . Collapsible visualization editor : The visualization editor is now collapsible when editing draft dashboards. Field comme",
       "published": "2026-03-26T00:00:00+00:00",
       "category": "AI/BI",
@@ -11893,9 +12091,9 @@
       "domain": "docs.databricks.com"
     },
     {
-      "id": "bd9f15fb0b06",
+      "id": "d00efab467c1",
       "title": "Dashboard enhancements and bug fixes",
-      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-28",
+      "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-29",
       "summary": "Date filter keyboard input : Fixed an issue where entering a date value via keyboard for relative date ranges failed to accept the input. Dashboard theme color palette : Fixed a bug where the visualization color palette was hidden when editing dashboard themes at the workspace level. Pivot table column width : The minimum width of pivot table columns is now 30px, reduced from 50px. Drill-through for pivot tables : Drill-through filters are now available for pivot tables. See Use drill-through to filter data . Dashboard snapshot audit logs : Fixed a bug where audit logs for triggerDashboardSnap",
       "published": "2026-03-19T00:00:00+00:00",
       "category": "AI/BI",
