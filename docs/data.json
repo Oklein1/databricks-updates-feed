@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-21T12:35:03.189874+00:00",
+  "generated_at": "2026-12-22T12:24:19.260513+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1912,
+  "count": 1936,
   "items": [
+    {
+      "id": "6a71c739fab6",
+      "title": "Skip tables and columns in Data Classification scans (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/data-classification#skip-tables-and-columns-in-data-classification-scans-beta",
+      "summary": "Data Classification scans now skip tables and columns that have the system.data_classification_scan_strategy system tag set to skip . You can assign the tag to a table, column, schema, or catalog. Skipped tables and columns aren't scanned or classified, and their existing results are kept. This is a Beta feature. See Skip tables and columns in scans .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "6d2103987455",
+      "title": "View the stats of a single Lakewatch datasource run",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#view-the-stats-of-a-single-lakewatch-datasource-run",
+      "summary": "The Run history tab of a Lakewatch cloud storage or existing-table datasource now has a Stats column. It opens the Run Stats panel, which shows what one run read and wrote: its row and byte totals, a trend across the run's writes, and its parsed rows for each parser. See View a run's stats .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "63931bbc31e8",
+      "title": "Anthropic Claude Opus 5.6 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-opus-56-is-now-available-on-unity-gateway",
+      "summary": "Anthropic Claude Opus 5.6 is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b4b7599c9284",
+      "title": "Anthropic Claude Sonnet 5.6 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-sonnet-56-is-now-available-on-unity-gateway",
+      "summary": "Anthropic Claude Sonnet 5.6 is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "f060ba87cce3",
+      "title": "Lakehouse//RT uses Java regular expression semantics (Public Preview)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehousert-uses-java-regular-expression-semantics-public-preview",
+      "summary": "Lakehouse//RT now evaluates regular expressions with Java semantics instead of RE2, to match Databricks SQL and Databricks Runtime. Lookarounds and backreferences now work, and some patterns and results change. This change is rolling out gradually. See Regular expressions .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9e52ccc02d41",
+      "title": "Send Model Serving endpoint metrics to Datadog or New Relic",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-model-serving-endpoint-metrics-to-datadog-or-new-relic",
+      "summary": "Model Serving endpoints can now send their health metrics, such as request counts and latency, directly to Datadog or New Relic. You store the vendor's key in a Unity Catalog connection. See Export endpoint metrics to Datadog or New Relic .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "cefd166ad2ec",
+      "title": "Skip tables and columns in Data Classification scans (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#skip-tables-and-columns-in-data-classification-scans-beta",
+      "summary": "Data Classification scans now skip tables and columns that have the system.data_classification_scan_strategy system tag set to skip . You can assign the tag to a table, column, schema, or catalog. Skipped tables and columns aren't scanned or classified, and their existing results are kept. This is a Beta feature. See Skip tables and columns in scans .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "7278f58528a5",
+      "title": "View the stats of a single Lakewatch datasource run",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#view-the-stats-of-a-single-lakewatch-datasource-run",
+      "summary": "The Run history tab of a Lakewatch cloud storage or existing-table datasource now has a Stats column. It opens the Run Stats panel, which shows what one run read and wrote: its row and byte totals, a trend across the run's writes, and its parsed rows for each parser. See View a run's stats .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "1a89c6eef19e",
+      "title": "Anthropic Claude Opus 5.6 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#anthropic-claude-opus-56-is-now-available-on-unity-gateway",
+      "summary": "Anthropic Claude Opus 5.6 is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "a62027270abd",
+      "title": "Anthropic Claude Sonnet 5.6 is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#anthropic-claude-sonnet-56-is-now-available-on-unity-gateway",
+      "summary": "Anthropic Claude Sonnet 5.6 is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "1c3930f083ba",
       "title": "Compromised credential protection for PATs and OAuth secrets",
@@ -10,6 +100,24 @@
       "summary": "Databricks detects compromised personal access tokens and OAuth secrets, notifies you, and can revoke them or remove high-risk scopes. This protection is on by default. To learn how it works and how to respond to a notice, see Compromised credential protection .",
       "published": "2026-12-19T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9869a7635b19",
+      "title": "Google Gemini Helium is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#google-gemini-helium-is-now-available-on-unity-gateway",
+      "summary": "Google Gemini Helium is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-19T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "34fa96866ce0",
+      "title": "Google Gemini Helium is now available on Unity Gateway",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#google-gemini-helium-is-now-available-on-unity-gateway",
+      "summary": "Google Gemini Helium is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-19T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -58,10 +166,37 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "31978bccc1fb",
+      "title": "Lakebase now supports K-FSI (Public Preview)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-now-supports-k-fsi-public-preview",
+      "summary": "Lakebase is now available in ap-northeast-2 for workspaces that use the compliance security profile with the Korean Financial Security Institute (K-FSI) standard. A workspace admin can enable it from the Previews page. Disaster recovery isn't available under K-FSI. See Compliance .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Lakebase",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "27daa7be5779",
       "title": "Lakewatch auto-pauses scheduled detection rules that keep failing",
       "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
       "summary": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute. The rule shows Auto-paused , and Lakewatch opens a system error for it. After you fix the cause, resume the rule from its details page or the rule list, or save a change to how it runs. See Auto-paused rules .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b0b42840d79a",
+      "title": "Lakewatch detects datasources that stop receiving data",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-detects-datasources-that-stop-receiving-data",
+      "summary": "Lakewatch datasources now have a no-data check. Every hour, the check opens a Critical system error when a datasource receives no new data for longer than its threshold, and a Medium system error when the check can't run. The check is on by default for new API connector, cloud storage, and existing-table datasources, with a threshold of 24 hours that you can change from 1 to 720 hours. See Detect when a datasource stops receiving data .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9877106fe4d1",
+      "title": "Lakewatch keeps records it can't parse in an Event Recovery Queue",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-keeps-records-it-cant-parse-in-an-event-recovery-queue",
+      "summary": "Lakewatch datasources now have an Event Recovery Queue. Instead of dropping records that no parser matches, records the source reader can't parse, and envelopes that can't be unwrapped, Lakewatch keeps them in a recovery table for the datasource. Review them on the datasource's Event Recovery Queue tab, or query the recovery table with SQL. The queue is on by default for new cloud storage and existing-table datasources. See Event Recovery Queue .",
       "published": "2026-12-18T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -76,10 +211,37 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "37b146d91b97",
+      "title": "Deployment jobs are now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deployment-jobs-are-now-generally-available",
+      "summary": "Deployment jobs are now generally available. They run tasks like evaluation, approval, and deployment whenever a new model version is created in Unity Catalog. See MLflow 3 deployment jobs .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "102459e041be",
       "title": "Lakewatch auto-pauses scheduled detection rules that keep failing",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
       "summary": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute. The rule shows Auto-paused , and Lakewatch opens a system error for it. After you fix the cause, resume the rule from its details page or the rule list, or save a change to how it runs. See Auto-paused rules .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "81d225b5422e",
+      "title": "Lakewatch detects datasources that stop receiving data",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-detects-datasources-that-stop-receiving-data",
+      "summary": "Lakewatch datasources now have a no-data check. Every hour, the check opens a Critical system error when a datasource receives no new data for longer than its threshold, and a Medium system error when the check can't run. The check is on by default for new API connector, cloud storage, and existing-table datasources, with a threshold of 24 hours that you can change from 1 to 720 hours. See Detect when a datasource stops receiving data .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "bacd91282e76",
+      "title": "Lakewatch keeps records it can't parse in an Event Recovery Queue",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-keeps-records-it-cant-parse-in-an-event-recovery-queue",
+      "summary": "Lakewatch datasources now have an Event Recovery Queue. Instead of dropping records that no parser matches, records the source reader can't parse, and envelopes that can't be unwrapped, Lakewatch keeps them in a recovery table for the datasource. Review them on the datasource's Event Recovery Queue tab, or query the recovery table with SQL. The queue is on by default for new cloud storage and existing-table datasources. See Event Recovery Queue .",
       "published": "2026-12-18T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -112,6 +274,24 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "27f6b3ae9429",
+      "title": "Partner-powered AI features can no longer be disabled through the Settings API",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#partner-powered-ai-features-can-no-longer-be-disabled-through-the-settings-api",
+      "summary": "The Settings API is starting to reject requests to disable the partner-powered AI features setting. This change is rolling out gradually. After it reaches your account, requests that set the value to false at the account or workspace level return HTTP 400 with INVALID_PARAMETER_VALUE . Requests that reset a workspace's setting so that it inherits the account value return HTTP 403 with PERMISSION_DENIED . You can still read the setting and enable it, and existing setting values don't change. To disable the setting, contact your Databricks account team. If your automation, such as Terraform or a",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "bdcb31552a75",
+      "title": "Register and unregister Iceberg tables in Unity Catalog (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#register-and-unregister-iceberg-tables-in-unity-catalog-beta",
+      "summary": "You can now register an existing Apache Iceberg table as a Unity Catalog managed Iceberg table without copying data, and unregister a managed Iceberg table so another catalog can take it over. Workspace admins can turn on the Register Iceberg Tables as Unity Catalog Managed Iceberg Tables and Unregister Managed Iceberg Tables from Unity Catalog previews from the Previews page . This feature is in Beta . See Register and unregister Iceberg tables in Unity Catalog .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "fa4287ca4ce6",
       "title": "Suspend and resume Unity Gateway services",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#suspend-and-resume-unity-gateway-services",
@@ -127,6 +307,15 @@
       "summary": "New Databricks apps now use zero-downtime deployments, so your app keeps serving traffic until a new deployment starts successfully. New apps don't include pre-installed Python libraries, so declare all dependencies. You can also turn on zero-downtime deployments for existing apps. See Zero-downtime deployments for Databricks apps .",
       "published": "2026-12-18T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "12891fd5ec62",
+      "title": "Partner-powered AI features can't be disabled through the Settings API",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#partner-powered-ai-features-cant-be-disabled-through-the-settings-api",
+      "summary": "Databricks is rolling out a change to the Settings API for the partner-powered AI features setting. After the change reaches your account, the API rejects requests that set the value to false at the account or workspace level, and requests that reset a workspace's setting so that it inherits the account value. You can still read the setting and enable it. Existing setting values don't change. To disable the setting, contact your Databricks account team. If your automation, such as Terraform or a script, sets this value to false , remove the setting from that automation. See Partner-powered AI ",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -598,10 +787,28 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "0f1b7bf7c4f3",
+      "title": "Choose a Lakewatch run-as identity with search and eligibility reasons",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#choose-a-lakewatch-run-as-identity-with-search-and-eligibility-reasons",
+      "summary": "The Choose run as dialog for Lakewatch datasources and detection rules now lists your own identity and the service principals you can use, and you can search for other users, groups, and service principals in your account. When you can't use an identity, the dialog shows why, for example, that a service principal isn't added to the workspace or that you're missing the USE permission. See Set the run-as identity .",
+      "published": "2026-12-14T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "85b0823f13e4",
       "title": "Account-level context-based ingress policies are now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-context-based-ingress-policies-are-now-generally-available",
       "summary": "Account-level context-based ingress policies are now generally available. Control public and private access to the account console and account APIs. See Manage account context-based ingress policies .",
+      "published": "2026-12-14T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "57d875f9874c",
+      "title": "Choose a Lakewatch run-as identity with search and eligibility reasons",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-a-lakewatch-run-as-identity-with-search-and-eligibility-reasons",
+      "summary": "The Choose run as dialog for Lakewatch datasources and detection rules now lists your own identity and the service principals you can use, and you can search for other users, groups, and service principals in your account. When you can't use an identity, the dialog shows why, for example, that a service principal isn't added to the workspace or that you're missing the USE permission. See Set the run-as identity .",
       "published": "2026-12-14T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -706,6 +913,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "1a02a898ace3",
+      "title": "Meta Llama 3.3 70B Instruct is scheduled for retirement in Europe and Asia Pacific regions",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#meta-llama-33-70b-instruct-is-scheduled-for-retirement-in-europe-and-asia-pacific-regions",
+      "summary": "Meta Llama 3.3 70B Instruct is scheduled for retirement in Europe and Asia Pacific on January 31, 2027, and remains available in other regions. In Asia Pacific, batch inference for this model is also retired on the same date. Migrate to OpenAI GPT OSS 120B or GPT OSS 20B. See Legacy, deprecated, and retired models for guidance.",
+      "published": "2026-12-12T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "bdd6bea57f57",
       "title": "Simba JDBC Driver (Legacy) 2.9.0 is available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#simba-jdbc-driver-legacy-290-is-available",
@@ -791,6 +1007,15 @@
       "title": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-tasks-in-lakeflow-jobs-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
       "summary": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled. See Genie Code task for jobs .",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "83955ad9c6c8",
+      "title": "Genie Migrate Notebooks target and migration groups are now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-migrate-notebooks-target-and-migration-groups-are-now-generally-available",
+      "summary": "Notebooks and migration groups are now generally available in Genie Migrate. Groups no longer need the Migration Projects Experimental Features preview. See Supported source dialects and target frameworks and Plan the migration in groups .",
       "published": "2026-12-11T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -1078,7 +1303,7 @@
       "id": "004ffc5d0e2f",
       "title": "Delivered Spark event logs will soon record fewer job and stage properties",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#delivered-spark-event-logs-will-soon-record-fewer-job-and-stage-properties",
-      "summary": "Starting on or after March 15, 2027, Spark event logs that compute log delivery delivers from classic compute on Databricks Runtime 14.3 LTS and above will contain less configuration data. This change also applies to Lakeflow pipelines that run on classic compute with compute log delivery. After this change, the Properties field of SparkListenerJobStart and SparkListenerStageSubmitted events keeps only a fixed set of job, SQL execution, scheduling, and streaming metadata. It no longer records other properties, such as SQL configuration properties and custom local properties that your code sets",
+      "summary": "Starting on or after January 4, 2027, Spark event logs that compute log delivery delivers from classic compute on Databricks Runtime 14.3 LTS and above will contain less configuration data. This change also applies to Lakeflow pipelines that run on classic compute with compute log delivery. After this change, the Properties field of SparkListenerJobStart and SparkListenerStageSubmitted events keeps only a fixed set of job, SQL execution, scheduling, and streaming metadata. It no longer records other properties, such as SQL configuration properties and custom local properties that your code set",
       "published": "2026-12-09T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -6731,15 +6956,6 @@
       "title": "Incremental ingestion for Salesforce formula fields in Lakeflow Connect will soon be generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#incremental-ingestion-for-salesforce-formula-fields-in-lakeflow-connect-will-soon-be-generally-available",
       "summary": "Incremental ingestion for Salesforce formula fields in Lakeflow Connect will soon be generally available. Today, Lakeflow Connect ingests formula fields by taking a full snapshot on each pipeline run by default. When incremental formula field ingestion is generally available, full snapshots will no longer be the default. Incremental ingestion typically improves performance and reduces cost. See Ingest Salesforce formula fields incrementally .",
-      "published": "2026-09-08T00:00:00+00:00",
-      "category": "General",
-      "domain": "docs.databricks.com"
-    },
-    {
-      "id": "9a50601f824c",
-      "title": "The partner-powered AI features setting will be removed",
-      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#the-partner-powered-ai-features-setting-will-be-removed",
-      "summary": "At a later date, Databricks will remove the account- and workspace-level toggle for partner-powered AI features. Each workspace will keep its current setting value: if the setting is enabled, it stays enabled, and if it's disabled, it stays disabled. Removing the toggle doesn't change any setting values. After the toggle is removed, to change this setting, contact your Databricks account team. See Partner-powered AI features .",
       "published": "2026-09-08T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -14839,7 +15055,7 @@
       "id": "04eb124de2c3",
       "title": "Convert to Unity Catalog managed table from external table",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2025/october#convert-to-unity-catalog-managed-table-from-external-table",
-      "summary": "The ALTER TABLE ... SET MANAGED command is now generally available. This command seamlessly converts Unity Catalog external tables to managed tables. It allows you to take full advantage of Unity Catalog managed table features, such as enhanced governance, reliability, and performance. See Convert external or foreign Delta Lake tables to Unity Catalog managed tables .",
+      "summary": "The ALTER TABLE ... SET MANAGED command is now generally available. This command seamlessly converts Unity Catalog external tables to managed tables. It allows you to take full advantage of Unity Catalog managed table features, such as enhanced governance, reliability, and performance. See Convert external or foreign tables to Unity Catalog managed tables .",
       "published": "2025-10-02T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -16486,7 +16702,7 @@
       "id": "ee6e31062fff",
       "title": "Convert to Unity Catalog managed table from external table is in Public Preview",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2025/june#convert-to-unity-catalog-managed-table-from-external-table-is-in-public-preview",
-      "summary": "ALTER TABLE ... SET MANAGED is now available in Public Preview for participating customers. This command enables seamless conversion of Unity Catalog external tables to managed tables. It allows you to take full advantage of Unity Catalog managed table features, such as enhanced governance, reliability, and performance. See Convert external or foreign Delta Lake tables to Unity Catalog managed tables .",
+      "summary": "ALTER TABLE ... SET MANAGED is now available in Public Preview for participating customers. This command enables seamless conversion of Unity Catalog external tables to managed tables. It allows you to take full advantage of Unity Catalog managed table features, such as enhanced governance, reliability, and performance. See Convert external or foreign tables to Unity Catalog managed tables .",
       "published": "2025-06-11T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
