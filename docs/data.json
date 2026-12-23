@@ -1,8 +1,89 @@
 {
-  "generated_at": "2026-12-22T12:24:19.260513+00:00",
+  "generated_at": "2026-12-23T11:59:13.699229+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1936,
+  "count": 1950,
   "items": [
+    {
+      "id": "3be61ed0b8ac",
+      "title": "Zerobus Ingest persistent streams are in Beta",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-persistent-streams-are-in-beta",
+      "summary": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in Beta . They support exactly-once semantics and let your client resume ingestion after a failure. See Persistent streams .",
+      "published": "2026-12-23T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "32cb5dff4cbf",
+      "title": "Send Lakewatch alerts to Microsoft Teams and PagerDuty",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-to-microsoft-teams-and-pagerduty",
+      "summary": "Lakewatch can now send alerts and system errors to Microsoft Teams and PagerDuty through a workspace notification destination. In Lakewatch Settings > Alerts , set Alert destination to Databricks notification destination , and then choose a Microsoft Teams or PagerDuty notification destination. Lakewatch posts at most one Teams card for each new alert, and opens one PagerDuty incident for each new alert. See Microsoft Teams and PagerDuty .",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "428abf192639",
+      "title": "AI Functions Asynchronous API is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-asynchronous-api-is-now-generally-available",
+      "summary": "The AI Functions Asynchronous API is now generally available and supports ai_decide . Use it to run batch workloads from external applications and orchestrators. For batch pipelines on Databricks, Databricks recommends AI Function tasks (Beta) in Lakeflow Jobs for ai_parse_document , ai_extract , and ai_classify . Tasks read from and write to Delta tables and handle batching for you.",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "4400f5141b2e",
+      "title": "DeepSeek V4.1 Flash 1017 Fast will be retired on January 22, 2027",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-will-be-retired-on-january-22-2027",
+      "summary": "DeepSeek V4.1 Flash 1017 Fast will be retired on January 22, 2027. DeepSeek V4.1 Flash 1214 Fast is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "daac45b0ec71",
+      "title": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-will-be-retired-on-february-19-2027",
+      "summary": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027. DeepSeek V4.1 Flash (1214) is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "dc6d5833ea82",
+      "title": "Oracle integrated change data capture (CDC) connector is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#oracle-integrated-change-data-capture-cdc-connector-is-now-generally-available",
+      "summary": "The Oracle integrated CDC connector in Lakeflow Connect is now generally available. It reads changes from Oracle with LogMiner and applies them to Unity Catalog tables in one pipeline. See Oracle integrated CDC connector .",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "089031f98047",
+      "title": "Restrict workspace admins across every workspace in an account",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#restrict-workspace-admins-across-every-workspace-in-an-account",
+      "summary": "Account admins can now set the RestrictWorkspaceAdmins setting at the account level to apply it to every workspace in the account, including new workspaces. See Apply the setting to the whole account . The setting can also prevent workspace admins from creating domains, in Public Preview. See Prevent workspace admins from creating domains .",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "d374f96cc4dd",
+      "title": "Send Lakewatch alerts to Microsoft Teams and PagerDuty",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-lakewatch-alerts-to-microsoft-teams-and-pagerduty",
+      "summary": "Lakewatch can now send alerts and system errors to Microsoft Teams and PagerDuty through a workspace notification destination. In Lakewatch Settings > Alerts , set Alert destination to Databricks notification destination , and then choose a Microsoft Teams or PagerDuty notification destination. Lakewatch posts at most one Teams card for each new alert, and opens one PagerDuty incident for each new alert. See Microsoft Teams and PagerDuty .",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "1a487cff0ad7",
+      "title": "Upcoming change: The AI Functions Asynchronous API will no longer accept text and path row keys",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-the-ai-functions-asynchronous-api-will-no-longer-accept-text-and-path-row-keys",
+      "summary": "Starting January 31, 2027, the AI Functions Asynchronous API will no longer accept the text row key for ai_classify and ai_extract or the path row key for ai_parse_document . To prepare, rename the text or path key in the body of each line of your JSONL input files to content , which matches the SQL argument name. For example, change {\"text\": \"...\"} to {\"content\": \"...\"} . Batches of ai_parse_document that read a volume directory instead of an input file don't use row keys and need no changes. See document parsing , information extraction , and classification .",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "6a71c739fab6",
       "title": "Skip tables and columns in Data Classification scans (Beta)",
@@ -62,6 +143,15 @@
       "title": "Skip tables and columns in Data Classification scans (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#skip-tables-and-columns-in-data-classification-scans-beta",
       "summary": "Data Classification scans now skip tables and columns that have the system.data_classification_scan_strategy system tag set to skip . You can assign the tag to a table, column, schema, or catalog. Skipped tables and columns aren't scanned or classified, and their existing results are kept. This is a Beta feature. See Skip tables and columns in scans .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "9f2215fc6235",
+      "title": "TikTok Ads connector (GA)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#tiktok-ads-connector-ga",
+      "summary": "The managed TikTok Ads connector in Lakeflow Connect is now generally available. The connector allows you to ingest data from TikTok Ads into Databricks. See TikTok Ads connector .",
       "published": "2026-12-21T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -163,15 +253,6 @@
       "summary": "Genie One artifacts can now show live data. An artifact's local metric views run each time someone opens it, with that viewer's access. Genie picks live or snapshot data based on your prompt. See Live data .",
       "published": "2026-12-18T00:00:00+00:00",
       "category": "AI/BI",
-      "domain": "docs.databricks.com"
-    },
-    {
-      "id": "31978bccc1fb",
-      "title": "Lakebase now supports K-FSI (Public Preview)",
-      "link": "https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-now-supports-k-fsi-public-preview",
-      "summary": "Lakebase is now available in ap-northeast-2 for workspaces that use the compliance security profile with the Korean Financial Security Institute (K-FSI) standard. A workspace admin can enable it from the Previews page. Disaster recovery isn't available under K-FSI. See Compliance .",
-      "published": "2026-12-18T00:00:00+00:00",
-      "category": "Lakebase",
       "domain": "docs.databricks.com"
     },
     {
@@ -352,6 +433,15 @@
       "summary": "You can now ingest SentinelOne management console activities into Lakewatch with an API connector. See SentinelOne activity logs .",
       "published": "2026-12-17T00:00:00+00:00",
       "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "b62fba6adc15",
+      "title": "ai_parse_document returns word-level bounding boxes",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai_parse_document-returns-word-level-bounding-boxes",
+      "summary": "ai_parse_document can now return the text and bounding box of each word, alongside element bounding boxes. Use word boxes to highlight or cite source text. Set the enableWordBoxes option to 'true' . See ai_parse_document function .",
+      "published": "2026-12-17T00:00:00+00:00",
+      "category": "Platform",
       "domain": "docs.databricks.com"
     },
     {
@@ -643,6 +733,24 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "8005577a5a05",
+      "title": "Databricks SQL version 2026.49 is rolling out in Current",
+      "link": "https://docs.databricks.com/aws/en/sql/release-notes/2026#databricks-sql-version-202649-is-rolling-out-in-current",
+      "summary": "Databricks SQL version 2026.49 is rolling out to the Current channel. See features in 2026.49 .",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "SQL",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "74a881eaa7b6",
+      "title": "Databricks SQL version 2026.51 is now available in Preview",
+      "link": "https://docs.databricks.com/aws/en/sql/release-notes/2026#databricks-sql-version-202651-is-now-available-in-preview",
+      "summary": "Databricks SQL version 2026.51 is now available in the Preview channel.",
+      "published": "2026-12-16T00:00:00+00:00",
+      "category": "SQL",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "ada433807199",
       "title": "Parse plain-text logs with regular expressions in Lakewatch",
       "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#parse-plain-text-logs-with-regular-expressions-in-lakewatch",
@@ -665,6 +773,15 @@
       "title": "AI Functions usage tracking",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-usage-tracking",
       "summary": "The system.ai_gateway.usage system table now records AI Functions usage, including who ran each function and request latency and failures. For ai_parse_document , it also records succeeded and failed page counts. See Track model usage .",
+      "published": "2026-12-15T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "f8492dae9a1a",
+      "title": "BIN BY clause aligns time ranges to fixed-width time bins",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#bin-by-clause-aligns-time-ranges-to-fixed-width-time-bins",
+      "summary": "In Databricks SQL and Databricks Runtime 19 and above, the BIN BY clause splits rows that have a time range into fixed-width time bins and distributes numeric values across the bins. Use it to put measurements with different time ranges on a common grid. See BIN BY clause .",
       "published": "2026-12-15T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -898,7 +1015,7 @@
       "id": "5fa4828b0689",
       "title": "Upcoming charges for Unity Gateway trace writes",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-charges-for-unity-gateway-trace-writes",
-      "summary": "Databricks begins charging for Unity Gateway trace writes on or after January 5, 2027. Trace writes are billed as Unity Gateway usage with the feature type UNIFIED_TRACING , at the same SKUs as inference tables. Billed trace writes include calls to model services, MCP calls, spans ingested over OTLP, and feedback traces. Trace writes before that date aren't charged, and no charges apply retroactively. For details, see Unity Gateway trace billing . For rates, see Unity Gateway pricing .",
+      "summary": "Databricks begins charging for Unity Gateway trace writes stored in Databricks-managed system telemetry on or after January 5, 2027. Trace writes to a trace table in your own catalog and schema aren't billed. Billed trace writes are charged as Unity Gateway usage with the feature type UNIFIED_TRACING , at the same SKUs as inference tables. Billed trace writes include calls to model services, MCP calls, spans ingested over OTLP, and feedback traces. Trace writes before that date aren't charged, and no charges apply retroactively. For details, see Unity Gateway trace billing . For rates, see Uni",
       "published": "2026-12-14T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -4159,6 +4276,15 @@
       "summary": "A Genie Agent can now analyze unstructured files stored in Unity Catalog volumes, such as PDFs, Word documents, slide decks, and images. An agent author attaches volumes to the agent, and users ask questions about the files alongside the agent's structured data in the same conversation. Answers include citations that can point to the specific page of the source file. This feature is in Public Preview. A workspace admin turns on the Analyze Files in Volumes with Genie Agents preview from the Previews page. See Analyze files in volumes with a Genie Agent .",
       "published": "2026-11-02T00:00:00+00:00",
       "category": "AI/BI",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "31978bccc1fb",
+      "title": "Lakebase now supports K-FSI (Public Preview)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-now-supports-k-fsi-public-preview",
+      "summary": "Lakebase is now available in ap-northeast-2 for workspaces that use the compliance security profile with the Korean Financial Security Institute (K-FSI) standard. A workspace admin can enable it from the Previews page. Disaster recovery isn't available under K-FSI. See Compliance .",
+      "published": "2026-11-02T00:00:00+00:00",
+      "category": "Lakebase",
       "domain": "docs.databricks.com"
     },
     {
