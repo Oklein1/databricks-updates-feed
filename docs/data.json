@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T11:59:13.699229+00:00",
+  "generated_at": "2026-12-24T12:07:02.522396+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1950,
+  "count": 1958,
   "items": [
     {
       "id": "3be61ed0b8ac",
@@ -10,6 +10,15 @@
       "summary": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in Beta . They support exactly-once semantics and let your client resume ingestion after a failure. See Persistent streams .",
       "published": "2026-12-23T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "43c9094b06aa",
+      "title": "Upcoming change: MFA required for sign-in with email or external providers",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-mfa-required-for-sign-in-with-email-or-external-providers",
+      "summary": "Starting January 15, 2027, Databricks will require multifactor authentication (MFA) for new accounts that use Sign-in with email or external providers . Starting April 15, 2027, the same requirement will apply to existing accounts. This change adds a second factor to sign-ins that use a one-time passcode or an external account. The requirement applies whether users sign in with One-time passcode , Google Sign-in , Microsoft Entra ID , or a combination. For these accounts, the account MFA setting will be locked at Required , and users must register a passkey, security key, or authenticator app ",
+      "published": "2026-12-23T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
@@ -76,6 +85,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "64aff8df8f7a",
+      "title": "Notification recipient controls apply to every account starting February 1, 2027",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#notification-recipient-controls-apply-to-every-account-starting-february-1-2027",
+      "summary": "Notification recipient controls let account admins approve email domains and allow or block individual recipients of Databricks email notifications. The controls are in Beta and apply only to accounts that turn on the Notification Recipient Admin Controls preview. Starting January 4, 2027, the Allowed email domains and Email recipients sections appear on the Notifications tab of the account console even if the preview is off, so you can review your lists before the controls apply to your account. Databricks still applies the controls only to accounts that turned on the preview. On February 1, ",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "1a487cff0ad7",
       "title": "Upcoming change: The AI Functions Asynchronous API will no longer accept text and path row keys",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-the-ai-functions-asynchronous-api-will-no-longer-accept-text-and-path-row-keys",
@@ -94,12 +112,30 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "78f4fc6fd363",
+      "title": "Unwrap Cribl text logs in Lakewatch",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#unwrap-cribl-text-logs-in-lakewatch",
+      "summary": "Lakewatch Cribl unwrapping now supports the Text input format, for Cribl records whose _raw value is a single line of text. Extract fields from each line with a text-extraction parser. You set the Text input format when you create a JSON or JSONL cloud storage datasource. See Unwrap Cribl records .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "6d2103987455",
       "title": "View the stats of a single Lakewatch datasource run",
       "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#view-the-stats-of-a-single-lakewatch-datasource-run",
       "summary": "The Run history tab of a Lakewatch cloud storage or existing-table datasource now has a Stats column. It opens the Run Stats panel, which shows what one run read and wrote: its row and byte totals, a trend across the run's writes, and its parsed rows for each parser. See View a run's stats .",
       "published": "2026-12-21T00:00:00+00:00",
       "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "e2ad384d8198",
+      "title": "Adobe Analytics connector is available in Beta",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#adobe-analytics-connector-is-available-in-beta",
+      "summary": "The managed Adobe Analytics connector is now available in Beta in Lakeflow Connect. Workspace admins can enable Lakeflow Connect for Adobe Analytics on the Previews page . Use the connector to ingest custom reports from Adobe Analytics into Databricks. Define each report's report suites, metrics, calculated metrics, dimensions, and segments, and the connector fetches the data from the Adobe Analytics Reporting API 2.0 at an aggregation window you choose, such as hourly or daily.",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
       "domain": "docs.databricks.com"
     },
     {
@@ -116,6 +152,24 @@
       "title": "Anthropic Claude Sonnet 5.6 is now available on Unity Gateway",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-sonnet-56-is-now-available-on-unity-gateway",
       "summary": "Anthropic Claude Sonnet 5.6 is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "ddc7bd8eac84",
+      "title": "Control who receives email notifications from your account (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#control-who-receives-email-notifications-from-your-account-beta",
+      "summary": "Account admins can now control which email addresses outside the account receive Databricks email notifications, such as job, pipeline, and alert notifications. Approve email domains, and allow or block individual recipients, on the Notifications tab of the account console settings. Existing recipients keep receiving notifications. Account admins can turn on the Notification Recipient Admin Controls preview from the account console Previews page . This feature is in Beta . See Control who receives email notifications .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "3c5ea9456efe",
+      "title": "Google Ads connector (GA)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#google-ads-connector-ga",
+      "summary": "The managed Google Ads connector in Lakeflow Connect is now generally available. See Google Ads connector .",
       "published": "2026-12-21T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -157,6 +211,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "bf9e6793a945",
+      "title": "Unwrap Cribl text logs in Lakewatch",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#unwrap-cribl-text-logs-in-lakewatch",
+      "summary": "Lakewatch Cribl unwrapping now supports the Text input format, for Cribl records whose _raw value is a single line of text. Extract fields from each line with a text-extraction parser. You set the Text input format when you create a JSON or JSONL cloud storage datasource. See Unwrap Cribl records .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "7278f58528a5",
       "title": "View the stats of a single Lakewatch datasource run",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#view-the-stats-of-a-single-lakewatch-datasource-run",
@@ -187,7 +250,7 @@
       "id": "1c3930f083ba",
       "title": "Compromised credential protection for PATs and OAuth secrets",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#compromised-credential-protection-for-pats-and-oauth-secrets",
-      "summary": "Databricks detects compromised personal access tokens and OAuth secrets, notifies you, and can revoke them or remove high-risk scopes. This protection is on by default. To learn how it works and how to respond to a notice, see Compromised credential protection .",
+      "summary": "Databricks detects publicly leaked and compromised personal access tokens and OAuth secrets and notifies you. It revokes leaked credentials and removes high-risk scopes from compromised ones. This protection is on by default. To learn how it works and how to respond to a notice, see Compromised credential protection .",
       "published": "2026-12-19T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -377,6 +440,15 @@
       "title": "Suspend and resume Unity Gateway services",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#suspend-and-resume-unity-gateway-services",
       "summary": "You can now suspend an MCP, model, or model provider service to block new requests during an incident, without changing its permissions or configuration, and resume it. Requires metastore admin, ownership, or MANAGE on the service. See Suspend and resume a service .",
+      "published": "2026-12-18T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "bfc28ed2c4cf",
+      "title": "System managed jobs and pipelines in the Jobs & Pipelines list are generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#system-managed-jobs-and-pipelines-in-the-jobs--pipelines-list-are-generally-available",
+      "summary": "The System Managed tab in Jobs & Pipelines is generally available. Standalone materialized view and streaming table pipelines now appear there instead of on the Pipelines tab. These workloads are read-only and use the owning asset's permissions. In some workspaces, a workspace admin must turn on the System Managed workloads in the Jobs & Pipelines list preview from the Previews page. See View system managed jobs and pipelines in the Jobs & Pipelines list . Lakeflow pipelines that you author, along with ingestion and Database Table Sync pipelines, stay on the Pipelines tab. Notifications and pe",
       "published": "2026-12-18T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
