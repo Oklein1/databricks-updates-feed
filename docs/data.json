@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:07:02.522396+00:00",
+  "generated_at": "2026-12-25T11:56:00.483681+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
   "count": 1958,
   "items": [
@@ -250,7 +250,7 @@
       "id": "1c3930f083ba",
       "title": "Compromised credential protection for PATs and OAuth secrets",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#compromised-credential-protection-for-pats-and-oauth-secrets",
-      "summary": "Databricks detects publicly leaked and compromised personal access tokens and OAuth secrets and notifies you. It revokes leaked credentials and removes high-risk scopes from compromised ones. This protection is on by default. To learn how it works and how to respond to a notice, see Compromised credential protection .",
+      "summary": "Databricks detects publicly leaked personal access tokens and OAuth secrets. It revokes leaked credentials and notifies you. This protection is on by default. Databricks also monitors for suspicious use of credentials. If it detects suspicious activity on a credential that isn't known to be leaked, it removes high-risk API scopes from the credential and notifies you. To learn how it works and how to respond to a notice, see Compromised credential protection .",
       "published": "2026-12-19T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
