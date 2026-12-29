@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-28T13:54:28.547449+00:00",
+  "generated_at": "2026-12-29T13:18:06.575146+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1958,
+  "count": 1964,
   "items": [
+    {
+      "id": "180009428175",
+      "title": "Cross-workspace access is now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#cross-workspace-access-is-now-generally-available",
+      "summary": "Cross-workspace access for serverless workloads is now generally available. Account admins configure allow and deny rules between workspaces on the Cross-workspace tab of a network policy. Accounts that use the Beta cross-workspace settings keep them until an upcoming upgrade . See Cross-workspace access .",
+      "published": "2026-12-28T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "3be61ed0b8ac",
       "title": "Zerobus Ingest persistent streams are in Beta",
@@ -17,6 +26,15 @@
       "title": "Upcoming change: MFA required for sign-in with email or external providers",
       "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-mfa-required-for-sign-in-with-email-or-external-providers",
       "summary": "Starting January 15, 2027, Databricks will require multifactor authentication (MFA) for new accounts that use Sign-in with email or external providers . Starting April 15, 2027, the same requirement will apply to existing accounts. This change adds a second factor to sign-ins that use a one-time passcode or an external account. The requirement applies whether users sign in with One-time passcode , Google Sign-in , Microsoft Entra ID , or a combination. For these accounts, the account MFA setting will be locked at Required , and users must register a passkey, security key, or authenticator app ",
+      "published": "2026-12-23T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "66dd7721ddd2",
+      "title": "Upcoming upgrade from Beta cross-workspace settings",
+      "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-upgrade-from-beta-cross-workspace-settings",
+      "summary": "In an upcoming release, accounts that use the Beta cross-workspace settings move to the generally available version, which you configure on the Cross-workspace tab of a network policy. Existing Beta cross-workspace rules carry over automatically. See Cross-workspace access .",
       "published": "2026-12-23T00:00:00+00:00",
       "category": "General",
       "domain": "docs.databricks.com"
@@ -211,6 +229,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "c40ce16be804",
+      "title": "TypeSafe AI Jev 1.14.0 is now a legacy model",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#typesafe-ai-jev-1140-is-now-a-legacy-model",
+      "summary": "TypeSafe AI Jev 1.14.0 is now a legacy model. It is no longer recommended for new workloads and is available only to workspaces that already use it. Databricks recommends migrating to TypeSafe AI Jev 1.16.0 .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "bf9e6793a945",
       "title": "Unwrap Cribl text logs in Lakewatch",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#unwrap-cribl-text-logs-in-lakewatch",
@@ -247,6 +274,24 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "d0c51362d9c3",
+      "title": "TypeSafe AI Jev 1.14.0 is now a legacy model",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#typesafe-ai-jev-1140-is-now-a-legacy-model",
+      "summary": "TypeSafe AI Jev 1.14.0 is now a legacy model. It is no longer recommended for new workloads and is available only to workspaces that already use it. Databricks recommends migrating to TypeSafe AI Jev 1.16.0 .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "8c25ba1647a8",
+      "title": "Ingest PagerDuty audit records and incident log entries into Lakewatch (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#ingest-pagerduty-audit-records-and-incident-log-entries-into-lakewatch-beta",
+      "summary": "You can now use an API connector to ingest PagerDuty audit records and incident log entries into Lakewatch. See PagerDuty audit and incident logs .",
+      "published": "2026-12-19T00:00:00+00:00",
+      "category": "General",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "1c3930f083ba",
       "title": "Compromised credential protection for PATs and OAuth secrets",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#compromised-credential-protection-for-pats-and-oauth-secrets",
@@ -260,6 +305,15 @@
       "title": "Google Gemini Helium is now available on Unity Gateway",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#google-gemini-helium-is-now-available-on-unity-gateway",
       "summary": "Google Gemini Helium is now available on Unity Gateway. You can access this model using Foundation Model APIs . Customers are responsible for ensuring their compliance with applicable terms .",
+      "published": "2026-12-19T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "5ca2329bcfbb",
+      "title": "Ingest PagerDuty audit records and incident log entries into Lakewatch (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-pagerduty-audit-records-and-incident-log-entries-into-lakewatch-beta",
+      "summary": "You can now use an API connector to ingest PagerDuty audit records and incident log entries into Lakewatch. See PagerDuty audit and incident logs .",
       "published": "2026-12-19T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
@@ -15874,7 +15928,7 @@
       "id": "322619dd4245",
       "title": "Databricks Assistant integrated with compute",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2025/august#databricks-assistant-integrated-with-compute",
-      "summary": "Users can now chat with Databricks Assistant on some compute pages. Use the Assistant chat panel to help you create a new compute resource, pool, and policy. Or, ask the Assistant questions about the compute resource, like “Is this compute resource Unity Catalog-enabled?” or “What’s the current compute policy?” To learn more about chatting with the Assitant, see Genie Code chat pane . To learn more about compute resources, see Compute .",
+      "summary": "Users can now chat with Databricks Assistant on some compute pages. Use the Assistant chat panel to help you create a new compute resource, pool, and policy. Or, ask the Assistant questions about the compute resource, like “Is this compute resource Unity Catalog-enabled?” or “What’s the current compute policy?” To learn more about chatting with the Assitant, see Genie Code chat pane . To learn more about compute resources, see Databricks compute .",
       "published": "2025-08-21T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
