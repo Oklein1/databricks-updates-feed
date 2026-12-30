@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-29T13:18:06.575146+00:00",
+  "generated_at": "2026-12-30T12:32:45.431853+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1964,
+  "count": 1967,
   "items": [
+    {
+      "id": "e1f83d602156",
+      "title": "Lakeflow Designer updates for December 29, 2026",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakeflow-designer-updates-for-december-29-2026",
+      "summary": "The following updates are now available in Lakeflow Designer: Sort by SQL expressions or all columns : A Sort operator row can now be a SQL expression, such as length(name) , and All N columns sorts by every input column. Existing Sort operators show an upgrade banner. Row order can change after you upgrade. See Sort . Parameter changes apply right away : The Parameters panel no longer has an Apply button. A changed value takes effect, and the preview refreshes, as soon as you make the change. See Define parameters .",
+      "published": "2026-12-29T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "180009428175",
       "title": "Cross-workspace access is now generally available",
@@ -193,6 +202,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "b968ac26e0ff",
+      "title": "GPU serving for Custom Model Serving is now available in eu-west-3",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpu-serving-for-custom-model-serving-is-now-available-in-eu-west-3",
+      "summary": "You can now create Custom Model Serving endpoints with GPU serving in the eu-west-3 (Paris) region, on the GPU_SMALL (1xT4) compute type. See Model serving features availability .",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "f060ba87cce3",
       "title": "Lakehouse//RT uses Java regular expression semantics (Public Preview)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehousert-uses-java-regular-expression-semantics-public-preview",
@@ -314,6 +332,15 @@
       "title": "Ingest PagerDuty audit records and incident log entries into Lakewatch (Beta)",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-pagerduty-audit-records-and-incident-log-entries-into-lakewatch-beta",
       "summary": "You can now use an API connector to ingest PagerDuty audit records and incident log entries into Lakewatch. See PagerDuty audit and incident logs .",
+      "published": "2026-12-19T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "e55126c8fb25",
+      "title": "Run OpenAI, Cursor, and LangChain agents in Databricks Sandbox (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-openai-cursor-and-langchain-agents-in-databricks-sandbox-beta",
+      "summary": "You can now run agents from the OpenAI Agents API and Agents SDK, Cursor Cloud Agents, and LangChain Deep Agents in Databricks Sandbox, so their tool calls run in isolated serverless compute in your workspace. See Agent framework integrations for Databricks Sandbox .",
       "published": "2026-12-19T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
