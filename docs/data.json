@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T12:32:45.431853+00:00",
+  "generated_at": "2026-12-31T12:52:50.834007+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1967,
+  "count": 1969,
   "items": [
     {
       "id": "e1f83d602156",
@@ -18,6 +18,24 @@
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#cross-workspace-access-is-now-generally-available",
       "summary": "Cross-workspace access for serverless workloads is now generally available. Account admins configure allow and deny rules between workspaces on the Cross-workspace tab of a network policy. Accounts that use the Beta cross-workspace settings keep them until an upcoming upgrade . See Cross-workspace access .",
       "published": "2026-12-28T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "d342a6e6e26e",
+      "title": "Outlook connector (GA)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#outlook-connector-ga",
+      "summary": "The managed Outlook connector in Lakeflow Connect is now generally available. See Outlook connector .",
+      "published": "2026-12-27T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "d1dc2eb3717f",
+      "title": "Lakebase system tables are now generally available",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakebase-system-tables-are-now-generally-available",
+      "summary": "You can query Postgres logs, query performance statistics, and compute metrics in system.lakebase . A workspace admin can enable Lakebase Observability in System Tables on the Previews page. See Lakebase system table reference .",
+      "published": "2026-12-23T00:00:00+00:00",
       "category": "Platform",
       "domain": "docs.databricks.com"
     },
