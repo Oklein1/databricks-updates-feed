@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-31T12:52:50.834007+00:00",
+  "generated_at": "2027-01-01T13:24:21.554549+00:00",
   "source": "https://docs.databricks.com/aws/en/feed.xml",
-  "count": 1969,
+  "count": 1972,
   "items": [
+    {
+      "id": "12906002b307",
+      "title": "Pass task values up to 8 MB between Lakeflow Jobs tasks",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pass-task-values-up-to-8-mb-between-lakeflow-jobs-tasks",
+      "summary": "Task values in Lakeflow Jobs can now be up to 8 MB, up from 49,344 bytes, on Databricks Runtime 19 and above and on serverless environment version 6 and above. See Use task values to pass information between tasks .",
+      "published": "2026-12-30T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
     {
       "id": "e1f83d602156",
       "title": "Lakeflow Designer updates for December 29, 2026",
@@ -103,6 +112,15 @@
       "domain": "docs.databricks.com"
     },
     {
+      "id": "fc39b88a3409",
+      "title": "Monitor Genie Agents with the unified trace table (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#monitor-genie-agents-with-the-unified-trace-table-beta",
+      "summary": "You can now view Genie Agent conversations in the Unity Gateway unified trace table and query prompts, responses, SQL, tool calls, errors, and latency by agent. This feature is in Beta . See Monitor Genie Agents with the unified trace table .",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
       "id": "dc6d5833ea82",
       "title": "Oracle integrated change data capture (CDC) connector is now generally available",
       "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#oracle-integrated-change-data-capture-cdc-connector-is-now-generally-available",
@@ -127,6 +145,15 @@
       "summary": "Lakewatch can now send alerts and system errors to Microsoft Teams and PagerDuty through a workspace notification destination. In Lakewatch Settings > Alerts , set Alert destination to Databricks notification destination , and then choose a Microsoft Teams or PagerDuty notification destination. Lakewatch posts at most one Teams card for each new alert, and opens one PagerDuty incident for each new alert. See Microsoft Teams and PagerDuty .",
       "published": "2026-12-22T00:00:00+00:00",
       "category": "Platform",
+      "domain": "docs.databricks.com"
+    },
+    {
+      "id": "50885f69ca9c",
+      "title": "Monitor Genie Agents with the unified trace table (Beta)",
+      "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#monitor-genie-agents-with-the-unified-trace-table-beta",
+      "summary": "You can now view Genie Agent conversations in the Unity Gateway unified trace table and query prompts, responses, SQL, tool calls, errors, and latency by agent. This feature is in Beta . See Monitor Genie Agents with the unified trace table .",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "General",
       "domain": "docs.databricks.com"
     },
     {
